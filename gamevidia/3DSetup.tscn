@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://2suhyu7j27ms"]
+
+[ext_resource type="PackedScene" uid="uid://smpgxv74616g" path="res://BG.tscn" id="1_8xuag"]
+[ext_resource type="PackedScene" uid="uid://ceycnw47fqjrj" path="res://DeliveryChute_Table.tscn" id="2_omefl"]
+[ext_resource type="PackedScene" uid="uid://dopwotawnk4su" path="res://morse_machine.tscn" id="3_omefl"]
+[ext_resource type="PackedScene" uid="uid://c2jw6ghehbfs0" path="res://Flag.tscn" id="4_algq8"]
+[ext_resource type="PackedScene" uid="uid://cbfxo5mdquqg8" path="res://Sofa.tscn" id="5_ov1nd"]
+[ext_resource type="PackedScene" uid="uid://esxubachhvw0" path="res://Clock.tscn" id="6_8me0r"]
+[ext_resource type="PackedScene" uid="uid://dk4mfqw8brhnx" path="res://Receiver.tscn" id="7_0w20f"]
+[ext_resource type="PackedScene" uid="uid://d3mxo1b0kqbwc" path="res://Shelf.tscn" id="8_oabx7"]
+[ext_resource type="PackedScene" uid="uid://hcqqsk2ttrvu" path="res://Telephone.tscn" id="9_5jw2b"]
+[ext_resource type="PackedScene" uid="uid://b7qmmmmjmv0ei" path="res://Left_Emblem.tscn" id="10_pbtfv"]
+[ext_resource type="PackedScene" uid="uid://d2e72od2ehlw7" path="res://Right_Emblem.tscn" id="11_u3r16"]
+[ext_resource type="PackedScene" uid="uid://figcpqdwls0t" path="res://Leader_Photo.tscn" id="12_mfero"]
+[ext_resource type="PackedScene" uid="uid://chpag42s1rmiv" path="res://Wall_Map.tscn" id="13_40jec"]
+[ext_resource type="PackedScene" uid="uid://crukdr5823fb" path="res://MorseCode.tscn" id="14_w8388"]
+[ext_resource type="PackedScene" uid="uid://d2gs4qjn7ti08" path="res://hologram_mascot_plane.tscn" id="15_1bn5p"]
+[ext_resource type="PackedScene" uid="uid://cp4i3sgr1s425" path="res://Transmission.tscn" id="16_emgdc"]
+[ext_resource type="PackedScene" uid="uid://5rrdiddbh06v" path="res://Computer_Panel.tscn" id="17_ljmla"]
+[ext_resource type="PackedScene" uid="uid://yjnbpb0mojsq" path="res://bookshelf.tscn" id="18_emgdc"]
+
+[node name="MORSCOD" type="Node3D" unique_id=1089665748]
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=211472428]
+transform = Transform3D(-0.2908647, -0.7711009, 0.56639314, -0.055189043, 0.6045246, 0.79467237, -0.9551712, 0.19988337, -0.21839118, 4.0762453, 5.903862, -1.005454)
+light_energy = 79.57747
+omni_range = 4096.0
+omni_attenuation = 2.0
+
+[node name="Node3D" parent="." unique_id=278561760 instance=ExtResource("1_8xuag")]
+
+[node name="Node3D2" parent="." unique_id=1887167269 instance=ExtResource("2_omefl")]
+
+[node name="MorseMachine" parent="." unique_id=940901626 instance=ExtResource("3_omefl")]
+transform = Transform3D(0.9326865, 0, 0.360688, 0, 1, 0, -0.360688, 0, 0.9326865, 2.647049, 5.697871, -10.556931)
+
+[node name="Node3D3" parent="." unique_id=892524221 instance=ExtResource("4_algq8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.119629, 0, -11.583525)
+
+[node name="Node3D4" parent="." unique_id=1136512997 instance=ExtResource("5_ov1nd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 29)
+
+[node name="Node3D5" parent="." unique_id=801565640 instance=ExtResource("6_8me0r")]
+
+[node name="Node3D6" parent="." unique_id=206722446 instance=ExtResource("7_0w20f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 4, 7)
+
+[node name="Node3D7" parent="." unique_id=1304862497 instance=ExtResource("8_oabx7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 9.996797, 0)
+
+[node name="Node3D8" parent="." unique_id=170911689 instance=ExtResource("9_5jw2b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -5)
+
+[node name="Node3D9" parent="." unique_id=497421528 instance=ExtResource("10_pbtfv")]
+transform = Transform3D(0.9994726, -0.03247228, 0, 0.03247228, 0.9994726, 0, 0, 0, 1, -17.482853, 16.380201, 7.9805174)
+
+[node name="Node3D10" parent="." unique_id=484191254 instance=ExtResource("11_u3r16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 16.235586, -8.1496315)
+
+[node name="Node3D11" parent="." unique_id=519449289 instance=ExtResource("12_mfero")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 19, 0)
+
+[node name="Node3D12" parent="." unique_id=1579716385 instance=ExtResource("13_40jec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.3233, 8.546548, -20.959122)
+
+[node name="Node3D13" parent="." unique_id=1798688771 instance=ExtResource("14_w8388")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.434761, 15, -20)
+
+[node name="HologramMascot" parent="." unique_id=1380376453 instance=ExtResource("15_1bn5p")]
+
+[node name="Transmission" parent="." unique_id=1846896586 instance=ExtResource("16_emgdc")]
+
+[node name="Node3D14" parent="." unique_id=1152390020 instance=ExtResource("17_ljmla")]
+
+[node name="Node3D15" parent="." unique_id=447706418 instance=ExtResource("18_emgdc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 30)

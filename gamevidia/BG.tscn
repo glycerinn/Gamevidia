@@ -1,0 +1,39 @@
+[gd_scene format=4 uid="uid://smpgxv74616g"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_frugf"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2m8d0"]
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2.347688, 22.841799, 2),
+"format": 34359742465,
+"index_count": 30,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEAAgAFAAAAAgAGAAUAAAAHAAMAAwAHAAQAAAAFAAcABwAGAAQABwAFAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AACAvwAAAAAAAIA/CoGsPwAAAAAAAIC/CoGsPwAAAAAAAIA/AACAvwAAAAAAAIC/CoGsPwG8tkEAAIC/AACAvwG8tkEAAIA/CoGsPwG8tkEAAIA/AACAvwG8tkEAAIC/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ti2ml"]
+resource_name = "MORSCOD_Plane"
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2.347688, 22.841799, 2),
+"attribute_data": PackedByteArray("AAAAAAAAgD8AAIA/AAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8AAIA/AAAAAAAAgD8AAAAAAACAPwAAgD8AAIA/AAAAAAAAgD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAIA/AACAPwAAAAAAAAAAAACAPw=="),
+"format": 34359742487,
+"index_count": 30,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEA"),
+"material": SubResource("StandardMaterial3D_frugf"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 20,
+"vertex_data": PackedByteArray("AACAvwAAAAAAAIA/CoGsPwAAAAAAAIC/CoGsPwAAAAAAAIA/AACAvwAAAAAAAIC/AACAvwAAAAAAAIC/CoGsPwG8tkEAAIC/CoGsPwAAAAAAAIC/AACAvwG8tkEAAIC/CoGsPwAAAAAAAIA/AACAvwG8tkEAAIA/AACAvwAAAAAAAIA/CoGsPwG8tkEAAIA/AACAvwAAAAAAAIA/AACAvwG8tkEAAIC/AACAvwAAAAAAAIC/AACAvwG8tkEAAIA/AACAvwG8tkEAAIC/CoGsPwG8tkEAAIA/CoGsPwG8tkEAAIC/AACAvwG8tkEAAIA//3///////7//f///////v/9///////+//3///////7//f/9/////P/9//3////8//3//f////z//f/9/////P/////////8//////////z//////////P/////////8/////f////7////9/////v////3////+/////f////7//fwAA////P/9/AAD///8//38AAP///z//fwAA////Pw==")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_2m8d0")
+
+[node name="Node3D" type="Node3D" unique_id=278561760]
+
+[node name="Plane" type="MeshInstance3D" parent="." unique_id=663593868]
+transform = Transform3D(13.24818, 0, 0, 0, 1, 0, 0, 0, 31.46395, -4.483861, 0, 0)
+mesh = SubResource("ArrayMesh_ti2ml")
