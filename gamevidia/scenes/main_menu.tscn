@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cshwm1h1ulpod"]
+
+[ext_resource type="Script" uid="uid://di3s6olwg30xc" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://b20ikv3lg7ghe" path="res://icon.svg" id="3_bqqt6"]
+
+[node name="MainMenu" type="Node2D" unique_id=72395550]
+script = ExtResource("1_l6cm7")
+
+[node name="Button_Manager" type="Control" parent="." unique_id=641780362]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Start" type="Button" parent="Button_Manager" unique_id=1454005465]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 9.799999
+anchor_top = 2.2
+anchor_right = 14.4
+anchor_bottom = 3.725
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9588989, 1.0658326)
+text = "Start"
+metadata/_edit_use_anchors_ = true
+
+[node name="Credits" type="Button" parent="Button_Manager" unique_id=372547190]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 9.8
+anchor_top = 5.5999994
+anchor_right = 14.4
+anchor_bottom = 7.124999
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9588989, 1.0658326)
+text = "Credits"
+metadata/_edit_use_anchors_ = true
+
+[node name="Quit" type="Button" parent="Button_Manager" unique_id=1795804695]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 9.799999
+anchor_top = 8.8
+anchor_right = 14.4
+anchor_bottom = 10.325
+offset_right = 8.0
+offset_bottom = 8.0
+scale = Vector2(0.9588988, 1.0658325)
+text = "Quit"
+metadata/_edit_use_anchors_ = true
+
+[node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_ekxnf")]
+visible = false
+
+[node name="transition_timer" type="Timer" parent="transition" unique_id=882906367]
+
+[node name="credits_window" type="Window" parent="." unique_id=807487628]
+oversampling_override = 1.0
+initial_position = 1
+size = Vector2i(400, 200)
+
+[node name="Sprite2D" type="Sprite2D" parent="credits_window" unique_id=985854432]
+position = Vector2(136, 38)
+texture = ExtResource("3_bqqt6")
+centered = false
+
+[connection signal="ready" from="." to="." method="_on_ready"]
+[connection signal="pressed" from="Button_Manager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Button_Manager/Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="Button_Manager/Quit" to="." method="_on_quit_pressed"]
+[connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
