@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://di3s6olwg30xc" path="res://scripts/main_menu.gd" id="1_l6cm7"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://b20ikv3lg7ghe" path="res://icon.svg" id="3_bqqt6"]
+[ext_resource type="Script" uid="uid://cnr7higo40kuh" path="res://scripts/credits_window.gd" id="3_wu84c"]
 
 [node name="MainMenu" type="Node2D" unique_id=72395550]
 script = ExtResource("1_l6cm7")
@@ -66,6 +67,7 @@ visible = false
 oversampling_override = 1.0
 initial_position = 1
 size = Vector2i(400, 200)
+script = ExtResource("3_wu84c")
 
 [node name="Sprite2D" type="Sprite2D" parent="credits_window" unique_id=985854432]
 position = Vector2(136, 38)
@@ -77,3 +79,4 @@ centered = false
 [connection signal="pressed" from="Button_Manager/Credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="Button_Manager/Quit" to="." method="_on_quit_pressed"]
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
+[connection signal="close_requested" from="credits_window" to="credits_window" method="_on_close_requested"]

@@ -3,6 +3,14 @@
 [ext_resource type="Script" uid="uid://dagk7f3ue3lrp" path="res://scripts/game.gd" id="1_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://2suhyu7j27ms" path="res://assets/3DModels/3DSetup.tscn" id="2_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_lnu2h"]
+[ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lbhrr"]
+font_size = 10
+shadow_size = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_iywne"]
+font_size = 10
 
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
@@ -15,3 +23,28 @@ current = true
 fov = 73.0
 
 [node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_lnu2h")]
+visible = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1534682305]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer" unique_id=1662363794]
+offset_left = 463.0
+offset_top = 111.99999
+offset_right = 497.0
+offset_bottom = 152.0
+scale = Vector2(6.300763, 6.84)
+script = ExtResource("4_lbhrr")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PanelContainer" unique_id=180234099]
+propagate_maximum_size = false
+layout_mode = 2
+
+[node name="IDLabel" type="Label" parent="CanvasLayer/PanelContainer/VBoxContainer" unique_id=1877400468]
+layout_mode = 2
+text = "test"
+label_settings = SubResource("LabelSettings_lbhrr")
+
+[node name="Request" type="Label" parent="CanvasLayer/PanelContainer/VBoxContainer" unique_id=2095860996]
+layout_mode = 2
+text = "post"
+label_settings = SubResource("LabelSettings_iywne")
