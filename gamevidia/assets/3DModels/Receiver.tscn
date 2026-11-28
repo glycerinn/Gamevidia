@@ -1,8 +1,14 @@
 [gd_scene format=4 uid="uid://dk4mfqw8brhnx"]
 
+[ext_resource type="Texture2D" uid="uid://cs0floxi1apql" path="res://assets/Sprites/6514911.png" id="1_jmwvt"]
+[ext_resource type="Script" uid="uid://ckf368v16b8to" path="res://scripts/receiver.gd" id="1_mjwq0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lnu2h"]
+size = Vector3(10.407776, 8.984894, 6.198807)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qufr1"]
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_o482t"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_mjwq0"]
 _surfaces = [{
 "aabb": AABB(-1, -1, -1, 2, 2, 2),
 "format": 34896613377,
@@ -30,11 +36,11 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_o482t")
+shadow_mesh = SubResource("ArrayMesh_mjwq0")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pnb8c"]
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_mcei8"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_k3kf8"]
 _surfaces = [{
 "aabb": AABB(-1, -1, -1, 2, 2, 2),
 "format": 34896613377,
@@ -62,14 +68,29 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_mcei8")
+shadow_mesh = SubResource("ArrayMesh_k3kf8")
 
 [node name="Node3D" type="Node3D" unique_id=206722446]
+script = ExtResource("1_mjwq0")
 
-[node name="Cube_019" type="MeshInstance3D" parent="." unique_id=222742253]
-transform = Transform3D(0.93431103, 0, 0.64578974, 0, 1, 0, -0.35645884, 0, 1.6926736, -0.09935331, 0.8718374, 0.38065553)
+[node name="Notification" type="Area3D" parent="." unique_id=974732215]
+transform = Transform3D(-0.2624779, 0, 0.4255647, 0, 0.5, 0, -0.4255647, 0, -0.2624779, 0.8582449, 3.6303506, 2.5109549)
+collision_priority = 10.0
+input_capture_on_drag = true
+
+[node name="Notification" type="Sprite3D" parent="Notification" unique_id=448320192]
+texture = ExtResource("1_jmwvt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Notification" unique_id=1289781350]
+transform = Transform3D(0.98163986, 0, -0.19074365, 0, 1, 0, 0.19074365, 0, 0.98163986, 1.7888279, -0.88978577, 2.6600733)
+shape = SubResource("BoxShape3D_lnu2h")
+
+[node name="Cube_019" type="MeshInstance3D" parent="Notification" unique_id=222742253]
+transform = Transform3D(-0.3741588, 0, -3.559391, 0, 2, 0, 1.9646897, 0, -0.6778563, 4.6317153, -5.5170264, 0.60654604)
 mesh = SubResource("ArrayMesh_vmpl1")
 
-[node name="Cube_020" type="MeshInstance3D" parent="." unique_id=1283836868]
-transform = Transform3D(0.2944662, 0, 0.20353307, 0, 0.31516933, 0, -0.11234488, 0, 0.53347874, 0.41668236, 0.8718374, -0.7572596)
+[node name="Cube_020" type="MeshInstance3D" parent="Notification" unique_id=1283836868]
+transform = Transform3D(-0.11792344, 0, -1.1218108, 0, 0.63033867, 0, 0.61921, 0, -0.2136395, 6.02695, -5.5170264, 2.679683)
 mesh = SubResource("ArrayMesh_j7om1")
+
+[connection signal="input_event" from="Notification" to="." method="_on_notification_input_event"]
