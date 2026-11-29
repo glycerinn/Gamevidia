@@ -7,5 +7,6 @@ extends Node3D
 func _ready():
 	var receiver = room.get_node("Node3D6")
 	receiver.order_received.connect(order_panel.show_request)
+	order_panel.request_completed.connect(receiver.finish_request)
 	get_viewport().physics_object_picking = true
 	$transition/AnimationPlayer.play("fade_out")

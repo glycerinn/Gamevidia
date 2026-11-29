@@ -43,3 +43,9 @@ func show_notification():
 func hide_notification():
 	notif.hide()
 	notification.input_ray_pickable = false
+	
+func finish_request():
+	if not request_active:
+		return
+	request_active = false
+	print("Request completed! Waiting for next notification.")

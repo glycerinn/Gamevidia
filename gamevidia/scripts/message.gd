@@ -1,14 +1,17 @@
 extends PanelContainer
+signal request_completed
 
 @onready var idlabel = $VBoxContainer/IDLabel
 @onready var requestlabel = $VBoxContainer/Request
 @onready var toggleButton = $"../ToggleButton"
+@onready var completeButton = $VBoxContainer/CompleteButton
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	hide()
 	toggleButton.text = "Reopen"
 	print("Toggle button found: ", toggleButton)
+	completeButton.pressed.connect(complete_request)
 	toggleButton.button_down.connect(toggle_panel)
 	print("Button signal connected!")
 
@@ -26,3 +29,7 @@ func toggle_panel():
 	else:
 		show()
 		toggleButton.text = "Minimize"
+		
+func complete_request():
+	hide()
+	request_completed.emit()
