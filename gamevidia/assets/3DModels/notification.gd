@@ -4,5 +4,4 @@ extends Interactable
 # Called when the node enters the scene tree for the first time.
 
 func interact():
-	receiver.generate_order()
-	receiver.hide_notification()
+	receiver.accept_request()

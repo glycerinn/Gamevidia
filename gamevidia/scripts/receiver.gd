@@ -4,6 +4,7 @@ signal order_received(order_id: int, request: String)
 
 @onready var notif = $Notification/NotificationSprite
 @onready var notification = $Notification
+var request_active := false
 
 var orders = [
 	{"id": 1024, "request": "Deliver a package"},
@@ -25,8 +26,15 @@ func generate_order():
 func receive_message():
 	while true:
 		await get_tree().create_timer(randf_range(2.0, 4.0)).timeout
-		if not notif.visible:
+		if not request_active and not notif.visible:
 			show_notification()
+
+func accept_request():
+	if request_active:
+		return
+	request_active = true
+	hide_notification()
+	generate_order()
 
 func show_notification():
 	notif.show()

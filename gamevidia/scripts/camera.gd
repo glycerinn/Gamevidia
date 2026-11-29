@@ -14,7 +14,7 @@ func _physics_process(_delta: float) -> void:
 	
 
 # ---------- Camera rotation ----------
-func _unhandled_input(event: InputEvent):
+func _input(event: InputEvent):
 	
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		
@@ -34,7 +34,7 @@ func _unhandled_input(event: InputEvent):
 				if target is Interactable:
 					target.interact()
 
-func _input(_event: InputEvent) -> void:
+func _unhandled_input(_event: InputEvent) -> void:
 	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and Input.is_action_just_pressed("click_l"):
 		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	

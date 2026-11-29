@@ -17,6 +17,13 @@ shadow_size = 0
 [sub_resource type="LabelSettings" id="LabelSettings_iywne"]
 font_size = 6
 
+[sub_resource type="GDScript" id="GDScript_iywne"]
+script/source = "extends Button
+
+func _ready():
+	pressed.connect(func(): print(\"BUTTON RECEIVED CLICK\"))
+"
+
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
 
@@ -32,10 +39,10 @@ visible = false
 
 [node name="PanelContainer" type="PanelContainer" parent="CanvasLayer" unique_id=1662363794]
 clip_contents = true
-offset_left = 599.00006
-offset_top = 167.0
-offset_right = 644.00006
-offset_bottom = 195.0
+offset_left = 656.0
+offset_top = 181.0
+offset_right = 701.0
+offset_bottom = 209.0
 scale = Vector2(6.300763, 6.84)
 theme_override_styles/panel = SubResource("StyleBoxFlat_u5sy4")
 script = ExtResource("4_lbhrr")
@@ -59,7 +66,16 @@ text = "post"
 label_settings = SubResource("LabelSettings_iywne")
 autowrap_mode = 2
 
-[node name="Button" type="Button" parent="CanvasLayer" unique_id=1154994013]
+[node name="ToggleButton" type="Button" parent="CanvasLayer" unique_id=467481931]
+offset_left = 877.0
+offset_top = 99.0
+offset_right = 945.0
+offset_bottom = 168.0
+mouse_default_cursor_shape = 2
+text = "Toggle"
+script = SubResource("GDScript_iywne")
+
+[node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013]
 offset_left = 877.0
 offset_top = 22.0
 offset_right = 945.0
