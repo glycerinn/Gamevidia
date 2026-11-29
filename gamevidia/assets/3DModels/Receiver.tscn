@@ -2,9 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://cs0floxi1apql" path="res://assets/Sprites/6514911.png" id="1_jmwvt"]
 [ext_resource type="Script" uid="uid://ckf368v16b8to" path="res://scripts/receiver.gd" id="1_mjwq0"]
+[ext_resource type="Script" uid="uid://bp46o2qby5d3o" path="res://assets/3DModels/notification.gd" id="2_k3kf8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lnu2h"]
-size = Vector3(10.407776, 8.984894, 6.198807)
+size = Vector3(13.468399, 8.984894, 15.354039)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qufr1"]
 
@@ -75,14 +76,16 @@ script = ExtResource("1_mjwq0")
 
 [node name="Notification" type="Area3D" parent="." unique_id=974732215]
 transform = Transform3D(-0.2624779, 0, 0.4255647, 0, 0.5, 0, -0.4255647, 0, -0.2624779, 0.8582449, 3.6303506, 2.5109549)
+collision_layer = 255
 collision_priority = 10.0
 input_capture_on_drag = true
+script = ExtResource("2_k3kf8")
 
-[node name="Notification" type="Sprite3D" parent="Notification" unique_id=448320192]
+[node name="NotificationSprite" type="Sprite3D" parent="Notification" unique_id=448320192]
 texture = ExtResource("1_jmwvt")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Notification" unique_id=1289781350]
-transform = Transform3D(0.98163986, 0, -0.19074365, 0, 1, 0, 0.19074365, 0, 0.98163986, 1.7888279, -0.88978577, 2.6600733)
+transform = Transform3D(0.98163986, 0, -0.19074365, 0, 1, 0, 0.19074365, 0, 0.98163986, 1.6352346, -0.88978577, 5.7304835)
 shape = SubResource("BoxShape3D_lnu2h")
 
 [node name="Cube_019" type="MeshInstance3D" parent="Notification" unique_id=222742253]

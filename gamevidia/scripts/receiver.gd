@@ -2,7 +2,9 @@ extends Node3D
 
 signal order_received(order_id: int, request: String)
 
-@onready var notif = $Notification/Notification
+@onready var notif = $Notification/NotificationSprite
+@onready var notification = $Notification
+
 var orders = [
 	{"id": 1024, "request": "Deliver a package"},
 	{"id": 2058, "request": "Deliver a document"},
@@ -12,7 +14,7 @@ var orders = [
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	print("Notification clicked!")
-	notif.hide()
+	hide_notification()
 	receive_message()
 
 func generate_order():
@@ -24,11 +26,12 @@ func receive_message():
 	while true:
 		await get_tree().create_timer(randf_range(2.0, 4.0)).timeout
 		if not notif.visible:
-			notif.show()
+			show_notification()
 
-func _on_notification_input_event(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
-	if event is InputEventMouseButton and event.pressed:
-		if event.button_index == MOUSE_BUTTON_LEFT:
-			print(event)
-			notif.hide()
-			generate_order()
+func show_notification():
+	notif.show()
+	notification.input_ray_pickable = true
+
+func hide_notification():
+	notif.hide()
+	notification.input_ray_pickable = false

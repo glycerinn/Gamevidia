@@ -9,51 +9,37 @@
 script = ExtResource("1_l6cm7")
 
 [node name="Button_Manager" type="Control" parent="." unique_id=641780362]
+custom_minimum_size = Vector2(1, 1)
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-metadata/_edit_use_anchors_ = true
+offset_right = 1.0
+offset_bottom = 1.0
 
 [node name="Start" type="Button" parent="Button_Manager" unique_id=1454005465]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 9.799999
-anchor_top = 2.2
-anchor_right = 14.4
-anchor_bottom = 3.725
-offset_right = 8.0
-offset_bottom = 8.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_left = 392.00006
+offset_top = 96.0
+offset_right = 584.0001
+offset_bottom = 165.0
 scale = Vector2(0.9588989, 1.0658326)
 text = "Start"
-metadata/_edit_use_anchors_ = true
 
 [node name="Credits" type="Button" parent="Button_Manager" unique_id=372547190]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 9.8
-anchor_top = 5.5999994
-anchor_right = 14.4
-anchor_bottom = 7.124999
-offset_right = 8.0
-offset_bottom = 8.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_left = 392.00006
+offset_top = 208.0
+offset_right = 584.00006
+offset_bottom = 277.0
 scale = Vector2(0.9588989, 1.0658326)
 text = "Credits"
 metadata/_edit_use_anchors_ = true
 
 [node name="Quit" type="Button" parent="Button_Manager" unique_id=1795804695]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 9.799999
-anchor_top = 8.8
-anchor_right = 14.4
-anchor_bottom = 10.325
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 392.00006
+offset_top = 328.00003
+offset_right = 584.00006
+offset_bottom = 397.00003
 scale = Vector2(0.9588988, 1.0658325)
 text = "Quit"
 metadata/_edit_use_anchors_ = true
@@ -67,6 +53,7 @@ visible = false
 oversampling_override = 1.0
 initial_position = 1
 size = Vector2i(400, 200)
+visible = false
 script = ExtResource("3_wu84c")
 
 [node name="Sprite2D" type="Sprite2D" parent="credits_window" unique_id=985854432]

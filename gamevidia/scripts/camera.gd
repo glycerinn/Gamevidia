@@ -1,5 +1,6 @@
 extends Camera3D
 
+@onready var raycast = $RayCast3D
 @export_range(0.1, 1.5, 0.1) var sensitivity := 0.3
 const bobFreq = 2.0
 const bobAmp = 0.08
@@ -25,7 +26,13 @@ func _unhandled_input(event: InputEvent):
 		rotation_degrees.x -= event.screen_relative.y * sensitivity
 		rotation_degrees.x = clampf(rotation_degrees.x, -90, 90)
 		
-	
+	if event is InputEventMouseButton and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+			raycast.force_raycast_update()
+			if raycast.is_colliding():
+				var target = raycast.get_collider()
+				if target is Interactable:
+					target.interact()
 
 func _input(_event: InputEvent) -> void:
 	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and Input.is_action_just_pressed("click_l"):
