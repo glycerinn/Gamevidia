@@ -8,5 +8,5 @@ func _ready():
 	var receiver = room.get_node("Node3D6")
 	receiver.order_received.connect(order_panel.show_request)
 	get_viewport().physics_object_picking = true
-	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	$transition/AnimationPlayer.play("fade_out")
