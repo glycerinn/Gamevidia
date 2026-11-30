@@ -1,4 +1,7 @@
 [gd_scene format=3 uid="uid://dgeemchhe0mv8"]
 
+[ext_resource type="Script" uid="uid://cf2cnmxy3mkvn" path="res://scripts/tutorial_intro.gd" id="1_3e1f3"]
+
 [node name="tutorialIntro" type="Node2D" unique_id=1473762168]
 visible = false
+script = ExtResource("1_3e1f3")

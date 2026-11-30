@@ -23,7 +23,7 @@ Dialogic="*uid://ds2q0uclmolvu"
 
 directories/dch_directory={}
 directories/dtl_directory={
-"timeline": "res://DialogicTimelines/timeline.dtl"
+"intro": "res://DialogicTimelines/intro.dtl"
 }
 layout/style_directory={}
 glossary/default_case_sensitive=true
