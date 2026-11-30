@@ -1,4 +1,3 @@
-welcome to the underground
-- how was the fall
-- if you wanna look around
-give us a call
+What is your name?
+[text_input text="Enter your name" var="PlayerName" placeholder="John Doe" default="John Doe"]
+"[color=red]{PlayerName}[/color]" huh, why don't you type that in morse code?

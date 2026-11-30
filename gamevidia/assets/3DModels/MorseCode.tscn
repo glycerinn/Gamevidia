@@ -1,5 +1,11 @@
 [gd_scene format=4 uid="uid://crukdr5823fb"]
 
+[ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="1_4f8be"]
+[ext_resource type="Script" uid="uid://d3mb67n0t407i" path="res://scripts/morse_code.gd" id="1_acwk2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bjqgx"]
+size = Vector3(7.2564697, 9.578857, 8.030579)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8k8p5"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_5qnjh"]
@@ -34,6 +40,17 @@ shadow_mesh = SubResource("ArrayMesh_5qnjh")
 
 [node name="Node3D" type="Node3D" unique_id=1798688771]
 
-[node name="Cube_022" type="MeshInstance3D" parent="." unique_id=348925398]
+[node name="MorseCode" type="Area3D" parent="." unique_id=1062171053]
+script = ExtResource("1_acwk2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MorseCode" unique_id=1716765854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6123657, 0.26062012, 0.11550903)
+shape = SubResource("BoxShape3D_bjqgx")
+
+[node name="Cube_022" type="MeshInstance3D" parent="MorseCode" unique_id=348925398]
 transform = Transform3D(0.5162821, 0, 0, 0, 3.4040556, 0, 0, 0, 2.898425, 0.037449837, 0.019877434, -0.07174969)
 mesh = SubResource("ArrayMesh_avjov")
+
+[node name="Sprite3D2" type="Sprite3D" parent="MorseCode/Cube_022" unique_id=1189262389]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.39699113, 0, -0.50000006, 0, -2.1855698e-08, 1.1, 0, 0)
+texture = ExtResource("1_4f8be")

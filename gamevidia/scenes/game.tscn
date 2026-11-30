@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://c5m7iv1ys4ko6" path="res://scenes/player.tscn" id="3_iywne"]
 [ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="6_u5sy4"]
+[ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="7_gee14"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u5sy4"]
 bg_color = Color(0.7486555, 0, 0.14775446, 1)
@@ -16,6 +18,9 @@ shadow_size = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_iywne"]
 font_size = 6
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bjqgx"]
+texture = ExtResource("6_u5sy4")
 
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
@@ -79,3 +84,12 @@ offset_top = 22.0
 offset_right = 945.0
 offset_bottom = 88.0
 text = "Pause"
+
+[node name="MorseCheat" type="Panel" parent="CanvasLayer" unique_id=1728589746]
+visible = false
+offset_left = 18.0
+offset_top = 238.0
+offset_right = 236.0
+offset_bottom = 540.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_bjqgx")
+script = ExtResource("7_gee14")
