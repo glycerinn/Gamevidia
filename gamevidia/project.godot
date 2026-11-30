@@ -23,7 +23,8 @@ Dialogic="*uid://ds2q0uclmolvu"
 
 directories/dch_directory={}
 directories/dtl_directory={
-"intro": "res://DialogicTimelines/intro.dtl"
+"intro": "res://DialogicTimelines/intro.dtl",
+"morse_input": "res://DialogicTimelines/morse_input.dtl"
 }
 layout/style_directory={}
 glossary/default_case_sensitive=true
@@ -34,7 +35,8 @@ variables={
 "visited": 0
 },
 "@CHARACTER": {},
-"PlayerName": ""
+"PlayerName": "",
+"morse_input": ""
 }
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true
