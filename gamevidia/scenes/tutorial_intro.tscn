@@ -1,7 +1,13 @@
 [gd_scene format=3 uid="uid://dgeemchhe0mv8"]
 
 [ext_resource type="Script" uid="uid://cf2cnmxy3mkvn" path="res://scripts/tutorial_intro.gd" id="1_3e1f3"]
+[ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_bs2ds"]
 
 [node name="tutorialIntro" type="Node2D" unique_id=1473762168]
-visible = false
 script = ExtResource("1_3e1f3")
+
+[node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_bs2ds")]
+
+[node name="transition_timer" type="Timer" parent="transition" unique_id=1627397898]
+
+[connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]

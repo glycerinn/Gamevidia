@@ -20,4 +20,4 @@ func _on_quit_pressed() -> void:
 
 func _on_transition_timer_timeout():
 	if button_type == "start":
-		get_tree().change_scene_to_file("res://scenes/game.tscn")
+		get_tree().change_scene_to_file("res://scenes/tutorial_intro.tscn")

@@ -31,7 +31,6 @@ script = ExtResource("1_yqjtg")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.289499, 9.069833, 0)
 
 [node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_lnu2h")]
-visible = false
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1534682305]
 

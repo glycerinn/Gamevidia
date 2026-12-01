@@ -1,3 +1,4 @@
 What is your name?
-[text_input text="Enter your name" var="PlayerName" placeholder="John Doe" default="John Doe"]
-"[color=red]{PlayerName}[/color]" huh, why don't you type that in morse code?
+[text_input var="PlayerName" placeholder="John Doe" default="John Doe"]
+"{PlayerName}" huh, why don't you type that in morse code?
+[end_timeline]

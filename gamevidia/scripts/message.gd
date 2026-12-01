@@ -68,4 +68,4 @@ func finish_morse_input():
 		hide()
 		request_completed.emit()
 	else:
-		start_morse_input()
+		Dialogic.start("Wrong ID")
