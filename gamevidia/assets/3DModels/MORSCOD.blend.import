@@ -3,12 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cnh7d7jslexwk"
-valid=false
+uid="uid://c46kit84ouhjj"
+path="res://.godot/imported/MORSCOD.blend-aebbf2ca5ec8bb95c3c922c0c9a533f0.scn"
 
 [deps]
 
-source_file="res://MORSCOD.blend"
+source_file="res://assets/3DModels/MORSCOD.blend"
+dest_files=["res://.godot/imported/MORSCOD.blend-aebbf2ca5ec8bb95c3c922c0c9a533f0.scn"]
 
 [params]
 
