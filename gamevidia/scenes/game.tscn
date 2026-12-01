@@ -44,7 +44,6 @@ offset_bottom = 213.89474
 scale = Vector2(6.300763, 6.84)
 theme_override_styles/panel = SubResource("StyleBoxFlat_u5sy4")
 script = ExtResource("4_lbhrr")
-input_timeline = null
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PanelContainer" unique_id=180234099]
 propagate_maximum_size = false

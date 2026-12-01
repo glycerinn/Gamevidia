@@ -1,15 +1,17 @@
 extends Node3D
 
-signal order_received(order_id: int, request: String)
+signal order_received(order_id: String, request: String)
 
 @onready var notif = $Notification/NotificationSprite
 @onready var notification = $Notification
 var request_active := false
 
 var orders = [
-	{"id": 1024, "request": "Deliver a package"},
-	{"id": 2058, "request": "Deliver a document"},
-	{"id": 3091, "request": "Deliver a supply box"}
+	{"id": "A", "request": "Apple"},
+	{"id": "B", "request": "Bread"},
+	{"id": "C", "request": "Cheese"},
+	{"id": "D", "request": "Pizza"},
+	{"id": "E", "request": "Burger"}
 ]
 
 # Called when the node enters the scene tree for the first time.
