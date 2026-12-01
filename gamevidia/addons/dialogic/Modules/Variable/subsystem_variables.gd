@@ -174,14 +174,14 @@ func get_special_variable(type:String, identifier:String, variable_path:String, 
 	var folder: VariableFolder
 	if type == "@CHARACTER":
 		if not identifier in DialogicResourceUtil.get_character_directory():
-			printerr("[Dialogic] Attempt to access special variable of character with identifier {0} but wasn't found.".format([identifier]))
+			#printerr("[Dialogic] Attempt to access special variable of character with identifier {0} but wasn't found.".format([identifier]))
 			return default
 
 		folder = get("@CHARACTER")
 
 	elif type == "$TIMELINE":
 		if not identifier in DialogicResourceUtil.get_timeline_directory():
-			printerr("[Dialogic] Attempt to access special variable of timeline with identifier {0} but wasn't found.".format([identifier]))
+			#printerr("[Dialogic] Attempt to access special variable of timeline with identifier {0} but wasn't found.".format([identifier]))
 			return default
 
 		folder = get("$TIMELINE")
@@ -214,7 +214,7 @@ func set_special_variable(type:String, identifier:String, variable_path:String, 
 
 	elif type == "$TIMELINE":
 		if not identifier in DialogicResourceUtil.get_timeline_directory():
-			printerr("[Dialogic] Attempt to access special variable of timeline with identifier {0} but wasn't found.".format([identifier]))
+			#printerr("[Dialogic] Attempt to access special variable of timeline with identifier {0} but wasn't found.".format([identifier]))
 			return false
 
 	if not folder.has(variable_path):
