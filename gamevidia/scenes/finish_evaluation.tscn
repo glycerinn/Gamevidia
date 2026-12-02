@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://drbb8job6txxf"]
+
+[ext_resource type="Script" uid="uid://dv4oqs72pfui8" path="res://scripts/finish_scene.gd" id="1_s0qru"]
+[ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_4dlyg"]
+
+[node name="finish evaluation" type="Node2D" unique_id=876281312]
+script = ExtResource("1_s0qru")
+
+[node name="Start" type="Button" parent="." unique_id=255406507]
+offset_left = 536.0
+offset_top = 400.0
+offset_right = 728.00006
+offset_bottom = 469.0
+scale = Vector2(0.9588989, 1.0658326)
+text = "Next Day"
+
+[node name="Main Menu" type="Button" parent="." unique_id=1514701510]
+offset_left = 279.9999
+offset_top = 400.0
+offset_right = 471.99997
+offset_bottom = 469.0
+scale = Vector2(0.9588989, 1.0658326)
+text = "Main Menu"
+
+[node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_4dlyg")]
+visible = false
+
+[node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]

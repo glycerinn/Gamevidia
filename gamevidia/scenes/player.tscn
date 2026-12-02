@@ -11,6 +11,7 @@ script = ExtResource("1_qhqgy")
 
 [node name="Camera3D" type="Camera3D" parent="Camera_pivot" unique_id=561934517]
 script = ExtResource("1_g2els")
+horizontal_limit = 45.0
 
 [node name="RayCast3D" type="RayCast3D" parent="Camera_pivot/Camera3D" unique_id=211496055]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)

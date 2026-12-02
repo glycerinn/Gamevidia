@@ -23,6 +23,7 @@ Dialogic="*uid://ds2q0uclmolvu"
 
 directories/dch_directory={}
 directories/dtl_directory={
+"DayOver": "res://DialogicTimelines/DayOver.dtl",
 "Wrong ID": "res://DialogicTimelines/Wrong ID.dtl",
 "intro": "res://DialogicTimelines/intro.dtl",
 "morse_input": "res://DialogicTimelines/morse_input.dtl"

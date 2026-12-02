@@ -6,8 +6,12 @@ const bobFreq = 2.0
 const bobAmp = 0.08
 var can_look := true
 
+@export var horizontal_limit := 60.0
+var initial_horizontal_rotation: float
+
 func _ready() -> void:
 	pass
+	initial_horizontal_rotation = rotation_degrees.y
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _physics_process(_delta: float) -> void:
@@ -28,7 +32,10 @@ func _input(event: InputEvent):
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		
 		rotation_degrees.y -= event.screen_relative.x * sensitivity
-		rotation_degrees.y = wrapf(rotation_degrees.y, 0, 360)
+		var min_rotation = initial_horizontal_rotation - horizontal_limit
+		var max_rotation = initial_horizontal_rotation + horizontal_limit
+
+		rotation_degrees.y = clampf(rotation_degrees.y, min_rotation, max_rotation)
 		
 		rotation_degrees.x -= event.screen_relative.y * sensitivity
 		rotation_degrees.x = clampf(rotation_degrees.x, -90, 90)
