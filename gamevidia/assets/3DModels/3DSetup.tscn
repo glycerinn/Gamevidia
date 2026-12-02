@@ -84,3 +84,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.46825, 0, 27.568405)
 
 [node name="FamilyPhoto" parent="." unique_id=1180836090 instance=ExtResource("17_boe3i")]
 transform = Transform3D(0.81056273, 0, 0.58565176, 0, 1, 0, -0.58565176, 0, 0.81056273, 3.3105993, 5.797455, 9.824211)
+
+[node name="ViewTarget" type="Marker3D" parent="." unique_id=87517423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39501858, 12.371905, 27.462214)

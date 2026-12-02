@@ -27,8 +27,14 @@ script = ExtResource("1_yqjtg")
 
 [node name="MORSCOD" parent="." unique_id=1089665748 instance=ExtResource("2_lbhrr")]
 
+[node name="ViewTarget" parent="MORSCOD" index="21" unique_id=87517423]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.7271757, 11.748394, 27.462214)
+
 [node name="player" parent="." unique_id=1712394249 instance=ExtResource("3_iywne")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.289499, 9.069833, 0)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.289499, 11.490285, 0)
+
+[node name="Camera_pivot" parent="player" index="0" unique_id=2145738377 node_paths=PackedStringArray("right_view_target")]
+right_view_target = NodePath("../../MORSCOD/ViewTarget")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1534682305]
 
@@ -103,3 +109,6 @@ script = ExtResource("7_gee14")
 visible = false
 
 [connection signal="pressed" from="CanvasLayer/TurnButton" to="." method="_on_turn_button_pressed"]
+
+[editable path="MORSCOD"]
+[editable path="player"]

@@ -4,6 +4,7 @@ extends Camera3D
 @export_range(0.1, 1.5, 0.1) var sensitivity := 0.3
 const bobFreq = 2.0
 const bobAmp = 0.08
+var can_look := true
 
 func _ready() -> void:
 	pass
@@ -26,11 +27,9 @@ func _input(event: InputEvent):
 	
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		
-		#rotating left and right
 		rotation_degrees.y -= event.screen_relative.x * sensitivity
 		rotation_degrees.y = wrapf(rotation_degrees.y, 0, 360)
 		
-		#rotating up and down
 		rotation_degrees.x -= event.screen_relative.y * sensitivity
 		rotation_degrees.x = clampf(rotation_degrees.x, -90, 90)
 		
@@ -43,9 +42,14 @@ func _input(event: InputEvent):
 					target.interact()
 
 func _unhandled_input(_event: InputEvent) -> void:
+	if not can_look:
+		return
+		
 	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and Input.is_action_just_pressed("click_l"):
 		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	
 	if Input.is_action_pressed("escape"):
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	
+
+func set_look_enabled(enabled: bool):
+	can_look = enabled
