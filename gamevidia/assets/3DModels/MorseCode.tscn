@@ -1,42 +1,49 @@
 [gd_scene format=4 uid="uid://crukdr5823fb"]
 
-[ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="1_4f8be"]
 [ext_resource type="Script" uid="uid://d3mb67n0t407i" path="res://scripts/morse_code.gd" id="1_acwk2"]
+[ext_resource type="Texture2D" uid="uid://560p86rstee6" path="res://assets/3DModels/textures/morsecode.png" id="2_acwk2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bjqgx"]
 size = Vector3(7.2564697, 9.578857, 8.030579)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8k8p5"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rwc6r"]
+resource_name = "m_3b9c84a8-44dc-ccaa-b21f-b18fd0297c5b.001"
+cull_mode = 2
+albedo_texture = ExtResource("2_acwk2")
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_5qnjh"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_rbgfw"]
 _surfaces = [{
-"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"aabb": AABB(-1.8625481, -2.171878, -2.2406719, 0.06155753, 0.5497999, 0.67523754),
 "format": 34896613377,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"index_count": 222,
+"index_data": PackedByteArray("AAABAAIAAwAAAAIAAQAEAAIAAgAFAAMAAgAEAAUABAAGAAUAAwAFAAcABQAGAAgABQAIAAcACQAIAAYAAwAHAAoAAwAKAAsACwAKAAEACgAHAAwACgAMAAEAAQAMAAQADQAMAAcADQAHAAgADgAEAAwADgAMAA0ABAAOAAYADwANAAgADwAIAAkAEAAOAA0AEAANAA8AEQAGAA4AEQAOABAACQAGABEAEAAPABIACQASAA8AEAASABMACQAUABIAFQAQABMAFQAUAAkAFQARABAAFQAJABEAAAAWAAEACwABABYAFwAWAAAAGAALABYAGAAWABcAGQALABgAFwAAABoAGQAbAAsAAwALABsAAwAbAAAAGgAAABsAGgAbABkAHAAYABcAHQAXABoAHAAXAB0AHgAaABkAHQAaAB4AHwAZABgAHwAYABwAHgAZAB8AIAAcAB0AIQAdAB4AIAAdACEAIgAeAB8AIQAeACIAIwAfABwAIwAcACAAIgAfACMAIQAkACAAIwAlACIAIgAmACEAIQAmACQAIgAlACYAIAAkACcAIAAnACMAJwAkACYAIwAnACUAJwAmACUA"),
+"name": "m_3b9c84a8-44dc-ccaa-b21f-b18fd0297c5b.001",
 "primitive": 3,
 "uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 8,
-"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+"vertex_count": 40,
+"vertex_data": PackedByteArray("hrsAAAAAAAD4j///AAAAAPiPAAAAAAAA+I8AAP//AAD4j4QCkwMAAPiPhAJr/AAAiGaEAmv8AAD4j3r9a/wAAIhmev1r/AAAiGb/////AAD4j/////8AAIa7/////wAA+I96/ZMDAACIZnr9kwMAAIhmhAKTAwAAiGb//wAAAACIZgAAAAAAAIhmAAD//wAAAAD//wAAAAAAAAAAAAAAAAAA/////wAAAAAAAP//AACGu///AAAAAErs+/ULBwAASuz79fP4AABK7AMK8/gAAErsAwoLBwAAhrsAAP//AABK7FLnxe4AAErsUuc5EQAASuysGDkRAABK7KwYxe4AAKjTEeTg6wAAqNMR5B4UAACo0+wbHhQAAKjT7Bvg6wAA///u4grqAAD//xAd9BUAAP//7uL0FQAA//8QHQrqAAA=")
 }]
 blend_shape_mode = 0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_avjov"]
-resource_name = "MORSCOD_Cube_022"
+[sub_resource type="ArrayMesh" id="ArrayMesh_ew2vo"]
+resource_name = "MORSCOD_TEXTURED_MorseCode_001"
 _surfaces = [{
-"aabb": AABB(-1, -1, -1, 2, 2, 2),
-"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"aabb": AABB(-1.8625481, -2.171878, -2.2406719, 0.06155753, 0.5497999, 0.67523754),
+"attribute_data": PackedByteArray("fyD/X/8f/4L/H/9ffyD/gv8X/19/GByE/xdrhH8YTmD/R/9ff0h/gv9Hf4J/SP9f/yf/en8p/1d/Kf96/yf/V384/4L/N/9Xfzj/V/83/4J/Mf9X/y//ev8v/1d/Mf96f0D/gv8//1d/QP9X/z//gn9R/1r/T/8vf1H/L/9P/1r/X/9if2D/P39g/2L/X/8/VyM2K/8imgBXIwAAgACaAP8inCooAAAAKAA2K4AAnCpXSzYr/kqaAFdLAACAKJoA/kqcKicoAAAnKDYrgCicKn9Z/yr/VwAAf1kAAP9X/yp/UH+C/0//X39Q/1//T3+C/1f/P39Y/2n/V/9pf1j/PwAA/19/AP+JAAD/iX8A/1//TzABf1E2K/9PBip/UQAA93n/LydYfzGIWf8vV3t/MYhZfzlXe/8393l/OSdY/zd/SQZa/0f/L39JMDH/RzZbcx63MXcg1VhzHh1XCADVWHcg/y8MAh1XDAK3MQgA/y//X30Af2BmJf9f6SR/YAAAAIQAAAtofwB+aAAAc4R/AH5ofwhzhP8HAIR/CAto/wd/COiE/wf/X38IfGD/B2WF/0L/U/8n/y//Qv8v/yf/Uz5ofxCYg/8PwIN/EGZo/w/Ag/8XZmh/GD5o/xeYg38YfxBrhP8PTmB/EP9f/w8chA=="),
 "format": 34896613399,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
-"material": SubResource("StandardMaterial3D_8k8p5"),
+"index_count": 222,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJgAlACcAJAAoACUAJgAnACkAKgAoACQAKQAnACsAKgArACgAKQArACoALAAtAC4ALgAtAC8ALAAwAC0ALgAvADEAMgAwACwAMQAvADMAMgAzADAAMQAzADIANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEAVABVAFYAVgBVAFcAVABYAFUAVgBXAFkAWgBYAFQAWQBXAFsAWgBbAFgAWQBbAFoAXABdAF4AXABfAF0AYABhAGIAYABjAGEAZABlAGYAZABnAGUAaABpAGoAaABrAGkAbABtAG4AbABvAG0AcABxAHIAcABzAHEAdAB1AHYAdAB3AHUAeAB5AHoAeAB7AHkA"),
+"material": SubResource("StandardMaterial3D_rwc6r"),
+"name": "m_3b9c84a8-44dc-ccaa-b21f-b18fd0297c5b.001",
 "primitive": 3,
 "uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 24,
-"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+"vertex_count": 124,
+"vertex_data": PackedByteArray("hrsAAAAA///4j///AAD///iPAAAAAP//hrv//wAA//+o0xHkHhSDwP//7uIK6oLAqNMR5ODrgsD//+7i9BWDwIhmhAKTA///+I96/ZMD//+IZnr9kwP///iPhAKTA///AAAAAP//AICIZv////8AgIhmAAD//wCAAAD/////AICGu///////v/iP//8AAP+/hrv//wAA/7/4j///////v4hmAAAAAP//AAD//wAA//8AAAAAAAD//4hm//8AAP//+I8AAP////+GuwAAAAD///iPAAAAAP//hrsAAP////+IZv//////vwAA//8AAP+/iGb//wAA/78AAP//////v/iPAAD//wCAhrv/////AICGuwAA//8AgPiP/////wCA+I//////U9X4j3r9kwNS1fiP//8AAFPV+I+EApMDVtX4j3r9a/xS1fiPAAAAAFXV+I8AAP//VdX4j4QCa/xW1YhmAAD//1XViGaEApMDVtWIZgAAAABV1Yhmev2TA1LViGaEAmv8VtWIZv//AABT1Yhm/////1PViGZ6/Wv8UtUAAAAA/////4hmAAAAAP//AAAAAAAA//+IZgAA//////iPhAJr/ACAiGZ6/Wv8AID4j3r9a/wAgIhmhAJr/ACAiGZ6/ZMD/7/4j3r9a/z/v4hmev1r/P+/+I96/ZMD/7/4j4QCkwP//4hmhAJr/P//+I+EAmv8//+IZoQCkwP//0rsAwoLB+fhhrsAAP//5uFK7AMK8/jm4Ya7AAAAAOfhSuwDCvP4lcmGu/////+VyUrs+/Xz+JXJhrsAAP//lclK7Pv1Cwea44a7AAAAAJrjSuwDCgsHmuOGu///AACa40rs+/Xz+L3Khrv//wAAvMpK7Pv1Cwe8yoa7/////73KSuysGDkRVNVK7AMK8/hV1UrsrBjF7lXVSuz79fP4U9VK7AMKCwdT1UrsUufF7lTVSuxS5zkRVdVK7Pv1CwdV1ajT7BseFDzHSuysGMXuO8eo0+wb4Os7x0rsrBg5ETzHqNPsG+DrOuZK7FLnxe465qjTEeTg6zrmSuysGMXuOuao0xHkHhTtx0rsrBg5Ee3HqNPsGx4U7cdK7FLnORHtx6jTEeTg62jnSuxS5zkRZueo0xHkHhRm50rsUufF7mjn//8QHQrqVNX//+7i9BVU1f//EB30FVTV///u4grqVNWo0xHk4OvSwf//EB0K6tLBqNPsG+Dr0sH//+7iCurSwajT7BseFMHz///u4vQVwfOo0xHkHhTB8///EB30FcHzqNPsG+DrhPn//xAd9BWD+ajT7BseFIP5//8QHQrqhPn///9/////f////3////9/Y+gzdGPoMHRj6DB0Y+gzdP///3////9/////f////3//f////3////9/////f///////f////3////9/////f////3////9/////f////3//f/8//3//P/9//z//f/8/////f////3////9/////f/9/////f////3////9///9T1VXVUdVV1VPVVdVX1VPVUtVV1VXVU9VV1VPVVtVT1aqqVlWrqldVqqpWVaiqUlWrqldVqapTVamqU1WoqlJV/3//P/9//z//f/8//3//P/9/////f////3////9///////9/////f////3////9//3//P/9//z//f/8//3//P02dp05NnaZOTZ2mTk2dp06PoW9ej6FvXo+hb16PoW9eKrLUTSqy1E0qstRNKrLUTYK6QF2Cuj9dgro/XYK6QF2qqlRVqqpVVaqqVVWpqlRVqapUVaqqVFWqqlVVqqpVVXDCOWFvwjZhb8I2YXDCOWFos5ZMaLOWTGizlkxos5ZMqZ9VYKmfVWCpn1VgqZ9VYBOYCkwQmAdMEJgHTBOYCkyqqlRVqqpUVaqqVFWqqlRVVpOobFaTqGxWk6hsVpOobL65QEa+uUBGvrlARr65QEbZhmxD2IZsQ9iGbEPZhmxD")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_5qnjh")
+shadow_mesh = SubResource("ArrayMesh_rbgfw")
 
 [node name="Node3D" type="Node3D" unique_id=1798688771]
 
@@ -47,10 +54,6 @@ script = ExtResource("1_acwk2")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6123657, 0.26062012, 0.11550903)
 shape = SubResource("BoxShape3D_bjqgx")
 
-[node name="Cube_022" type="MeshInstance3D" parent="MorseCode" unique_id=348925398]
-transform = Transform3D(0.5162821, 0, 0, 0, 3.4040556, 0, 0, 0, 2.898425, 0.037449837, 0.019877434, -0.07174969)
-mesh = SubResource("ArrayMesh_avjov")
-
-[node name="Sprite3D2" type="Sprite3D" parent="MorseCode/Cube_022" unique_id=1189262389]
-transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.39699113, 0, -0.50000006, 0, -2.1855698e-08, 1.1, 0, 0)
-texture = ExtResource("1_4f8be")
+[node name="MorseCode2" type="MeshInstance3D" parent="." unique_id=644030020]
+transform = Transform3D(10, 0, 0, 0, 0, -10, 0, 10, 0, 18.395948, -18.836227, 18.910843)
+mesh = SubResource("ArrayMesh_ew2vo")
