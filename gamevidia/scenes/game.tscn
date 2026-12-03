@@ -8,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="6_u5sy4"]
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="7_gee14"]
 
+[sub_resource type="Environment" id="Environment_xigk5"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u5sy4"]
 bg_color = Color(0.7486555, 0, 0.14775446, 1)
 corner_detail = 1
@@ -24,6 +26,9 @@ texture = ExtResource("6_u5sy4")
 
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=123169273]
+environment = SubResource("Environment_xigk5")
 
 [node name="MORSCOD" parent="." unique_id=1089665748 instance=ExtResource("2_lbhrr")]
 

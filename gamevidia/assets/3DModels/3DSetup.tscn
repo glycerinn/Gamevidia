@@ -16,12 +16,13 @@
 [ext_resource type="PackedScene" uid="uid://dpwjpw030gk3v" path="res://assets/3DModels/empty_shelf.tscn" id="16_nwqxs"]
 [ext_resource type="PackedScene" uid="uid://bhobxf2ei8ig" path="res://assets/3DModels/family_photo.tscn" id="17_boe3i"]
 [ext_resource type="PackedScene" uid="uid://5rrdiddbh06v" path="res://assets/3DModels/Computer_Panel.tscn" id="17_ljmla"]
+[ext_resource type="PackedScene" uid="uid://bgtttmkx36qrb" path="res://assets/3DModels/items/flakes.tscn" id="17_q6gua"]
 [ext_resource type="PackedScene" uid="uid://yjnbpb0mojsq" path="res://assets/3DModels/bookshelf.tscn" id="18_emgdc"]
 
 [node name="MORSCOD" type="Node3D" unique_id=1089665748]
 
 [node name="Light" type="OmniLight3D" parent="." unique_id=211472428]
-transform = Transform3D(-0.2908647, -0.77110094, 0.56639314, -0.05518904, 0.6045247, 0.79467237, -0.95517117, 0.19988346, -0.2183912, 4.0762453, 22.865364, -1.005454)
+transform = Transform3D(-0.2908647, -0.77110094, 0.56639314, -0.05518904, 0.6045247, 0.79467237, -0.95517117, 0.19988346, -0.2183912, 4.0762453, 16.452063, -1.005454)
 light_energy = 79.57747
 omni_range = 4096.0
 omni_attenuation = 2.0
@@ -81,6 +82,9 @@ transform = Transform3D(-2.1855695e-07, 0, -1.6, 0, 1.6, 0, 1.0000001, 0, -3.496
 
 [node name="EmptyShelf" parent="." unique_id=918876669 instance=ExtResource("16_nwqxs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.46825, 0, 27.568405)
+
+[node name="FLAKES" parent="EmptyShelf" unique_id=881038398 instance=ExtResource("17_q6gua")]
+transform = Transform3D(5.89663, 0, -1.1089448, 0, 6, 0, 1.1089448, 0, 5.89663, 0, 14.657191, -3.6326675)
 
 [node name="FamilyPhoto" parent="." unique_id=1180836090 instance=ExtResource("17_boe3i")]
 transform = Transform3D(0.81056273, 0, 0.58565176, 0, 1, 0, -0.58565176, 0, 0.81056273, 3.3105993, 5.797455, 9.824211)
