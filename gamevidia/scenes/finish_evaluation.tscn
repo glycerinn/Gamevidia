@@ -26,3 +26,6 @@ text = "Main Menu"
 visible = false
 
 [node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
+
+[connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]
+[connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]

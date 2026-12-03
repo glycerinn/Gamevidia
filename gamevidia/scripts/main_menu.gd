@@ -10,6 +10,8 @@ const GAME_SCENE = "res://scenes/game.tscn"
 
 func _on_ready() -> void:
 	popup.hide()
+	$transition.show()
+	$transition/AnimationPlayer.play("fade_out")
 
 func _on_start_pressed() -> void:
 	button_type = "start"
