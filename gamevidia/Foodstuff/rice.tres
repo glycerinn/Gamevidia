@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="food_characteristics" format=3 uid="uid://dqdao4pojcuvs"]
+
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="1_2m5w7"]
+
+[resource]
+script = ExtResource("1_2m5w7")
+item_name = "Rice"
+taste = Array[String](["BLAND"])
+types = Array[String](["VEGAN", "CARB"])
+absolute_descriptor = Array[String](["WHEAT", "RICE"])
+metadata/_custom_type_script = "uid://1piti3g6kru4"

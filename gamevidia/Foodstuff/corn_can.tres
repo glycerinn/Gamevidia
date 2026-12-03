@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="food_characteristics" format=3 uid="uid://riqyikf6ri3t"]
+
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="1_mrv3n"]
+
+[resource]
+script = ExtResource("1_mrv3n")
+item_name = "Corn Can"
+taste = Array[String](["SWEET"])
+dry_wet = "WET"
+packaging = "CAN"
+types = Array[String](["VEGAN", "CARB", "SOUP", "CORN"])
+absolute_descriptor = Array[String](["CREAM", "MILK"])
+metadata/_custom_type_script = "uid://1piti3g6kru4"

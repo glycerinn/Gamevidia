@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="food_characteristics" format=3 uid="uid://j17o7ufxslsp"]
+
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="1_ueh7w"]
+
+[resource]
+script = ExtResource("1_ueh7w")
+item_name = "Beans"
+taste = Array[String](["SWEET", "SALTY"])
+dry_wet = "WET"
+packaging = "CAN"
+types = Array[String](["VEGAN"])
+absolute_descriptor = Array[String](["BEANS"])
+metadata/_custom_type_script = "uid://1piti3g6kru4"

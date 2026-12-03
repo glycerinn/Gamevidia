@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="food_characteristics" format=3 uid="uid://npgjbyauq7ro"]
+
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="1_k4h3q"]
+
+[resource]
+script = ExtResource("1_k4h3q")
+item_name = "Beef Can"
+taste = Array[String](["SALTY"])
+dry_wet = "WET"
+packaging = "CAN"
+types = Array[String](["MEAT", "BEEF"])
+absolute_descriptor = Array[String](["STEAK"])
+metadata/_custom_type_script = "uid://1piti3g6kru4"

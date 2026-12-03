@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="food_characteristics" format=3 uid="uid://hky7eug0vk7p"]
+
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="1_ug5pm"]
+
+[resource]
+script = ExtResource("1_ug5pm")
+item_name = "Tuna"
+taste = Array[String](["SALTY"])
+dry_wet = "WET"
+packaging = "CAN"
+types = Array[String](["MEAT"])
+absolute_descriptor = Array[String](["FISH", "CHUNK"])
+metadata/_custom_type_script = "uid://1piti3g6kru4"

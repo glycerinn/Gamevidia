@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="food_characteristics" format=3 uid="uid://ccapl2gj6s1dp"]
+
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="1_3ftsj"]
+
+[resource]
+script = ExtResource("1_3ftsj")
+item_name = "Corn Flakes"
+taste = Array[String](["SWEET", "BLAND"])
+dry_wet = "WET"
+packaging = "CAN"
+types = Array[String](["VEGAN", "CARB", "CORN"])
+absolute_descriptor = Array[String](["FLAKE", "MAIZE"])
+metadata/_custom_type_script = "uid://1piti3g6kru4"
