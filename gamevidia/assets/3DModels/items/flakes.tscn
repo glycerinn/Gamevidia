@@ -49,8 +49,8 @@ data = PackedVector3Array(0.05513563, 0.23932791, -0.16555533, -0.05513563, 0.23
 transform = Transform3D(0.9999976, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_rn2sc")
 
-[node name="@StaticBody3D@22290" type="StaticBody3D" parent="." unique_id=204069278]
+[node name="_StaticBody3D_22290" type="StaticBody3D" parent="." unique_id=204069278]
 transform = Transform3D(0.9999976, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="@StaticBody3D@22290" unique_id=2012613958]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="_StaticBody3D_22290" unique_id=2012613958]
 shape = SubResource("ConcavePolygonShape3D_h8425")
