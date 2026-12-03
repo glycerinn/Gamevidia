@@ -84,7 +84,7 @@ transform = Transform3D(-2.1855695e-07, 0, -1.6, 0, 1.6, 0, 1.0000001, 0, -3.496
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.46825, 0, 27.568405)
 
 [node name="FLAKES" parent="EmptyShelf" unique_id=881038398 instance=ExtResource("17_q6gua")]
-transform = Transform3D(5.89663, 0, -1.1089448, 0, 6, 0, 1.1089448, 0, 5.89663, 0, 14.657191, -3.6326675)
+transform = Transform3D(6.879401, 0, -1.2937688, 0, 7, 0, 1.2937688, 0, 6.879401, 0, 14.657191, -3.6326675)
 
 [node name="FamilyPhoto" parent="." unique_id=1180836090 instance=ExtResource("17_boe3i")]
 transform = Transform3D(0.81056273, 0, 0.58565176, 0, 1, 0, -0.58565176, 0, 0.81056273, 3.3105993, 5.797455, 9.824211)
