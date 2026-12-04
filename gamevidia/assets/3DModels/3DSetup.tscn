@@ -104,35 +104,35 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.612143, 0.43604422, 28.09
 [node name="GUM" parent="EmptyShelf" unique_id=426975444 instance=ExtResource("25_d8dbs")]
 transform = Transform3D(-0.5088417, 0, -5.9783845, 0, 6.000001, 0, 5.9783845, 0, -0.5088417, 2.0276222, 13.188618, -2.2367287)
 
-[node name="GUM2" parent="EmptyShelf" unique_id=1557173688 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.47434998, 0, -5.9812207, 0, 6.000002, 0, 5.9812207, 0, -0.47434998, 1.9672403, 13.165762, -1.7055206)
+[node name="GUM2" parent="EmptyShelf/GUM" unique_id=1557173688 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(0.99998355, 0, 0.005768001, 0, 1.0000002, 0, -0.005768001, 0, 0.99998355, 0.08906937, -0.003809452, 0.0025191307)
 
-[node name="GUM3" parent="EmptyShelf" unique_id=636947026 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.5088417, 0, -5.9783845, 0, 6.000001, 0, 5.9783845, 0, -0.5088417, 2.0276222, 13.188618, -2.2367287)
+[node name="GUM3" parent="EmptyShelf/GUM" unique_id=636947026 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0)
 
-[node name="GUM4" parent="EmptyShelf" unique_id=303941170 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.47434998, 0, -5.9812207, 0, 6.000002, 0, 5.9812207, 0, -0.47434998, 1.9672403, 13.165762, -1.7055206)
+[node name="GUM4" parent="EmptyShelf/GUM" unique_id=303941170 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(0.99998355, 0, 0.005768001, 0, 1.0000002, 0, -0.005768001, 0, 0.99998355, 0.08906937, -0.003809452, 0.0025191307)
 
-[node name="GUM5" parent="EmptyShelf" unique_id=1487936391 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.5088417, 0, -5.9783845, 0, 6.000001, 0, 5.9783845, 0, -0.5088417, 2.0276222, 13.370266, -2.2367287)
+[node name="GUM5" parent="EmptyShelf/GUM" unique_id=1487936391 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0.03027463, 0)
 
-[node name="GUM6" parent="EmptyShelf" unique_id=1224571410 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.47434998, 0, -5.9812207, 0, 6.000002, 0, 5.9812207, 0, -0.47434998, 1.9672403, 13.34741, -1.7055206)
+[node name="GUM6" parent="EmptyShelf/GUM" unique_id=1224571410 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(0.99998355, 0, 0.005768001, 0, 1.0000002, 0, -0.005768001, 0, 0.99998355, 0.08906937, 0.026465416, 0.0025191307)
 
-[node name="GUM7" parent="EmptyShelf" unique_id=876390775 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.5088417, 0, -5.9783845, 0, 6.000001, 0, 5.9783845, 0, -0.5088417, 2.0276222, 13.550945, -2.2367287)
+[node name="GUM7" parent="EmptyShelf/GUM" unique_id=876390775 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0.06038785, 0)
 
-[node name="GUM9" parent="EmptyShelf" unique_id=865000169 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(3.7623584, 0, -4.6738286, 0, 6.000003, 0, 4.6738286, 0, 3.7623584, 2.0276222, 13.7181225, -1.960928)
+[node name="GUM9" parent="EmptyShelf/GUM" unique_id=865000169 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(0.72298616, 0, 0.69086295, 0, 1.0000004, 0, -0.69086295, 0, 0.72298616, 0.045801163, 0.08825064, -0.003898263)
 
-[node name="GUM11" parent="EmptyShelf" unique_id=516737362 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(5.092535, 3.1592026, 0.2924737, -3.1540053, 5.100928, -0.18114036, -0.34402427, 0, 5.9901304, 2.364172, 13.27508, -0.49663925)
+[node name="GUM11" parent="EmptyShelf/GUM" unique_id=516737362 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(-0.12911122, -0.044653725, 0.99062455, -0.5256675, 0.8501546, -0.030190058, -0.8408356, -0.5246369, -0.13323747, 0.28421307, 0.014410257, -0.08048463)
 
-[node name="GUM10" parent="EmptyShelf" unique_id=1901944502 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(5.925192, 0, -0.94451857, 0, 6.000003, 0, 0.94451857, 0, 5.925192, 2.0276222, 13.184998, -0.7011776)
+[node name="GUM10" parent="EmptyShelf/GUM" unique_id=1901944502 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(0.07310306, 0, 0.99732465, 0, 1.0000004, 0, -0.99732465, 0, 0.07310306, 0.25500298, -0.0006034374, -0.021704197)
 
-[node name="GUM8" parent="EmptyShelf" unique_id=530744444 instance=ExtResource("25_d8dbs")]
-transform = Transform3D(-0.6417516, 0, -5.9655814, 0, 6.000002, 0, 5.9655814, 0, -0.6417516, 1.9672403, 13.52809, -1.7055206)
+[node name="GUM8" parent="EmptyShelf/GUM" unique_id=530744444 instance=ExtResource("25_d8dbs")]
+transform = Transform3D(0.9997525, 0, -0.022252806, 0, 1.0000002, 0, 0.022252806, 0, 0.9997525, 0.08906937, 0.056578636, 0.0025191307)
 
 [node name="NUT" type="Node3D" parent="EmptyShelf" unique_id=1174099264]
 
@@ -202,167 +202,167 @@ transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0.71353436, 9.942286, -4.1186
 [node name="RICE" parent="EmptyShelf" unique_id=1985106654 instance=ExtResource("17_nq5w6")]
 transform = Transform3D(-2.622675e-07, -5.9999804, -0.015396578, 6.000001, -2.6226832e-07, 1.3066406e-17, -6.730058e-10, -0.015396578, 5.9999804, -0.3207016, 9.298061, 3.5524979)
 
-[node name="RICE7" parent="EmptyShelf" unique_id=681384836 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(5.5490746, -2.282037, -0.00968497, 2.282034, 5.5490837, -0.0039829044, 0.010471973, 3.086806e-10, 5.999992, 1.5538759, 10.317428, 3.5524979)
+[node name="RICE7" parent="EmptyShelf/RICE" unique_id=681384836 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(0.38033894, 0.92484725, -0.0006638174, -0.9248472, 0.38033822, -0.0009519366, -0.00062792015, 0.0009759878, 0.99999946, 0.16989422, -0.3124287, -0.00080156326)
 
-[node name="RICE17" parent="EmptyShelf" unique_id=1611626069 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(3.8942866, 0.17407402, -4.5611687, 4.5601916, 0.1117952, 3.8977175, 0.19806795, -5.996437, -0.059741694, 1.5538759, 9.675478, 1.1877213)
+[node name="RICE17" parent="EmptyShelf/RICE" unique_id=1611626069 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(0.7600319, 0.018632531, 0.6496196, -0.6491304, -0.02644767, 0.76021785, 0.0313457, -0.9994773, -0.008006183, 0.06290269, -0.31141734, -0.3949299)
 
-[node name="RICE2" parent="EmptyShelf" unique_id=2040915528 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6195008e-07, -5.992718, 0.2955113, 6.000002, -2.6226834e-07, -1.550041e-17, 1.29172095e-08, 0.2955113, 5.992718, -0.3207016, 9.729631, 3.5524979)
+[node name="RICE2" parent="EmptyShelf/RICE" unique_id=2040915528 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000002, -5.872635e-11, -2.264892e-09, -5.871925e-11, 0.99865675, -0.051814705, 2.2648927e-09, 0.051814705, 0.99865675, 0.07192826, 0, 0)
 
-[node name="RICE3" parent="EmptyShelf" unique_id=1325313291 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220212e-07, -5.9984856, -0.13481474, 6.0000005, -2.6226832e-07, -1.2069254e-15, -5.8929377e-09, -0.13481474, 5.9984856, -0.3207016, 10.151642, 3.5524979)
+[node name="RICE3" parent="EmptyShelf/RICE" unique_id=1325313291 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1, -8.663635e-12, 8.700136e-10, -8.6565295e-12, 0.99980193, 0.0199036, -8.700137e-10, -0.0199036, 0.99980193, 0.14226341, 0, 0)
 
-[node name="RICE4" parent="EmptyShelf" unique_id=703061950 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.622675e-07, -5.9999804, -0.015396578, 6.000001, -2.6226832e-07, 1.3066406e-17, -6.730058e-10, -0.015396578, 5.9999804, -0.3207016, 10.513388, 3.5524979)
+[node name="RICE4" parent="EmptyShelf/RICE" unique_id=703061950 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -3.4896402e-15, 0, 6.3154777e-17, 1, 0, 0, 0, 1, 0.20255435, 0, 0)
 
-[node name="RICE5" parent="EmptyShelf" unique_id=107588698 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6195008e-07, -5.992718, 0.2955113, 6.000002, -2.6226834e-07, -1.550041e-17, 1.29172095e-08, 0.2955113, 5.992718, -0.3207016, 10.944958, 3.5524979)
+[node name="RICE5" parent="EmptyShelf/RICE" unique_id=107588698 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000002, -5.872635e-11, -2.264892e-09, -5.871925e-11, 0.99865675, -0.051814705, 2.2648927e-09, 0.051814705, 0.99865675, 0.27448273, 0, 0)
 
-[node name="RICE6" parent="EmptyShelf" unique_id=453201025 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220215e-07, -5.998485, -0.13481472, 6.000001, -2.6226832e-07, -6.9696645e-16, -5.8929372e-09, -0.13481472, 5.998485, -0.3207016, 11.366968, 3.5524979)
+[node name="RICE6" parent="EmptyShelf/RICE" unique_id=453201025 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -8.667188e-12, 8.700136e-10, -8.65653e-12, 0.9998019, 0.019903598, -8.700137e-10, -0.019903598, 0.9998019, 0.34481776, 0, 0)
 
-[node name="RICE8" parent="EmptyShelf" unique_id=2091134057 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220215e-07, -5.998485, -0.13481472, 6.000001, -2.6226832e-07, -6.9696645e-16, -5.8929372e-09, -0.13481472, 5.998485, -0.3207016, 11.816954, 3.5524979)
+[node name="RICE8" parent="EmptyShelf/RICE" unique_id=2091134057 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -8.667188e-12, 8.700136e-10, -8.65653e-12, 0.9998019, 0.019903598, -8.700137e-10, -0.019903598, 0.9998019, 0.41981518, 0, 0)
 
-[node name="RICE10" parent="EmptyShelf" unique_id=270763657 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.622675e-07, -5.9999804, -0.015396578, 6.000001, -2.6226832e-07, 1.3066406e-17, -6.730058e-10, -0.015396578, 5.9999804, -0.3207016, 9.298061, 1.3564034)
+[node name="RICE10" parent="EmptyShelf/RICE" unique_id=270763657 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -3.4896402e-15, 0, 6.3154777e-17, 1, 0, 0, 0, 1, 0, 0.0009393692, -0.36601448)
 
-[node name="RICE11" parent="EmptyShelf" unique_id=578824668 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6195008e-07, -5.992718, 0.2955113, 6.000002, -2.6226834e-07, -1.550041e-17, 1.29172095e-08, 0.2955113, 5.992718, -0.3207016, 9.729631, 1.3564034)
+[node name="RICE11" parent="EmptyShelf/RICE" unique_id=578824668 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000002, -5.872635e-11, -2.264892e-09, -5.871925e-11, 0.99865675, -0.051814705, 2.2648927e-09, 0.051814705, 0.99865675, 0.07192826, 0.0009393692, -0.36601448)
 
-[node name="RICE12" parent="EmptyShelf" unique_id=635386492 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220212e-07, -5.9984856, -0.13481474, 6.0000005, -2.6226832e-07, -1.2069254e-15, -5.8929377e-09, -0.13481474, 5.9984856, -0.3207016, 10.151642, 1.3564034)
+[node name="RICE12" parent="EmptyShelf/RICE" unique_id=635386492 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1, -8.663635e-12, 8.700136e-10, -8.6565295e-12, 0.99980193, 0.0199036, -8.700137e-10, -0.0199036, 0.99980193, 0.14226341, 0.0009393692, -0.36601448)
 
-[node name="RICE13" parent="EmptyShelf" unique_id=710800322 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.622675e-07, -5.9999804, -0.015396578, 6.000001, -2.6226832e-07, 1.3066406e-17, -6.730058e-10, -0.015396578, 5.9999804, -0.3207016, 10.513388, 1.3564034)
+[node name="RICE13" parent="EmptyShelf/RICE" unique_id=710800322 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -3.4896402e-15, 0, 6.3154777e-17, 1, 0, 0, 0, 1, 0.20255435, 0.0009393692, -0.36601448)
 
-[node name="RICE14" parent="EmptyShelf" unique_id=1010001489 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6195008e-07, -5.992718, 0.2955113, 6.000002, -2.6226834e-07, -1.550041e-17, 1.29172095e-08, 0.2955113, 5.992718, -0.3207016, 10.944958, 1.3564034)
+[node name="RICE14" parent="EmptyShelf/RICE" unique_id=1010001489 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000002, -5.872635e-11, -2.264892e-09, -5.871925e-11, 0.99865675, -0.051814705, 2.2648927e-09, 0.051814705, 0.99865675, 0.27448273, 0.0009393692, -0.36601448)
 
-[node name="RICE15" parent="EmptyShelf" unique_id=450488765 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220215e-07, -5.998485, -0.13481472, 6.000001, -2.6226832e-07, -6.9696645e-16, -5.8929372e-09, -0.13481472, 5.998485, -0.3207016, 11.366968, 1.3564034)
+[node name="RICE15" parent="EmptyShelf/RICE" unique_id=450488765 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -8.667188e-12, 8.700136e-10, -8.65653e-12, 0.9998019, 0.019903598, -8.700137e-10, -0.019903598, 0.9998019, 0.34481776, 0.0009393692, -0.36601448)
 
-[node name="RICE16" parent="EmptyShelf" unique_id=731582069 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220215e-07, -5.998485, -0.13481472, 6.000001, -2.6226832e-07, -6.9696645e-16, -5.8929372e-09, -0.13481472, 5.998485, -0.3207016, 11.816954, 1.3564034)
+[node name="RICE16" parent="EmptyShelf/RICE" unique_id=731582069 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -8.667188e-12, 8.700136e-10, -8.65653e-12, 0.9998019, 0.019903598, -8.700137e-10, -0.019903598, 0.9998019, 0.41981518, 0.0009393692, -0.36601448)
 
-[node name="RICE9" parent="EmptyShelf" unique_id=2125977777 instance=ExtResource("17_nq5w6")]
-transform = Transform3D(-2.6220215e-07, -5.998485, -0.13481472, 6.000001, -2.6226832e-07, -6.9696645e-16, -5.8929372e-09, -0.13481472, 5.998485, -0.3207016, 12.25565, 3.5524979)
+[node name="RICE9" parent="EmptyShelf/RICE" unique_id=2125977777 instance=ExtResource("17_nq5w6")]
+transform = Transform3D(1.0000001, -8.667188e-12, 8.700136e-10, -8.65653e-12, 0.9998019, 0.019903598, -8.700137e-10, -0.019903598, 0.9998019, 0.49293125, 0, 0)
 
 [node name="BEAN4" parent="EmptyShelf" unique_id=1350642799 instance=ExtResource("17_46oyt")]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.40367603, 5.3476934, 4.1339874)
 
-[node name="BEAN5" parent="EmptyShelf" unique_id=2080519264 instance=ExtResource("17_46oyt")]
-transform = Transform3D(4.9947147, 0, 0.22984228, 0, 5, 0, -0.22984228, 0, 4.9947147, 0.8984804, 5.3476934, 4.1339874)
+[node name="BEAN5" parent="EmptyShelf/BEAN4" unique_id=2080519264 instance=ExtResource("17_46oyt")]
+transform = Transform3D(0.998943, 0, 0.045968454, 0, 1, 0, -0.045968454, 0, 0.998943, 0.2604313, 0, 0)
 
-[node name="BEAN6" parent="EmptyShelf" unique_id=668364846 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.5769386, 5.3476934, 4.1339874)
+[node name="BEAN6" parent="EmptyShelf/BEAN4" unique_id=668364846 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23465252, 0, 0)
 
-[node name="BEAN7" parent="EmptyShelf" unique_id=1116335495 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.40367603, 6.9285536, 4.1339874)
+[node name="BEAN7" parent="EmptyShelf/BEAN4" unique_id=1116335495 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.316172, 0)
 
-[node name="BEAN8" parent="EmptyShelf" unique_id=263422007 instance=ExtResource("17_46oyt")]
-transform = Transform3D(4.996072, 0, -0.19816086, 0, 5, 0, 0.19816086, 0, 4.996072, 0.8984804, 6.9285536, 4.1339874)
+[node name="BEAN8" parent="EmptyShelf/BEAN4" unique_id=263422007 instance=ExtResource("17_46oyt")]
+transform = Transform3D(0.99921435, 0, -0.03963217, 0, 1, 0, 0.03963217, 0, 0.99921435, 0.2604313, 0.316172, 0)
 
-[node name="BEAN9" parent="EmptyShelf" unique_id=915110014 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.5769386, 6.9285536, 4.1339874)
+[node name="BEAN9" parent="EmptyShelf/BEAN4" unique_id=915110014 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23465252, 0.316172, 0)
 
-[node name="BEAN10" parent="EmptyShelf" unique_id=1681577920 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.40367603, 5.3476934, 2.922268)
+[node name="BEAN10" parent="EmptyShelf/BEAN4" unique_id=1681577920 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.2423439)
 
-[node name="BEAN11" parent="EmptyShelf" unique_id=160213363 instance=ExtResource("17_46oyt")]
-transform = Transform3D(4.9458613, 0, 0.7337932, 0, 4.9999995, 0, -0.7337932, 0, 4.9458613, 0.8984804, 5.3476934, 2.922268)
+[node name="BEAN11" parent="EmptyShelf/BEAN4" unique_id=160213363 instance=ExtResource("17_46oyt")]
+transform = Transform3D(0.9891723, 0, 0.14675865, 0, 0.99999994, 0, -0.14675865, 0, 0.9891723, 0.2604313, 0, -0.2423439)
 
-[node name="BEAN16" parent="EmptyShelf" unique_id=580584807 instance=ExtResource("17_46oyt")]
-transform = Transform3D(4.9947147, 0, 0.22984228, 0, 5, 0, -0.22984228, 0, 4.9947147, 2.1401377, 5.3476934, 4.1339893)
+[node name="BEAN16" parent="EmptyShelf/BEAN4" unique_id=580584807 instance=ExtResource("17_46oyt")]
+transform = Transform3D(0.998943, 0, 0.045968454, 0, 1, 0, -0.045968454, 0, 0.998943, 0.50876284, 0, 0)
 
-[node name="BEAN17" parent="EmptyShelf" unique_id=1194251497 instance=ExtResource("17_46oyt")]
-transform = Transform3D(4.9458613, 0, 0.7337932, 0, 4.9999995, 0, -0.7337932, 0, 4.9458613, 2.1401377, 5.3476934, 2.922268)
+[node name="BEAN17" parent="EmptyShelf/BEAN4" unique_id=1194251497 instance=ExtResource("17_46oyt")]
+transform = Transform3D(0.9891723, 0, 0.14675865, 0, 0.99999994, 0, -0.14675865, 0, 0.9891723, 0.50876284, 0, -0.2423439)
 
-[node name="BEAN12" parent="EmptyShelf" unique_id=1103913693 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.5769386, 5.3476934, 2.922268)
+[node name="BEAN12" parent="EmptyShelf/BEAN4" unique_id=1103913693 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23465252, 0, -0.2423439)
 
-[node name="BEAN13" parent="EmptyShelf" unique_id=2114997832 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.40367603, 6.9285536, 2.922268)
+[node name="BEAN13" parent="EmptyShelf/BEAN4" unique_id=2114997832 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.316172, -0.2423439)
 
-[node name="BEAN14" parent="EmptyShelf" unique_id=1652410717 instance=ExtResource("17_46oyt")]
-transform = Transform3D(4.894864, 0, -1.0199536, 0, 5, 0, 1.0199536, 0, 4.894864, 0.8984804, 6.9285536, 2.922268)
+[node name="BEAN14" parent="EmptyShelf/BEAN4" unique_id=1652410717 instance=ExtResource("17_46oyt")]
+transform = Transform3D(0.97897285, 0, -0.20399073, 0, 1, 0, 0.20399073, 0, 0.97897285, 0.2604313, 0.316172, -0.2423439)
 
-[node name="BEAN15" parent="EmptyShelf" unique_id=767376136 instance=ExtResource("17_46oyt")]
-transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.5769386, 6.9285536, 2.922268)
+[node name="BEAN15" parent="EmptyShelf/BEAN4" unique_id=767376136 instance=ExtResource("17_46oyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23465252, 0.316172, -0.2423439)
 
 [node name="JERKY" parent="EmptyShelf" unique_id=1166292068 instance=ExtResource("17_8bkx2")]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 1.0508718, 14.107387, -0.59378624)
 
-[node name="JERKY3" parent="EmptyShelf" unique_id=172724029 instance=ExtResource("17_8bkx2")]
-transform = Transform3D(-2.5391446e-07, 5.8088856, -1.50228, -6, -2.6226832e-07, 6.090365e-15, -6.566674e-08, 1.50228, 5.8088856, 0.53160286, 15.660244, -0.59378624)
+[node name="JERKY3" parent="EmptyShelf/JERKY" unique_id=172724029 instance=ExtResource("17_8bkx2")]
+transform = Transform3D(-4.231908e-08, 0.96814764, -0.25038, -1, -4.371139e-08, 1.0150609e-15, -1.0944457e-08, 0.25038, 0.96814764, -0.08654499, 0.2588098, 0)
 
-[node name="JERKY4" parent="EmptyShelf" unique_id=119098687 instance=ExtResource("17_8bkx2")]
-transform = Transform3D(0.041887634, 5.9998536, -2.6226195e-07, 0, -2.6226832e-07, -6, -5.9998536, 0.041887634, -1.8309665e-09, 0.53160286, 13.795535, 0.6869526)
+[node name="JERKY4" parent="EmptyShelf/JERKY" unique_id=119098687 instance=ExtResource("17_8bkx2")]
+transform = Transform3D(0.0069812723, 0.9999756, -4.3710326e-08, 0, -4.371139e-08, -1, -0.9999756, 0.0069812723, -3.051611e-10, -0.08654499, -0.05197525, 0.21345663)
 
-[node name="JERKY2" parent="EmptyShelf" unique_id=879499953 instance=ExtResource("17_8bkx2")]
-transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -0.13553238, 14.107387, -0.59378624)
+[node name="JERKY2" parent="EmptyShelf/JERKY" unique_id=879499953 instance=ExtResource("17_8bkx2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19773412, 0, 0)
 
 [node name="TACK" parent="EmptyShelf" unique_id=1886218364 instance=ExtResource("17_w8id7")]
 transform = Transform3D(5.999009, 0, 0.10902174, 0, 6, 0, -0.10902174, 0, 5.999009, -0.041734695, 13.608113, 3.1916924)
 
-[node name="TACK5" parent="EmptyShelf" unique_id=1601037215 instance=ExtResource("17_w8id7")]
-transform = Transform3D(5.9600368, 0, 0.69134736, 0, 6, 0, -0.69134736, 0, 5.9600368, 1.6276493, 13.608113, 2.9656067)
+[node name="TACK5" parent="EmptyShelf/TACK" unique_id=1601037215 instance=ExtResource("17_w8id7")]
+transform = Transform3D(0.9952691, 0, 0.097156264, 0, 0.99999994, 0, -0.097156264, 0, 0.9952691, 0.27886963, 0, -0.032619)
+
+[node name="TACK2" parent="EmptyShelf/TACK" unique_id=1281560915 instance=ExtResource("17_w8id7")]
+transform = Transform3D(0.99971884, 0, 0.023710737, 0, 0.99999994, 0, -0.023710737, 0, 0.99971884, -0.0025060177, 0.19381762, 0.010649204)
+
+[node name="TACK3" parent="EmptyShelf/TACK" unique_id=1430022381 instance=ExtResource("17_w8id7")]
+transform = Transform3D(0.9998349, 0, -0.018170292, 0, 0.99999994, 0, 0.018170292, 0, 0.9998349, -0.2868893, 0, -0.0052137375)
+
+[node name="TACK4" parent="EmptyShelf/TACK" unique_id=1219024766 instance=ExtResource("17_w8id7")]
+transform = Transform3D(0.9998349, 0, -0.018170292, 0, 0.99999994, 0, 0.018170292, 0, 0.9998349, -0.28939557, 0.19381762, 0.0054359436)
+
+[node name="TACK6" parent="EmptyShelf/TACK" unique_id=1998258392 instance=ExtResource("17_w8id7")]
+transform = Transform3D(0.99971884, 0, 0.023710737, 0, 0.99999994, 0, -0.023710737, 0, 0.99971884, -0.0025060177, 0.19381762, 0.010649204)
+
+[node name="TACK7" parent="EmptyShelf/TACK" unique_id=1057027072 instance=ExtResource("17_w8id7")]
+transform = Transform3D(0.9998349, 0, -0.018170292, 0, 0.99999994, 0, 0.018170292, 0, 0.9998349, -0.28939557, 0.19381762, 0.0054359436)
 
 [node name="FLAKES" parent="EmptyShelf" unique_id=881038398 instance=ExtResource("17_q6gua")]
 transform = Transform3D(5.9854593, 0, -0.417465, 0, 6, 0, 0.417465, 0, 5.9854593, 1.6065092, 14.469473, -3.8268547)
 
-[node name="FLAKES6" parent="EmptyShelf" unique_id=277098684 instance=ExtResource("17_q6gua")]
-transform = Transform3D(5.9854593, 0, -0.417465, 0, 6, 0, 0.417465, 0, 5.9854593, 2.3142023, 14.469473, -3.8268547)
+[node name="FLAKES6" parent="EmptyShelf/FLAKES" unique_id=277098684 instance=ExtResource("17_q6gua")]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0.11766279, 0, -0.0082063675)
 
-[node name="FLAKES2" parent="EmptyShelf" unique_id=2098224441 instance=ExtResource("17_q6gua")]
-transform = Transform3D(-0.07336937, 0, -5.999552, 0, 6, 0, 5.999552, 0, -0.07336937, 0.23465347, 14.609146, -4.681015)
+[node name="FLAKES2" parent="EmptyShelf/FLAKES" unique_id=2098224441 instance=ExtResource("17_q6gua")]
+transform = Transform3D(0.057373706, 0, -0.99835277, 0, 0.99999994, 0, 0.99835277, 0, 0.057373706, -0.23799372, 0.023278952, -0.12610626)
 
-[node name="FLAKES3" parent="EmptyShelf" unique_id=2053168950 instance=ExtResource("17_q6gua")]
-transform = Transform3D(-0.07336937, 0, -5.999552, 0, 6, 0, 5.999552, 0, -0.07336937, 0.23465347, 14.609146, -3.859457)
+[node name="FLAKES3" parent="EmptyShelf/FLAKES" unique_id=2053168950 instance=ExtResource("17_q6gua")]
+transform = Transform3D(0.057373706, 0, -0.99835277, 0, 0.99999994, 0, 0.99835277, 0, 0.057373706, -0.22846675, 0.023278952, 0.010488033)
 
-[node name="FLAKES4" parent="EmptyShelf" unique_id=1057694937 instance=ExtResource("17_q6gua")]
-transform = Transform3D(-0.07336937, 0, -5.999552, 0, 6, 0, 5.999552, 0, -0.07336937, 0.23465347, 14.609146, -3.02458)
+[node name="FLAKES4" parent="EmptyShelf/FLAKES" unique_id=1057694937 instance=ExtResource("17_q6gua")]
+transform = Transform3D(0.057373706, 0, -0.99835277, 0, 0.99999994, 0, 0.99835277, 0, 0.057373706, -0.21878529, 0.023278952, 0.14929724)
 
-[node name="FLAKES5" parent="EmptyShelf" unique_id=291863324 instance=ExtResource("17_q6gua")]
-transform = Transform3D(-0.07336937, 0, -5.999552, 0, 6, 0, 5.999552, 0, -0.07336937, 0.13620186, 14.609146, -2.2924213)
-
-[node name="TACK2" parent="EmptyShelf" unique_id=1281560915 instance=ExtResource("17_w8id7")]
-transform = Transform3D(5.9947376, 0, 0.25123203, 0, 6, 0, -0.25123203, 0, 5.9947376, -0.055607796, 14.771019, 3.2558517)
-
-[node name="TACK3" parent="EmptyShelf" unique_id=1430022381 instance=ExtResource("17_w8id7")]
-transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -1.7633553, 13.608113, 3.1916924)
-
-[node name="TACK4" parent="EmptyShelf" unique_id=1219024766 instance=ExtResource("17_w8id7")]
-transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -1.7772293, 14.771019, 3.2558517)
-
-[node name="TACK6" parent="EmptyShelf" unique_id=1998258392 instance=ExtResource("17_w8id7")]
-transform = Transform3D(5.9947376, 0, 0.25123203, 0, 6, 0, -0.25123203, 0, 5.9947376, -0.055607796, 14.771019, 3.2558517)
-
-[node name="TACK7" parent="EmptyShelf" unique_id=1057027072 instance=ExtResource("17_w8id7")]
-transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -1.7772293, 14.771019, 3.2558517)
+[node name="FLAKES5" parent="EmptyShelf/FLAKES" unique_id=291863324 instance=ExtResource("17_q6gua")]
+transform = Transform3D(0.057373706, 0, -0.99835277, 0, 0.99999994, 0, 0.99835277, 0, 0.057373706, -0.22666407, 0.023278952, 0.2721696)
 
 [node name="PEAR" parent="EmptyShelf" unique_id=2052193622 instance=ExtResource("22_852rn")]
 transform = Transform3D(-0.7109191, 0, -5.957734, -0.93898815, 5.9250097, 0.11204672, 5.883272, 0.94564974, -0.70203376, -0.24655819, 10.331397, -0.14273071)
 
-[node name="PEAR2" parent="EmptyShelf" unique_id=56141563 instance=ExtResource("22_852rn")]
-transform = Transform3D(-0.7109191, 0, -5.957734, -0.93898815, 5.9250097, 0.11204672, 5.883272, 0.94564974, -0.70203376, -0.24655819, 10.331397, -0.76709366)
+[node name="PEAR2" parent="EmptyShelf/PEAR" unique_id=56141563 instance=ExtResource("22_852rn")]
+transform = Transform3D(1, 0, 7.450581e-09, 0, 0.99999994, 0, 1.4901161e-08, 0, 1, -0.102036, -0.016400814, 0.012175798)
 
-[node name="PEAR3" parent="EmptyShelf" unique_id=1896456415 instance=ExtResource("22_852rn")]
-transform = Transform3D(-0.7109191, 0, -5.957734, -0.93898815, 5.9250097, 0.11204672, 5.883272, 0.94564974, -0.70203376, -0.24655819, 10.331397, -1.3752537)
+[node name="PEAR3" parent="EmptyShelf/PEAR" unique_id=1896456415 instance=ExtResource("22_852rn")]
+transform = Transform3D(1, 0, 7.450581e-09, 0, 0.99999994, 0, 1.4901161e-08, 0, 1, -0.20142412, -0.03237605, 0.024035454)
 
-[node name="PEAR4" parent="EmptyShelf" unique_id=195978284 instance=ExtResource("22_852rn")]
-transform = Transform3D(-0.7109191, 0, -5.957734, -0.93898815, 5.9250097, 0.11204672, 5.883272, 0.94564974, -0.70203376, -0.24655819, 10.331397, -2.0229588)
+[node name="PEAR4" parent="EmptyShelf/PEAR" unique_id=195978284 instance=ExtResource("22_852rn")]
+transform = Transform3D(1, 0, 7.450581e-09, 0, 0.99999994, 0, 1.4901161e-08, 0, 1, -0.30727482, -0.04938984, 0.036666393)
 
-[node name="PEAR5" parent="EmptyShelf" unique_id=1943960002 instance=ExtResource("22_852rn")]
-transform = Transform3D(-0.7109191, 0, -5.957734, -0.93898815, 5.9250097, 0.11204672, 5.883272, 0.94564974, -0.70203376, -0.24655819, 10.190395, -2.6540146)
+[node name="PEAR5" parent="EmptyShelf/PEAR" unique_id=1943960002 instance=ExtResource("22_852rn")]
+transform = Transform3D(1, 0, 7.450581e-09, 0, 0.99999994, 0, 1.4901161e-08, 0, 1, -0.40672684, -0.08917308, 0.048533678)
 
-[node name="PEAR6" parent="EmptyShelf" unique_id=266232830 instance=ExtResource("22_852rn")]
-transform = Transform3D(5.5165005, -2.352987, -0.17799748, 2.354023, 5.51893, 0, 0.16372591, -0.06983502, 5.9973598, 1.3184395, 10.159666, -1.3646698)
+[node name="PEAR6" parent="EmptyShelf/PEAR" unique_id=266232830 instance=ExtResource("22_852rn")]
+transform = Transform3D(-0.1435817, -0.108896844, 0.983629, 0.3917344, 0.90649104, 0.15753894, -0.9088062, 0.40794098, -0.08749688, -0.22612, -0.060361862, -0.23570085)
 
-[node name="PEAR7" parent="EmptyShelf" unique_id=239885040 instance=ExtResource("22_852rn")]
-transform = Transform3D(5.5165005, -2.352987, -0.17799748, 2.354023, 5.51893, 0, 0.16372591, -0.06983502, 5.9973598, 1.8331709, 10.159666, -1.3646698)
+[node name="PEAR7" parent="EmptyShelf/PEAR" unique_id=239885040 instance=ExtResource("22_852rn")]
+transform = Transform3D(-0.1435817, -0.108896844, 0.983629, 0.3917344, 0.90649104, 0.15753894, -0.9088062, 0.40794098, -0.08749688, -0.23628473, -0.060361862, -0.32088494)
 
 [node name="CORN" type="Node3D" parent="EmptyShelf" unique_id=166257434]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4620743, 5.442117, 1.6421814)
