@@ -6,6 +6,9 @@ const bobFreq = 2.0
 const bobAmp = 0.08
 var can_look := true
 
+@onready var hand_anchor: Node3D = $HandAnchor
+@onready var held_model: Node3D = $HandAnchor/HeldModel
+
 @export var horizontal_limit := 60.0
 var initial_horizontal_rotation: float
 
@@ -30,13 +33,10 @@ func _input(event: InputEvent):
 			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		
 		rotation_degrees.y -= event.screen_relative.x * sensitivity
 		var min_rotation = initial_horizontal_rotation - horizontal_limit
 		var max_rotation = initial_horizontal_rotation + horizontal_limit
-
 		rotation_degrees.y = clampf(rotation_degrees.y, min_rotation, max_rotation)
-		
 		rotation_degrees.x -= event.screen_relative.y * sensitivity
 		rotation_degrees.x = clampf(rotation_degrees.x, -90, 90)
 		
@@ -44,9 +44,10 @@ func _input(event: InputEvent):
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 			raycast.force_raycast_update()
 			if raycast.is_colliding():
-				var target = raycast.get_collider()
-				if target is Interactable:
-					target.interact()
+				handle_interaction(raycast.get_collider())
+			else:
+				try_cursor_interaction(event.position)
+				get_viewport().set_input_as_handled()
 
 func _unhandled_input(_event: InputEvent) -> void:
 	if not can_look:
@@ -57,6 +58,27 @@ func _unhandled_input(_event: InputEvent) -> void:
 	
 	if Input.is_action_pressed("escape"):
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		
+func set_shelf_mode(enabled: bool) -> void:
+	can_look = enabled
+	if enabled:
+		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func set_look_enabled(enabled: bool):
 	can_look = enabled
+	
+func try_cursor_interaction(screen_position: Vector2):
+	var origin = project_ray_origin(screen_position)
+	var direction = project_ray_normal(screen_position)
+	var query = PhysicsRayQueryParameters3D.create(origin, origin + direction * 5.0)
+	query.collide_with_areas = true
+	query.collision_mask = raycast.collision_mask
+	var hit = get_world_3d().direct_space_state.intersect_ray(query)
+	if not hit.is_empty():
+		handle_interaction(hit.collider)
+
+func handle_interaction(target):
+	if target is food_grab:
+		target.pickup_to(held_model)
+	elif target is Interactable:
+		target.interact()

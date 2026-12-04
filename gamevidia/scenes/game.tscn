@@ -32,7 +32,7 @@ environment = SubResource("Environment_xigk5")
 
 [node name="MORSCOD" parent="." unique_id=1089665748 instance=ExtResource("2_lbhrr")]
 
-[node name="ViewTarget" parent="MORSCOD" index="21" unique_id=87517423]
+[node name="ViewTarget" parent="MORSCOD" index="25" unique_id=87517423]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.7271757, 11.748394, 27.462214)
 
 [node name="player" parent="." unique_id=1712394249 instance=ExtResource("3_iywne")]

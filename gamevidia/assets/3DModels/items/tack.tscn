@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://coxkd8mql1wvt"]
 
 [ext_resource type="Texture2D" uid="uid://83wcweinpgtb" path="res://assets/3DModels/items/TACK_TACK.png" id="1_wbfin"]
+[ext_resource type="Script" uid="uid://cobghfrvjydi" path="res://scripts/food_grab.gd" id="2_fsumw"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1orsi"]
 resource_name = "TACK"
@@ -48,10 +49,13 @@ data = PackedVector3Array(-0.00054702157, 0.12619041, -0.22078669, -0.10436626, 
 [node name="TACK" type="Node3D" unique_id=1886218364]
 transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 0, 0, 0)
 
-[node name="TACK" type="MeshInstance3D" parent="." unique_id=1123160939]
+[node name="Model" type="Node3D" parent="." unique_id=1460464632]
+
+[node name="TACK" type="MeshInstance3D" parent="Model" unique_id=1123160939]
 mesh = SubResource("ArrayMesh_7ujhu")
 
 [node name="@StaticBody3D@31970" type="StaticBody3D" parent="." unique_id=1783749861]
+script = ExtResource("2_fsumw")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="@StaticBody3D@31970" unique_id=1712778369]
 shape = SubResource("ConcavePolygonShape3D_ojdcy")

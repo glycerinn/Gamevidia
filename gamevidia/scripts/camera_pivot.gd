@@ -5,6 +5,9 @@ extends Node3D
 @export var rotation_duration := 0.8
 @export var normal_fov := 75.0
 @export var zoom_fov := 45.0
+@export var normal_hand_position := Vector3(0.35, -0.3, -0.6)
+@export var zoom_hand_position := Vector3(0.35, -0.3, -0.6)
+@onready var hand_anchor: Node3D = $Camera3D/HandAnchor
 
 @export var zoom_camera_position := Vector3.ZERO
 @export var zoom_camera_rotation := Vector3.ZERO
@@ -16,7 +19,7 @@ var saved_pivot_rotation: Vector3
 var saved_camera_position: Vector3
 var saved_camera_rotation: Vector3
 var original_fov: float
-
+var target_hand_position: Vector3
 var is_turned := false
 var is_turning := false
 
@@ -47,6 +50,7 @@ func toggle_camera():
 		target_camera_rotation = zoom_camera_rotation * (PI / 180.0)
 		target_camera_position = zoom_camera_position
 		target_fov = zoom_fov
+		target_hand_position = zoom_hand_position
 
 	else:
 		target_position = saved_pivot_position
@@ -54,6 +58,7 @@ func toggle_camera():
 		target_camera_position = saved_camera_position
 		target_camera_rotation = saved_camera_rotation
 		target_fov = original_fov
+		target_hand_position = normal_hand_position
 
 	var tween = create_tween()
 	tween.set_trans(Tween.TRANS_SINE)
@@ -64,12 +69,18 @@ func toggle_camera():
 	tween.tween_property(self, "global_rotation", target_rotation, rotation_duration)
 	tween.tween_property(camera, "rotation", target_camera_rotation, rotation_duration)
 	tween.tween_property(camera, "fov", target_fov, rotation_duration)
-
+	tween.tween_property(hand_anchor, "position", target_hand_position, rotation_duration)
 	await tween.finished
-
 	is_turned = !is_turned
-
-	if not is_turned:
-		camera.set_look_enabled(true)
-
+	if is_turned:
+		camera.set_shelf_mode(true)
 	is_turning = false
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_T:
+			toggle_camera()
+
+func update_hand_position():
+	var t = inverse_lerp(normal_fov, zoom_fov, camera.fov)
+	hand_anchor.position = normal_hand_position.lerp(zoom_hand_position, t)

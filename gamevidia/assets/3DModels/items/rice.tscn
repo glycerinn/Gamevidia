@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://h1feu7586xlp"]
 
 [ext_resource type="Texture2D" uid="uid://cvjjgfs6rbidn" path="res://assets/3DModels/items/RICE_RICE.png" id="1_06gni"]
+[ext_resource type="Script" uid="uid://cobghfrvjydi" path="res://scripts/food_grab.gd" id="2_r6t12"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_unl46"]
 resource_name = "Material.003"
@@ -48,10 +49,13 @@ data = PackedVector3Array(-0.0061613554, -0.23374249, 0.0003954172, -0.000722961
 [node name="RICE" type="Node3D" unique_id=1985106654]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
 
-[node name="RICE" type="MeshInstance3D" parent="." unique_id=2089233430]
+[node name="Model" type="Node3D" parent="." unique_id=1345286165]
+
+[node name="RICE" type="MeshInstance3D" parent="Model" unique_id=2089233430]
 mesh = SubResource("ArrayMesh_crjx3")
 
 [node name="@StaticBody3D@20955" type="StaticBody3D" parent="." unique_id=2074456418]
+script = ExtResource("2_r6t12")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="@StaticBody3D@20955" unique_id=1628109909]
 shape = SubResource("ConcavePolygonShape3D_tmoka")
