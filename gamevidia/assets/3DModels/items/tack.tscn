@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://83wcweinpgtb" path="res://assets/3DModels/items/TACK_TACK.png" id="1_wbfin"]
 [ext_resource type="Script" uid="uid://cobghfrvjydi" path="res://scripts/food_grab.gd" id="2_fsumw"]
+[ext_resource type="Resource" uid="uid://cr7xwtkitm0fx" path="res://Foodstuff/tack.tres" id="3_i4oc8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1orsi"]
 resource_name = "TACK"
@@ -56,6 +57,7 @@ mesh = SubResource("ArrayMesh_7ujhu")
 
 [node name="@StaticBody3D@31970" type="StaticBody3D" parent="." unique_id=1783749861]
 script = ExtResource("2_fsumw")
+food_data = ExtResource("3_i4oc8")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="@StaticBody3D@31970" unique_id=1712778369]
 shape = SubResource("ConcavePolygonShape3D_ojdcy")

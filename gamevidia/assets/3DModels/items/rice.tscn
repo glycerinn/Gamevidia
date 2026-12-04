@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cvjjgfs6rbidn" path="res://assets/3DModels/items/RICE_RICE.png" id="1_06gni"]
 [ext_resource type="Script" uid="uid://cobghfrvjydi" path="res://scripts/food_grab.gd" id="2_r6t12"]
+[ext_resource type="Resource" uid="uid://dqdao4pojcuvs" path="res://Foodstuff/rice.tres" id="3_6y5oj"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_unl46"]
 resource_name = "Material.003"
@@ -56,6 +57,7 @@ mesh = SubResource("ArrayMesh_crjx3")
 
 [node name="@StaticBody3D@20955" type="StaticBody3D" parent="." unique_id=2074456418]
 script = ExtResource("2_r6t12")
+food_data = ExtResource("3_6y5oj")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="@StaticBody3D@20955" unique_id=1628109909]
 shape = SubResource("ConcavePolygonShape3D_tmoka")

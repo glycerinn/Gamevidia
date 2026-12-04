@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://sxejbthy2yln" path="res://assets/3DModels/items/STEAK_STEAK.png" id="1_ix6tx"]
 [ext_resource type="Script" uid="uid://cobghfrvjydi" path="res://scripts/food_grab.gd" id="2_qmevu"]
+[ext_resource type="Resource" uid="uid://npgjbyauq7ro" path="res://Foodstuff/beef_can.tres" id="3_67iql"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qvm7l"]
 resource_name = "STEAK"
@@ -58,6 +59,7 @@ mesh = SubResource("ArrayMesh_wenun")
 [node name="@StaticBody3D@20962" type="StaticBody3D" parent="." unique_id=200814364]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075791515, 0)
 script = ExtResource("2_qmevu")
+food_data = ExtResource("3_67iql")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="@StaticBody3D@20962" unique_id=486009695]
 shape = SubResource("ConcavePolygonShape3D_c5qtm")
