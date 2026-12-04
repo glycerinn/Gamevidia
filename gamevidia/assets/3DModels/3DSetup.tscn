@@ -30,19 +30,59 @@
 [ext_resource type="PackedScene" uid="uid://bsv4pjkhhqa6w" path="res://assets/3DModels/items/steak.tscn" id="26_8arvd"]
 [ext_resource type="PackedScene" uid="uid://cpy5rnxiygaa8" path="res://assets/3DModels/items/tuna.tscn" id="28_8arvd"]
 
+[sub_resource type="Environment" id="Environment_4kxuq"]
+background_mode = 1
+ambient_light_source = 2
+ambient_light_color = Color(0.14117648, 0.06666667, 0.023529412, 1)
+ambient_light_energy = 0.3
+tonemap_mode = 3
+ssao_enabled = true
+ssao_radius = 1.5
+ssao_intensity = 3.0
+adjustment_enabled = true
+adjustment_contrast = 1.15
+adjustment_saturation = 1.1
+
 [node name="MORSCOD" type="Node3D" unique_id=1089665748]
 
 [node name="Light" type="OmniLight3D" parent="." unique_id=211472428]
-transform = Transform3D(-0.2908647, -0.77110094, 0.56639314, -0.05518904, 0.6045247, 0.79467237, -0.95517117, 0.19988346, -0.2183912, 0.89948654, 12.007561, 1.7615623)
+transform = Transform3D(-1.352307, -2.0610945, -0.010870813, -0.25658843, 1.6158487, -0.015252189, -4.4408436, 0.5342733, 0.0041915933, 9.00916, 12.889242, 1.7615623)
+light_color = Color(1, 0.79415405, 0.67335945, 1)
+light_energy = 100.0
+shadow_enabled = true
+omni_range = 4096.0
+omni_attenuation = 1.949
+
+[node name="Light2" type="OmniLight3D" parent="." unique_id=346995882]
+transform = Transform3D(-0.41384372, -0.12865134, -0.90121156, -0.77635896, 0.5668479, 0.27559072, 0.4753948, 0.81371516, -0.33446604, -4.6416245, 11.11371, 27.15408)
+light_color = Color(1, 0.7392056, 0.58795965, 1)
+light_energy = 79.57747
+shadow_enabled = true
+omni_range = 4096.0
+omni_attenuation = 2.0
+
+[node name="Light3" type="OmniLight3D" parent="." unique_id=93623765]
+transform = Transform3D(-0.41384372, -0.1286513, -0.90121156, -0.77635896, 0.5668479, 0.27559075, 0.4753948, 0.81371516, -0.33446604, -10.070502, 12.732074, -12.29705)
 light_energy = 50.0
+shadow_enabled = true
 omni_range = 21.927
 omni_attenuation = 1.949
 
-[node name="Light" type="OmniLight3D" parent="Light" unique_id=346995882]
-transform = Transform3D(-0.29086453, -0.7711008, 0.566393, -0.055189095, 0.60452455, 0.79467225, -0.95517105, 0.1998833, -0.21839118, -20.345747, 9.679282, -10.031211)
-light_energy = 79.57747
+[node name="Light4" type="OmniLight3D" parent="." unique_id=614682060]
+transform = Transform3D(0.9882839, 0.061205603, -0.13981761, -0.06870524, 0.99641055, -0.049452722, 0.13628897, 0.058479525, 0.9889416, 6.10178, 13.876874, -20.359661)
+light_color = Color(1, 0.68916667, 0.5026696, 1)
+light_energy = 50.0
+shadow_enabled = true
 omni_range = 4096.0
-omni_attenuation = 2.0
+omni_attenuation = 1.949
+
+[node name="Light5" type="OmniLight3D" parent="." unique_id=1806400469]
+transform = Transform3D(0.9534442, 0.11329795, -0.27947778, -0.14309876, 0.9857369, -0.08857487, 0.2654562, 0.124444105, 0.95605797, 7.9586344, 13.36264, 23.3376)
+light_color = Color(1, 0.68916667, 0.5026696, 1)
+light_energy = 50.0
+shadow_enabled = true
+omni_range = 4096.0
+omni_attenuation = 1.949
 
 [node name="Node3D" parent="." unique_id=278561760 instance=ExtResource("1_8xuag")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0030794144, 0, 0.018976212)
@@ -57,7 +97,7 @@ transform = Transform3D(0.2969427, 0, -0.9548953, 0, 1, 0, 0.9548953, 0, 0.29694
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.288998, 0, -8.036281)
 
 [node name="Node3D4" parent="." unique_id=1136512997 instance=ExtResource("5_ov1nd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 30.23814)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.242976, 0, 30.23814)
 
 [node name="Node3D9" parent="." unique_id=1088348740 instance=ExtResource("5_ov1nd")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.673151, 0, -26.983355)
@@ -480,3 +520,6 @@ transform = Transform3D(0.81056273, 0, 0.58565176, 0, 1, 0, -0.58565176, 0, 0.81
 
 [node name="ViewTarget" type="Marker3D" parent="." unique_id=87517423]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39501858, 12.371905, 27.462214)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1385057740]
+environment = SubResource("Environment_4kxuq")
