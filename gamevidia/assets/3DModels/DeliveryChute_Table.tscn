@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bacgpvih846kj" path="res://assets/3DModels/textures/delivery.png" id="1_a4t2c"]
 [ext_resource type="Texture2D" uid="uid://bdd8mt6t8o07f" path="res://assets/3DModels/textures/table.png" id="2_ud0nu"]
+[ext_resource type="Script" uid="uid://dvwok1pyjjj2j" path="res://scripts/food_drop.gd" id="3_ud0nu"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rr7up"]
 resource_name = "m_9daf858e-cb42-d802-43eb-4e35ff90f11d.001"
@@ -83,6 +84,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_cosda")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_bjqgx"]
+size = Vector3(14.360073, 8.461121, 37.098633)
+
 [node name="DeliveryTable" type="Node3D" unique_id=1887167269]
 
 [node name="Delivery" type="MeshInstance3D" parent="." unique_id=635826288]
@@ -92,3 +96,13 @@ mesh = SubResource("ArrayMesh_xky1s")
 [node name="Table" type="MeshInstance3D" parent="." unique_id=330465566]
 transform = Transform3D(10, 0, 0, 0, 0, -10, 0, 10, 0, 0, 0, 1.5545775)
 mesh = SubResource("ArrayMesh_ca4qs")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=862032305]
+script = ExtResource("3_ud0nu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=896036035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0726185, 3.7305603, 2.0073242)
+shape = SubResource("BoxShape3D_bjqgx")
+
+[node name="PlacedFood" type="Marker3D" parent="Area3D" unique_id=1454127014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.831951, 9.07459, 14.749413)

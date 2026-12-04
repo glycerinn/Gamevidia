@@ -80,5 +80,7 @@ func try_cursor_interaction(screen_position: Vector2):
 func handle_interaction(target):
 	if target is food_grab:
 		target.pickup_to(held_model)
+	elif target.is_in_group("food_drop_spot"):
+		target.place_food(held_model)
 	elif target is Interactable:
 		target.interact()
