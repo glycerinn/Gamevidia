@@ -23,6 +23,19 @@ visible = false
 [node name="Node3D6" parent="Map/MORSCOD" index="8" unique_id=206722446]
 visible = false
 
+[node name="Node3D13" parent="Map/MORSCOD" index="11" unique_id=1798688771]
+visible = false
+
+[node name="MorseCode" parent="Map/MORSCOD/Node3D13" index="0" unique_id=1062171053]
+visible = false
+script = null
+
+[node name="CollisionShape3D" parent="Map/MORSCOD/Node3D13/MorseCode" index="0" unique_id=1716765854]
+visible = false
+
+[node name="MorseCode2" parent="Map/MORSCOD/Node3D13" index="1" unique_id=644030020]
+visible = false
+
 [node name="HologramMascot" parent="Map/MORSCOD" index="12" unique_id=1380376453]
 visible = false
 
@@ -90,3 +103,4 @@ centered = false
 [connection signal="close_requested" from="credits_window" to="credits_window" method="_on_close_requested"]
 
 [editable path="Map/MORSCOD"]
+[editable path="Map/MORSCOD/Node3D13"]
