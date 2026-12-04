@@ -1,12 +1,34 @@
 [gd_scene format=3 uid="uid://cshwm1h1ulpod"]
 
 [ext_resource type="Script" uid="uid://di3s6olwg30xc" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="PackedScene" uid="uid://2suhyu7j27ms" path="res://assets/3DModels/3DSetup.tscn" id="2_8ln24"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://b20ikv3lg7ghe" path="res://icon.svg" id="3_bqqt6"]
+[ext_resource type="Script" uid="uid://dneoy3sr2kp8e" path="res://scripts/mmCamera.gd" id="3_rtw2f"]
 [ext_resource type="Script" uid="uid://cnr7higo40kuh" path="res://scripts/credits_window.gd" id="3_wu84c"]
 
 [node name="MainMenu" type="Node2D" unique_id=72395550]
 script = ExtResource("1_l6cm7")
+
+[node name="Map" type="Node3D" parent="." unique_id=1560931644]
+
+[node name="MORSCOD" parent="Map" unique_id=1089665748 instance=ExtResource("2_8ln24")]
+
+[node name="Light" parent="Map/MORSCOD" index="0" unique_id=211472428]
+transform = Transform3D(-0.2908647, -0.77110094, 0.56639314, -0.05518904, 0.6045247, 0.79467237, -0.95517117, 0.19988346, -0.2183912, 2.6227427, 12.059521, 13.67507)
+
+[node name="Light" parent="Map/MORSCOD/Light" index="0" unique_id=346995882]
+visible = false
+
+[node name="Node3D6" parent="Map/MORSCOD" index="8" unique_id=206722446]
+visible = false
+
+[node name="HologramMascot" parent="Map/MORSCOD" index="12" unique_id=1380376453]
+visible = false
+
+[node name="MainMenuCam" type="Camera3D" parent="Map/MORSCOD" unique_id=1446005090]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 1.8536263, 9.7727585, 12.236332)
+script = ExtResource("3_rtw2f")
 
 [node name="Button_Manager" type="Control" parent="." unique_id=641780362]
 custom_minimum_size = Vector2(1, 1)
@@ -14,35 +36,34 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 1.0
 offset_bottom = 1.0
+mouse_filter = 2
 
 [node name="Start" type="Button" parent="Button_Manager" unique_id=1454005465]
 layout_mode = 1
-offset_left = 392.00006
-offset_top = 96.0
-offset_right = 584.0001
-offset_bottom = 165.0
+offset_left = 392.99997
+offset_top = 323.0
+offset_right = 585.00006
+offset_bottom = 392.0
 scale = Vector2(0.9588989, 1.0658326)
 text = "Start"
 
 [node name="Credits" type="Button" parent="Button_Manager" unique_id=372547190]
 layout_mode = 1
-offset_left = 392.00006
-offset_top = 208.0
-offset_right = 584.00006
-offset_bottom = 277.0
+offset_left = 392.00003
+offset_top = 382.0
+offset_right = 584.0
+offset_bottom = 451.0
 scale = Vector2(0.9588989, 1.0658326)
 text = "Credits"
-metadata/_edit_use_anchors_ = true
 
 [node name="Quit" type="Button" parent="Button_Manager" unique_id=1795804695]
 layout_mode = 1
-offset_left = 392.00006
-offset_top = 328.00003
-offset_right = 584.00006
-offset_bottom = 397.00003
+offset_left = 392.0
+offset_top = 444.99997
+offset_right = 584.0
+offset_bottom = 514.0
 scale = Vector2(0.9588988, 1.0658325)
 text = "Quit"
-metadata/_edit_use_anchors_ = true
 
 [node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_ekxnf")]
 visible = false
@@ -67,3 +88,5 @@ centered = false
 [connection signal="pressed" from="Button_Manager/Quit" to="." method="_on_quit_pressed"]
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
 [connection signal="close_requested" from="credits_window" to="credits_window" method="_on_close_requested"]
+
+[editable path="Map/MORSCOD"]
