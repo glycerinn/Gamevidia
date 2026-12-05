@@ -12,12 +12,25 @@ script = ExtResource("1_l6cm7")
 
 [node name="Map" type="Node3D" parent="." unique_id=1560931644]
 
+[node name="AreaLight3D" type="AreaLight3D" parent="Map" unique_id=514787975]
+transform = Transform3D(0.5214956, -0.04168121, 0.8522353, 8.73184e-08, -0.99880606, -0.04884977, 0.853254, 0.025475014, -0.520873, -5.0173044, 12.058668, 16.695808)
+light_energy = 6.496
+light_indirect_energy = 0.47
+area_range = 10.548
+
 [node name="MORSCOD" parent="Map" unique_id=1089665748 instance=ExtResource("2_8ln24")]
 
 [node name="Light" parent="Map/MORSCOD" index="0" unique_id=211472428]
 transform = Transform3D(-0.2908647, -0.77110094, 0.56639314, -0.05518904, 0.6045247, 0.79467237, -0.95517117, 0.19988346, -0.2183912, 2.6227427, 12.059521, 13.67507)
+visible = false
 
 [node name="Light2" parent="Map/MORSCOD" index="1" unique_id=346995882]
+visible = false
+
+[node name="Light3" parent="Map/MORSCOD" index="2" unique_id=93623765]
+visible = false
+
+[node name="Light4" parent="Map/MORSCOD" index="3" unique_id=614682060]
 visible = false
 
 [node name="Node3D6" parent="Map/MORSCOD" index="12" unique_id=206722446]
@@ -40,8 +53,10 @@ visible = false
 visible = false
 
 [node name="MainMenuCam" type="Camera3D" parent="Map/MORSCOD" unique_id=1446005090]
-transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 1.8536263, 9.7727585, 12.236332)
+transform = Transform3D(-0.52124655, 0, 0.85340613, 0, 1, 0, -0.85340613, 0, -0.52124655, 1.8536263, 9.7727585, 12.236332)
 script = ExtResource("3_rtw2f")
+
+[node name="SubViewport" type="SubViewport" parent="Map" unique_id=51151203]
 
 [node name="Button_Manager" type="Control" parent="." unique_id=641780362]
 custom_minimum_size = Vector2(1, 1)
