@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b3o6v8hati4yh"]
+
+[ext_resource type="VideoStream" uid="uid://d4g0nuovau6p3" path="res://assets/Video/snowstorm.ogv" id="1_ta42u"]
+
+[node name="Main Menu" type="VideoStreamPlayer" unique_id=1996923839]
+offset_right = 1920.0
+offset_bottom = 1080.0
+scale = Vector2(0.5, 0.5)
+stream = ExtResource("1_ta42u")
+volume_db = -64.05
+autoplay = true
+loop = true
