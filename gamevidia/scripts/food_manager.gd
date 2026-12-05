@@ -14,9 +14,16 @@ var current_order_requirements: Dictionary = {}
 var order_active := false
 var morse_input_started := false
 
+var correct_orders := 0
+var wrong_orders := 0
+var finishing_day := false
+
 signal day_ready_to_finish
 
 func _ready() -> void:
+	correct_orders = 0
+	wrong_orders = 0
+	finishing_day = false
 	add_to_group("food_manager")
 	drop_spot = get_tree().get_first_node_in_group("food_drop_spot")
 
@@ -76,26 +83,25 @@ func check_food(food: food_characteristics, requirements: Dictionary) -> bool:
 func _on_morse_submitted(is_id_correct: bool) -> void:
 	if not order_active:
 		return
-
 	var food_correct := false
 	if is_instance_valid(drop_spot) and drop_spot.current_food_data != null:
-		food_correct = check_food(
-			drop_spot.current_food_data,
-			current_order_requirements
-		)
+		food_correct = check_food(drop_spot.current_food_data, current_order_requirements)
 
 	if is_id_correct and food_correct:
+		correct_orders += 1
 		print("ORDER CORRECT!")
 	else:
+		wrong_orders += 1
 		print("ORDER INCORRECT!")
 		if not food_correct:
 			print("Wrong food characteristics!")
 		if not is_id_correct:
 			print("Wrong Morse ID!")
 
+	print("Correct orders: ", correct_orders, " | Wrong orders: ", wrong_orders)
+
 	if is_instance_valid(drop_spot):
 		drop_spot.submit_food()
-
 	order_active = false
 	morse_input_started = false
 	current_order_requirements.clear()
@@ -127,6 +133,14 @@ func end_day() -> void:
 		print("Waiting for the final order...")
 
 func finish_day() -> void:
-	GameProgress.day_passed()
+	if finishing_day:
+		return
+	finishing_day = true
+	if correct_orders > wrong_orders:
+		GameProgress.day_passed()
+	else:
+		GameProgress.day_failed()
+	print("DAY RESULTS: ", correct_orders, " correct / ", wrong_orders, " wrong")
+
 	await get_tree().create_timer(finish_delay).timeout
 	day_ready_to_finish.emit()

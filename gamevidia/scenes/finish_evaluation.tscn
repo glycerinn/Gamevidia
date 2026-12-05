@@ -3,8 +3,9 @@
 [ext_resource type="Script" uid="uid://dv4oqs72pfui8" path="res://scripts/finish_scene.gd" id="1_s0qru"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_4dlyg"]
 
-[node name="finish evaluation" type="Node2D" unique_id=876281312]
+[node name="finish evaluation" type="Node2D" unique_id=876281312 node_paths=PackedStringArray("new_day_button")]
 script = ExtResource("1_s0qru")
+new_day_button = NodePath("NewDay")
 
 [node name="NewDay" type="Button" parent="." unique_id=255406507]
 offset_left = 536.0

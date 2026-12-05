@@ -1,11 +1,17 @@
 extends Node2D
 
+@export var new_day_button: Button
+
 var button_type = null
 
 func _ready() -> void:
 	$transition.show()
 	$transition/AnimationPlayer.play("fade_out")
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	if GameProgress.last_day_passed:
+		new_day_button.text = "Next Day"
+	else:
+		new_day_button.text = "Retry"
 
 func _on_main_menu_pressed() -> void:
 	button_type = "main"
