@@ -40,17 +40,6 @@ func toggle_panel() -> void:
 		show()
 		toggleButton.text = "Minimize"
 
-func convert_to_morse(word: String) -> String:
-	var result = []
-
-	for letter in word.to_upper():
-		if letter == " ":
-			result.append("/")
-		elif morse_dictionary.has(letter):
-			result.append(morse_dictionary[letter])
-
-	return " ".join(result)
-
 func start_morse_input() -> void:
 	if Dialogic.current_timeline != null:
 		return
@@ -62,7 +51,7 @@ func start_morse_input() -> void:
 func finish_morse_input() -> void:
 	submitted_morse = str(Dialogic.VAR.morse_input).strip_edges()
 
-	var correct_morse = morse_dictionary.get(current_order_id, "")
+	var correct_morse = convert_to_morse(current_order_id)
 	var is_correct = submitted_morse == correct_morse
 
 	if is_correct:
@@ -74,3 +63,10 @@ func finish_morse_input() -> void:
 
 	hide()
 	request_completed.emit(is_correct)
+
+func convert_to_morse(word: String) -> String:
+	var result: Array[String] = []
+	for letter in word.to_upper():
+		if morse_dictionary.has(letter):
+			result.append(morse_dictionary[letter])
+	return " ".join(result)

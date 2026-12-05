@@ -127,5 +127,6 @@ func end_day() -> void:
 		print("Waiting for the final order...")
 
 func finish_day() -> void:
+	GameProgress.day_passed()
 	await get_tree().create_timer(finish_delay).timeout
 	day_ready_to_finish.emit()

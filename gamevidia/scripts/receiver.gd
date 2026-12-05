@@ -42,7 +42,7 @@ func generate_order() -> bool:
 		return false
 
 	var food = valid_foods.pick_random()
-	var order_id = alphabet.pick_random()
+	var order_id = generate_order_id()
 
 	var single = generate_single_characteristic(food)
 	var double = generate_two_characteristics(food)
@@ -238,3 +238,9 @@ func make_message(message: String, requirements: Dictionary) -> String:
 		var morse = convert_to_morse(keyword)
 		displayed_message = displayed_message.replace(keyword, morse)
 	return displayed_message
+
+func generate_order_id() -> String:
+	var result := ""
+	for i in range(GameProgress.id_length):
+		result += alphabet.pick_random()
+	return result

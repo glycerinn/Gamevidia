@@ -6,7 +6,7 @@
 [node name="finish evaluation" type="Node2D" unique_id=876281312]
 script = ExtResource("1_s0qru")
 
-[node name="Start" type="Button" parent="." unique_id=255406507]
+[node name="NewDay" type="Button" parent="." unique_id=255406507]
 offset_left = 536.0
 offset_top = 400.0
 offset_right = 728.00006
@@ -27,5 +27,6 @@ visible = false
 
 [node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
 
+[connection signal="pressed" from="NewDay" to="." method="_on_new_day_pressed"]
 [connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
