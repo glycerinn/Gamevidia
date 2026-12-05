@@ -5,7 +5,6 @@ signal request_completed(is_id_correct: bool)
 @onready var idlabel = $VBoxContainer/IDLabel
 @onready var requestlabel = $VBoxContainer/Request
 @onready var toggleButton = $"../ToggleButton"
-@onready var completeButton = $VBoxContainer/CompleteButton
 
 var morse_dictionary = {
 	"A": ".-", "B": "-...", "C": "-.-.", "D": "-..",
@@ -23,14 +22,13 @@ var submitted_morse := ""
 func _ready() -> void:
 	hide()
 	toggleButton.text = "Reopen"
-	completeButton.hide()
 
 	toggleButton.button_down.connect(toggle_panel)
 
-func show_request(order_id: String, descriptor: String) -> void:
+func show_request(order_id: String, message: String) -> void:
 	current_order_id = order_id
-	idlabel.text = "Order ID: " + order_id
-	requestlabel.text = "Request: " + convert_to_morse(descriptor)
+	$VBoxContainer/IDLabel.text = "ID: " + order_id
+	$VBoxContainer/Request.text = message
 	show()
 	toggleButton.text = "Minimize"
 
