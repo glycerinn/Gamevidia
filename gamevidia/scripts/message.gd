@@ -69,8 +69,10 @@ func finish_morse_input() -> void:
 
 	if is_correct:
 		print("Correct Morse ID!")
+		Dialogic.start("Right Request")
 	else:
 		print("Incorrect Morse ID!")
+		Dialogic.start("Wrong ID")
 
 	hide()
 	request_completed.emit(is_correct)
