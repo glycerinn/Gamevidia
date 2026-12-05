@@ -1,4 +1,3 @@
-
 extends Node3D
 
 signal order_received(order_id: String, message: String, requirements: Dictionary)
@@ -10,6 +9,16 @@ signal order_received(order_id: String, message: String, requirements: Dictionar
 
 var day_ending := false
 var request_active := false
+
+var morse_dictionary = {
+	"A": ".-", "B": "-...", "C": "-.-.", "D": "-..",
+	"E": ".", "F": "..-.", "G": "--.", "H": "....",
+	"I": "..", "J": ".---", "K": "-.-", "L": ".-..",
+	"M": "--", "N": "-.", "O": "---", "P": ".--.",
+	"Q": "--.-", "R": ".-.", "S": "...", "T": "-",
+	"U": "..-", "V": "...-", "W": ".--", "X": "-..-",
+	"Y": "-.--", "Z": "--.."
+}
 
 var alphabet = [
 	"A", "B", "C", "D", "E", "F", "G",
@@ -73,13 +82,13 @@ func generate_order() -> bool:
 			selected_order = double.pick_random()
 		"absolute":
 			selected_order = absolute.pick_random()
-
-	print("Generated message: ", selected_order.message)
+	var morse_message = make_message(selected_order.message, selected_order.requirements)
+	print("Generated message: ", morse_message)
 	print("Requirements: ", selected_order.requirements)
 
 	order_received.emit(
 		order_id,
-		selected_order.message,
+		morse_message,
 		selected_order.requirements
 	)
 	return true
@@ -212,3 +221,20 @@ func finish_request() -> void:
 	request_active = false
 	print("Request completed! Waiting for next notification.")
 	show_notification_after_delay()
+	
+func convert_to_morse(word: String) -> String:
+	var result: Array[String] = []
+	for letter in word.to_upper():
+		if morse_dictionary.has(letter):
+			result.append(morse_dictionary[letter])
+		elif letter == " ":
+			result.append("/")
+	return " ".join(result)
+
+func make_message(message: String, requirements: Dictionary) -> String:
+	var displayed_message = message
+	for property in requirements:
+		var keyword = str(requirements[property])
+		var morse = convert_to_morse(keyword)
+		displayed_message = displayed_message.replace(keyword, morse)
+	return displayed_message
