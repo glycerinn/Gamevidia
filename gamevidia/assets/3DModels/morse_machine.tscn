@@ -1,6 +1,10 @@
 [gd_scene format=4 uid="uid://dopwotawnk4su"]
 
+[ext_resource type="Script" uid="uid://kkbyvka1c4ka" path="res://scripts/morse_machine.gd" id="1_4loow"]
 [ext_resource type="Texture2D" uid="uid://de4ocb2se7rrs" path="res://assets/3DModels/textures/morsekey.png" id="1_nplhx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bjqgx"]
+size = Vector3(3.8978882, 3.177185, 5.9038086)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bmi7i"]
 resource_name = "m_c94593f6-f86d-2795-5f4a-ae94be232e8c.001"
@@ -71,6 +75,13 @@ bind/0/bone = -1
 bind/0/pose = Transform3D(1, 0, 0, 0, 0.041930977, -0.99912053, 0, 0.9991205, 0.041930977, -1.7034236, -8.370309, -7.324011)
 
 [node name="MorseKey" type="Node3D" unique_id=940901626]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=928930371]
+script = ExtResource("1_4loow")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2115371482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13198853, 0.46792603, -0.15600586)
+shape = SubResource("BoxShape3D_bjqgx")
 
 [node name="Body_MorseKey" type="MeshInstance3D" parent="." unique_id=169062952]
 transform = Transform3D(10, 0, 0, 0, 0, -10, 0, 10, 0, -1.7085247, -7.4711742, 9.662831)

@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://c5m7iv1ys4ko6" path="res://scenes/player.tscn" id="3_iywne"]
 [ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
-[ext_resource type="Script" uid="uid://dsqd15lftmkif" path="res://scripts/place_button.gd" id="5_0tnpc"]
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="6_u5sy4"]
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="7_gee14"]
 [ext_resource type="Script" uid="uid://bope3xmhg7gwi" path="res://scripts/food_manager.gd" id="8_gee14"]
@@ -96,15 +95,6 @@ offset_bottom = 522.0
 mouse_default_cursor_shape = 2
 text = "Turn"
 
-[node name="PlaceButton" type="Button" parent="CanvasLayer" unique_id=1188433197]
-offset_left = 719.0
-offset_top = 426.0
-offset_right = 934.0
-offset_bottom = 468.0
-mouse_default_cursor_shape = 2
-text = "Place"
-script = ExtResource("5_0tnpc")
-
 [node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013]
 offset_left = 877.0
 offset_top = 22.0
@@ -126,13 +116,12 @@ visible = false
 
 [node name="transition_timer" type="Timer" parent="CanvasLayer/transition" unique_id=863734314]
 
-[node name="FoodManager" type="Node3D" parent="." unique_id=1178214839 node_paths=PackedStringArray("submit_button", "player_pivot")]
+[node name="FoodManager" type="Node3D" parent="." unique_id=1178214839 node_paths=PackedStringArray("receiver", "request_panel")]
 script = ExtResource("8_gee14")
-submit_button = NodePath("../CanvasLayer/PlaceButton")
-player_pivot = NodePath("../player/Camera_pivot")
+receiver = NodePath("../MORSCOD/Node3D6")
+request_panel = NodePath("../CanvasLayer/OrderPanel")
 
 [connection signal="pressed" from="CanvasLayer/TurnButton" to="." method="_on_turn_button_pressed"]
-[connection signal="pressed" from="CanvasLayer/PlaceButton" to="CanvasLayer/PlaceButton" method="_on_pressed"]
 [connection signal="timeout" from="CanvasLayer/transition/transition_timer" to="." method="_on_transition_timer_timeout"]
 
 [editable path="MORSCOD"]

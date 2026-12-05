@@ -1,6 +1,7 @@
-extends Button
+extends Interactable
 
-func _on_pressed() -> void:
+func interact() -> void:
 	var manager = get_tree().get_first_node_in_group("food_manager")
+
 	if manager:
-		manager.submit_food()
+		manager.start_morse_input()
