@@ -13,5 +13,12 @@ I know a better name for you
 How about "Dirt"
 Yes, what an apt name for you
 Why don't you spell that out in morse?
-[signal arg="morseMachine"]
 Over to your right is a morse machine
+[signal arg="morseMachine"]
+Try clicking on it
+[wait_input hide_text="false"]
+[signal arg="focus"]
+Over to your left is a practical guide for you
+<Empty Text Event>
+[signal arg="morseGuide"]
+Click on it
