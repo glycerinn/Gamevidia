@@ -66,41 +66,64 @@ func start_morse_input() -> void:
 
 func check_food(food: food_characteristics, requirements: Dictionary) -> bool:
 	if food == null:
+		print("No food data found!")
 		return false
+
+	print("Checking food: ", food.item_name)
 
 	for property in requirements:
 		var required_value = requirements[property]
 		var actual_value = food.get(property)
+
+		print("Checking property: ", property)
+		print("Required: ", required_value)
+		print("Actual: ", actual_value)
+
 		if actual_value is Array:
 			if not actual_value.has(required_value):
+				print("FAILED: ", property)
 				return false
 		elif actual_value != required_value:
+			print("FAILED: ", property)
 			return false
 
+	print("All food requirements matched!")
 	return true
 
 func _on_morse_submitted(is_id_correct: bool) -> void:
 	if not order_active:
 		return
+
 	var food_correct := false
-	if is_instance_valid(drop_spot) and drop_spot.current_food_data != null:
-		food_correct = check_food(drop_spot.current_food_data, current_order_requirements)
+
+	if is_instance_valid(drop_spot):
+		print("Food on chute: ", drop_spot.current_food_data)
+		if drop_spot.current_food_data != null:
+			food_correct = check_food(drop_spot.current_food_data, current_order_requirements)
+	else:
+		print("ERROR: Drop spot is invalid!")
+
+	print("ID correct: ", is_id_correct)
+	print("Food correct: ", food_correct)
 
 	if is_id_correct and food_correct:
 		correct_orders += 1
 		print("ORDER CORRECT!")
+		Dialogic.start("Right Request")
 	else:
 		wrong_orders += 1
 		print("ORDER INCORRECT!")
-		if not food_correct:
-			print("Wrong food characteristics!")
+
 		if not is_id_correct:
-			print("Wrong Morse ID!")
+			Dialogic.start("Wrong ID")
+		elif not food_correct:
+			Dialogic.start("Wrong ID")
 
 	print("Correct orders: ", correct_orders, " | Wrong orders: ", wrong_orders)
 
 	if is_instance_valid(drop_spot):
 		drop_spot.submit_food()
+
 	order_active = false
 	morse_input_started = false
 	current_order_requirements.clear()

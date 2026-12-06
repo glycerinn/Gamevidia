@@ -90,12 +90,15 @@ func generate_order() -> bool:
 	var morse_message = make_message(selected_order.message, selected_order.requirements)
 	print("Generated message: ", morse_message)
 	print("Requirements: ", selected_order.requirements)
-	current_order_requirements = selected_order.requirements.duplicate()
+
+	current_order_requirements = selected_order.requirements.duplicate(true)
+
 	order_received.emit(
-	order_id,
-	morse_message,
-	selected_order.requirements
+		order_id,
+		morse_message,
+		current_order_requirements
 	)
+
 	await replay_order_audio()
 	return true
 
