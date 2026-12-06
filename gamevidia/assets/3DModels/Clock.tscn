@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bocmb1uy4mhhb" path="res://scripts/clock.gd" id="1_bupwi"]
 [ext_resource type="Texture2D" uid="uid://c34icjv4pwt5v" path="res://assets/3DModels/textures/clock.png" id="1_ndi3n"]
 [ext_resource type="Texture2D" uid="uid://dkml5c6ytv6l2" path="res://assets/3DModels/textures/clockhands.png" id="2_bupwi"]
+[ext_resource type="FontFile" uid="uid://dh1b6na382ovg" path="res://assets/Font/VerilySerifMono.otf" id="4_vkbuy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5yhlq"]
 resource_name = "m_14e9b690-194e-7881-ab44-1c3df14397a7.001"
@@ -149,4 +150,5 @@ skeleton = NodePath("..")
 [node name="Label3D" type="Label3D" parent="." unique_id=1313259381]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.96237135, 0.88429177, -0.32709163)
 text = "hello"
+font = ExtResource("4_vkbuy")
 font_size = 50

@@ -6,7 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://c5m7iv1ys4ko6" path="res://scenes/player.tscn" id="3_iywne"]
 [ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
 [ext_resource type="AudioStream" uid="uid://c1howrqawhu0a" path="res://assets/Audio/Morse Audio/dot.wav" id="5_dinhu"]
+[ext_resource type="FontFile" uid="uid://dt2rydyfpljs1" path="res://assets/Font/JMH Typewriter-Black.otf" id="5_ir15t"]
 [ext_resource type="Script" uid="uid://0wen3hb3w7di" path="res://scripts/pause_button.gd" id="5_vtaks"]
+[ext_resource type="FontFile" uid="uid://dt41yq236quav" path="res://assets/Font/JMH Typewriter-Bold.otf" id="6_ca42v"]
 [ext_resource type="AudioStream" uid="uid://dt15fqeb03lwh" path="res://assets/Audio/Morse Audio/dash.wav" id="6_kvuet"]
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="6_u5sy4"]
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="7_gee14"]
@@ -17,20 +19,22 @@
 [sub_resource type="Environment" id="Environment_xigk5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u5sy4"]
-content_margin_left = 2.0
+content_margin_left = 10.0
 content_margin_top = 2.0
-content_margin_right = 2.0
+content_margin_right = 10.0
 content_margin_bottom = 2.0
 bg_color = Color(0.001711311, 0.0016419563, 0.0015742695, 1)
 corner_detail = 1
 
 [sub_resource type="LabelSettings" id="LabelSettings_lbhrr"]
-font_size = 5
+font = ExtResource("5_ir15t")
+font_size = 32
 shadow_size = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_iywne"]
 line_spacing = 1.0
-font_size = 3
+font = ExtResource("6_ca42v")
+font_size = 24
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bjqgx"]
 texture = ExtResource("6_u5sy4")
@@ -67,31 +71,28 @@ sensitivity = 0.3
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1534682305]
 
 [node name="OrderPanel" type="PanelContainer" parent="CanvasLayer" unique_id=1662363794]
-custom_maximum_size = Vector2(45, -1)
 clip_contents = true
-offset_left = 656.0
+offset_left = 648.0
 offset_top = 184.0
-offset_right = 701.0
-offset_bottom = 216.456
-scale = Vector2(6.300763, 6.84)
+offset_right = 937.0
+offset_bottom = 384.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_u5sy4")
 script = ExtResource("4_lbhrr")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/OrderPanel" unique_id=180234099]
 propagate_maximum_size = false
 layout_mode = 2
-size_flags_horizontal = 0
 theme_override_constants/separation = 1
 
 [node name="IDLabel" type="Label" parent="CanvasLayer/OrderPanel/VBoxContainer" unique_id=1877400468]
-custom_minimum_size = Vector2(40, 0)
+custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 text = "test"
 label_settings = SubResource("LabelSettings_lbhrr")
 autowrap_mode = 3
 
 [node name="Request" type="Label" parent="CanvasLayer/OrderPanel/VBoxContainer" unique_id=2095860996]
-custom_minimum_size = Vector2(30, 0)
+custom_maximum_size = Vector2(250, -1)
 layout_mode = 2
 text = "post"
 label_settings = SubResource("LabelSettings_iywne")
@@ -104,10 +105,10 @@ stream = ExtResource("5_dinhu")
 stream = ExtResource("6_kvuet")
 
 [node name="ToggleButton" type="Button" parent="CanvasLayer" unique_id=467481931]
-offset_left = 877.0
-offset_top = 99.0
+offset_left = 848.0
+offset_top = 104.0
 offset_right = 945.0
-offset_bottom = 168.0
+offset_bottom = 173.0
 mouse_default_cursor_shape = 2
 theme_override_fonts/font = ExtResource("8_ir15t")
 text = "Toggle"
