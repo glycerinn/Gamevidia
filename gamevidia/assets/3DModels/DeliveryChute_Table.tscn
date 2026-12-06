@@ -85,7 +85,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_cosda")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bjqgx"]
-size = Vector3(14.360073, 8.461121, 37.098633)
+size = Vector3(14.360073, 7.141205, 24.24585)
 
 [node name="DeliveryTable" type="Node3D" unique_id=1887167269]
 
@@ -101,7 +101,7 @@ mesh = SubResource("ArrayMesh_ca4qs")
 script = ExtResource("3_ud0nu")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=896036035]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0726185, 3.7305603, 2.0073242)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0726185, 3.0706024, 8.433716)
 shape = SubResource("BoxShape3D_bjqgx")
 
 [node name="PlacedFood" type="Marker3D" parent="Area3D" unique_id=1454127014]

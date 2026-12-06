@@ -18,12 +18,14 @@ config/icon="res://icon.svg"
 [autoload]
 
 Dialogic="*uid://ds2q0uclmolvu"
+GameProgress="*uid://cpdqer2hw3oig"
 
 [dialogic]
 
 directories/dch_directory={}
 directories/dtl_directory={
 "DayOver": "res://DialogicTimelines/DayOver.dtl",
+"Right Request": "res://DialogicTimelines/Right Request.dtl",
 "Wrong ID": "res://DialogicTimelines/Wrong ID.dtl",
 "intro": "res://DialogicTimelines/intro.dtl",
 "morse_input": "res://DialogicTimelines/morse_input.dtl"
@@ -90,6 +92,10 @@ project/assembly_name="Gamevidia"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/dialogic/plugin.cfg")
+
+[global_group]
+
+morse_machine=""
 
 [gui]
 
