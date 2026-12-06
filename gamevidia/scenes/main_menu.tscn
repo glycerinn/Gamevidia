@@ -3,11 +3,11 @@
 [ext_resource type="Script" uid="uid://di3s6olwg30xc" path="res://scripts/main_menu.gd" id="1_l6cm7"]
 [ext_resource type="PackedScene" uid="uid://2suhyu7j27ms" path="res://assets/3DModels/3DSetup.tscn" id="2_8ln24"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_ekxnf"]
-[ext_resource type="Texture2D" uid="uid://b20ikv3lg7ghe" path="res://icon.svg" id="3_bqqt6"]
 [ext_resource type="Script" uid="uid://dneoy3sr2kp8e" path="res://scripts/mmCamera.gd" id="3_rtw2f"]
 [ext_resource type="Script" uid="uid://cnr7higo40kuh" path="res://scripts/credits_window.gd" id="3_wu84c"]
 [ext_resource type="PackedScene" uid="uid://5vvq8xwqtqdx" path="res://scenes/sub_viewport.tscn" id="4_oa1go"]
 [ext_resource type="FontFile" uid="uid://dlrhfwtsp2wp3" path="res://assets/Font/HunDIN1451.ttf" id="5_tbmy8"]
+[ext_resource type="FontFile" uid="uid://dt41yq236quav" path="res://assets/Font/JMH Typewriter-Bold.otf" id="8_5dd4i"]
 [ext_resource type="AudioStream" uid="uid://c4v5xt2u8jdyd" path="res://assets/Audio/BGM/main_menu.mp3" id="9_jk1qb"]
 [ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="10_5dd4i"]
 
@@ -26,6 +26,9 @@ albedo_texture = SubResource("ViewportTexture_t5w16")
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tbmy8"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5dd4i"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bjqgx"]
+font = ExtResource("8_5dd4i")
 
 [node name="MainMenu" type="Node2D" unique_id=72395550]
 script = ExtResource("1_l6cm7")
@@ -153,14 +156,18 @@ visible = false
 oversampling_override = 1.0
 initial_position = 1
 size = Vector2i(400, 200)
-visible = false
 script = ExtResource("3_wu84c")
 
-[node name="Sprite2D" type="Sprite2D" parent="credits_window" unique_id=985854432]
-visible = false
-position = Vector2(136, 38)
-texture = ExtResource("3_bqqt6")
-centered = false
+[node name="Label" type="Label" parent="credits_window" unique_id=183594026]
+offset_left = 8.0
+offset_top = 54.0
+offset_right = 389.0
+offset_bottom = 133.0
+text = "Silvia Wijaya - Game Designer & Programmer
+Serafino Kyrios Gunawan - 3D Artist
+Calantha Glynis Pan Durdin - Programmer"
+label_settings = SubResource("LabelSettings_bjqgx")
+horizontal_alignment = 1
 
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1821902201]
 stream = ExtResource("9_jk1qb")
