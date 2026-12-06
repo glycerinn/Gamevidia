@@ -1,4 +1,3 @@
-
 extends Node3D
 
 signal day_over

@@ -13,6 +13,7 @@ zoom_hand_position = Vector3(0.2, -0.25, -0.6)
 
 [node name="Camera3D" type="Camera3D" parent="Camera_pivot" unique_id=561934517]
 script = ExtResource("1_g2els")
+sensitivity = null
 horizontal_limit = 45.0
 
 [node name="RayCast3D" type="RayCast3D" parent="Camera_pivot/Camera3D" unique_id=211496055]

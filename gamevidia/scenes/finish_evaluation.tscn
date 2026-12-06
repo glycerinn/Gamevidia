@@ -2,14 +2,25 @@
 
 [ext_resource type="Script" uid="uid://dv4oqs72pfui8" path="res://scripts/finish_scene.gd" id="1_s0qru"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_4dlyg"]
+[ext_resource type="Script" uid="uid://b3t7u6rw0tmsp" path="res://scripts/evaluation.gd" id="3_4dlyg"]
 
-[node name="finish evaluation" type="Node2D" unique_id=876281312]
+[sub_resource type="LabelSettings" id="LabelSettings_bjqgx"]
+font_size = 60
+
+[sub_resource type="LabelSettings" id="LabelSettings_4dlyg"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_wn404"]
+font_size = 24
+
+[node name="finish evaluation" type="Node2D" unique_id=876281312 node_paths=PackedStringArray("new_day_button")]
 script = ExtResource("1_s0qru")
+new_day_button = NodePath("NewDay")
 
-[node name="Start" type="Button" parent="." unique_id=255406507]
-offset_left = 536.0
+[node name="NewDay" type="Button" parent="." unique_id=255406507]
+offset_left = 503.99994
 offset_top = 400.0
-offset_right = 728.00006
+offset_right = 696.0
 offset_bottom = 469.0
 scale = Vector2(0.9588989, 1.0658326)
 text = "Next Day"
@@ -27,5 +38,43 @@ visible = false
 
 [node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
 
+[node name="evaluation" type="Control" parent="." unique_id=1658547710]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_4dlyg")
+
+[node name="title" type="Label" parent="evaluation" unique_id=1940785930]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 64.0
+offset_right = 680.0
+offset_bottom = 147.75
+text = "Evaluation"
+label_settings = SubResource("LabelSettings_bjqgx")
+horizontal_alignment = 1
+
+[node name="ResultText" type="Label" parent="evaluation" unique_id=1336179272]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 160.0
+offset_right = 712.0
+offset_bottom = 204.66666
+text = "Evaluation"
+label_settings = SubResource("LabelSettings_4dlyg")
+horizontal_alignment = 1
+
+[node name="Message" type="Label" parent="evaluation" unique_id=1828181911]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 304.0
+offset_right = 704.0
+offset_bottom = 384.0
+text = "Evaluation"
+label_settings = SubResource("LabelSettings_wn404")
+autowrap_mode = 2
+
+[connection signal="pressed" from="NewDay" to="." method="_on_new_day_pressed"]
 [connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]

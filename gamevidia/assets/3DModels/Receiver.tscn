@@ -3,7 +3,20 @@
 [ext_resource type="Texture2D" uid="uid://cs0floxi1apql" path="res://assets/Sprites/6514911.png" id="1_jmwvt"]
 [ext_resource type="Script" uid="uid://ckf368v16b8to" path="res://scripts/receiver.gd" id="1_mjwq0"]
 [ext_resource type="Script" uid="uid://bp46o2qby5d3o" path="res://scripts/notification.gd" id="2_k3kf8"]
+[ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="2_s2rnu"]
+[ext_resource type="Resource" uid="uid://hky7eug0vk7p" path="res://Foodstuff/tuna.tres" id="3_iklk6"]
 [ext_resource type="Texture2D" uid="uid://wn1mtatv1q1" path="res://assets/3DModels/textures/receiver.png" id="4_1n2lv"]
+[ext_resource type="Resource" uid="uid://j17o7ufxslsp" path="res://Foodstuff/bean.tres" id="4_uctj5"]
+[ext_resource type="Resource" uid="uid://riqyikf6ri3t" path="res://Foodstuff/corn_can.tres" id="5_3weff"]
+[ext_resource type="Resource" uid="uid://ccapl2gj6s1dp" path="res://Foodstuff/corn_flakes.tres" id="6_52g2v"]
+[ext_resource type="Resource" uid="uid://2s6e21k00rsw" path="res://Foodstuff/candy.tres" id="7_hvrqr"]
+[ext_resource type="Resource" uid="uid://cun4tgc5uam0k" path="res://Foodstuff/beef_jerky.tres" id="8_qa2rx"]
+[ext_resource type="Resource" uid="uid://de0dyx46gmtoj" path="res://Foodstuff/nut.tres" id="9_w48e1"]
+[ext_resource type="Resource" uid="uid://b80e6c4lv3q02" path="res://Foodstuff/soup.tres" id="10_d0xpl"]
+[ext_resource type="Resource" uid="uid://xvw7f7tndq2d" path="res://Foodstuff/pear.tres" id="11_gb0v4"]
+[ext_resource type="Resource" uid="uid://dqdao4pojcuvs" path="res://Foodstuff/rice.tres" id="12_sfok5"]
+[ext_resource type="Resource" uid="uid://npgjbyauq7ro" path="res://Foodstuff/beef_can.tres" id="13_l8hea"]
+[ext_resource type="Resource" uid="uid://cr7xwtkitm0fx" path="res://Foodstuff/tack.tres" id="14_jc67g"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lnu2h"]
 size = Vector3(13.468399, 8.984894, 15.354039)
@@ -83,6 +96,7 @@ shadow_mesh = SubResource("ArrayMesh_2p4g4")
 
 [node name="Node3D" type="Node3D" unique_id=206722446]
 script = ExtResource("1_mjwq0")
+available_foods = Array[ExtResource("2_s2rnu")]([ExtResource("3_iklk6"), ExtResource("4_uctj5"), ExtResource("5_3weff"), ExtResource("6_52g2v"), ExtResource("7_hvrqr"), ExtResource("8_qa2rx"), ExtResource("9_w48e1"), ExtResource("10_d0xpl"), ExtResource("11_gb0v4"), ExtResource("12_sfok5"), ExtResource("13_l8hea"), ExtResource("14_jc67g")])
 
 [node name="Notification" type="Area3D" parent="." unique_id=974732215]
 transform = Transform3D(-0.09071559, 0, 0.49170178, 0, 0.5, 0, -0.49170178, 0, -0.09071559, 0.04648781, 3.6303506, 2.1945066)

@@ -1,9 +1,12 @@
 extends Interactable
 
 @onready var receiver = get_parent()
-# Called when the node enters the scene tree for the first time.
 
-func interact():
+func interact() -> void:
+	print("Notification clicked!")
+
 	if not receiver.notif.visible:
+		print("Notification is not visible!")
 		return
+
 	receiver.accept_request()

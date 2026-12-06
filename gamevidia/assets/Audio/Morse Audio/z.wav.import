@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cfhww11u82wh6"
+path="res://.godot/imported/z.wav-8bd5ad07c1b5bd0d52306a739b5937c9.sample"
+
+[deps]
+
+source_file="res://assets/Audio/Morse Audio/z.wav"
+dest_files=["res://.godot/imported/z.wav-8bd5ad07c1b5bd0d52306a739b5937c9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

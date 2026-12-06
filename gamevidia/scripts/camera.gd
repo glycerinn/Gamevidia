@@ -18,7 +18,8 @@ func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _physics_process(_delta: float) -> void:
-	pass
+	raycast.force_raycast_update()
+	update_morse_machine_hover()
 	
 
 # ---------- Camera rotation ----------
@@ -78,9 +79,35 @@ func try_cursor_interaction(screen_position: Vector2):
 		handle_interaction(hit.collider)
 
 func handle_interaction(target):
-	if target is food_grab:
-		target.pickup_to(held_model)
-	elif target.is_in_group("food_drop_spot"):
-		target.place_food(held_model)
-	elif target is Interactable:
-		target.interact()
+	var current = target as Node
+
+	while current != null:
+		if current is food_grab:
+			current.pickup_to(held_model)
+			return
+		elif current.is_in_group("food_drop_spot"):
+			current.place_food(held_model)
+			return
+		elif current is Interactable:
+			current.interact()
+			return
+
+		current = current.get_parent()
+		
+func update_morse_machine_hover() -> void:
+	var food_manager = get_tree().get_first_node_in_group("food_manager")
+	if food_manager == null or food_manager.request_panel == null:
+		return
+
+	var machine_hovered := false
+
+	if raycast.is_colliding():
+		var current = raycast.get_collider() as Node
+
+		while current != null:
+			if current.is_in_group("morse_machine"):
+				machine_hovered = true
+				break
+			current = current.get_parent()
+
+	food_manager.request_panel.morse_machine_hovered = machine_hovered
