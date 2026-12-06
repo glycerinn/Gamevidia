@@ -1,7 +1,7 @@
 extends Camera3D
 
 @onready var raycast = $RayCast3D
-@export_range(0.1, 1.5, 0.1) var sensitivity := 0.1
+@export_range(0.01, 1.5, 0.01) var sensitivity := 0.01
 const bobFreq = 2.0
 const bobAmp = 0.08
 var can_look := true

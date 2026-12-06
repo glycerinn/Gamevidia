@@ -128,7 +128,7 @@ transform = Transform3D(1.825, 0, 0, 0, -4.156953e-08, -2.187, 0, 0.951, -9.5596
 transform = Transform3D(0.9999932, 0, 0.0037101358, 0, 1, 0, -0.0037101358, 0, 0.9999932, -6.7373695, -1.3408923, 1.6183167)
 
 [node name="Node3D14" parent="." unique_id=1152390020 instance=ExtResource("17_ljmla")]
-transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 0, 18.137314)
+transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 3.895832, 15.54266)
 
 [node name="Node3D15" parent="." unique_id=447706418 instance=ExtResource("18_emgdc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.274546, 0, -22.63718)

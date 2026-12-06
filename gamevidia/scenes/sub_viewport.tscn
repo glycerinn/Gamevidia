@@ -9,3 +9,7 @@ size = Vector2i(960, 540)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.049494, 0)
 
 [node name="Main Menu" parent="." unique_id=1996923839 instance=ExtResource("1_isxi3")]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=9073093]
+offset_right = 40.0
+offset_bottom = 40.0

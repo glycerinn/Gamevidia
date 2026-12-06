@@ -12,7 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="10_5dd4i"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_xigk5"]
-size = Vector2(5.9, 4.4)
+size = Vector2(5.99, 4.49)
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_t5w16"]
 viewport_path = NodePath("Map/SubViewport")
@@ -34,7 +34,7 @@ debug_play_tutorial = true
 [node name="Map" type="Node3D" parent="." unique_id=1560931644]
 
 [node name="AreaLight3D" type="AreaLight3D" parent="Map" unique_id=514787975]
-transform = Transform3D(0.5214956, -0.041681215, 0.8522354, 8.73184e-08, -0.9988062, -0.048849773, 0.853254, 0.025475016, -0.52087295, -4.4040017, 12.058668, 16.695808)
+transform = Transform3D(0.5214956, -0.041681215, 0.8522353, 8.73184e-08, -0.9988062, -0.048849773, 0.853254, 0.025475014, -0.520873, -4.0017533, 14.698309, 13.322903)
 light_energy = 6.496
 light_indirect_energy = 0.47
 area_range = 10.548
@@ -71,16 +71,17 @@ visible = false
 visible = false
 
 [node name="HologramMascot" parent="Map/MORSCOD" index="16" unique_id=1380376453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.0317636)
 visible = false
 
 [node name="MainMenuCam" type="Camera3D" parent="Map/MORSCOD" unique_id=1446005090]
-transform = Transform3D(-0.5135258, 0, 0.8580741, 0, 1, 0, -0.8580741, 0, -0.5135258, 1.8536263, 9.7727585, 12.236332)
+transform = Transform3D(-0.5135258, 0, 0.8580741, 0, 1, 0, -0.8580741, 0, -0.5135258, 1.8536263, 14.090147, 9.902557)
 script = ExtResource("3_rtw2f")
 
 [node name="SubViewport" parent="Map" unique_id=1260469102 instance=ExtResource("4_oa1go")]
 
 [node name="Screen" type="MeshInstance3D" parent="Map" unique_id=2147326426]
-transform = Transform3D(-0.50000006, 0.8660254, -2.1855694e-08, 4.371139e-08, 1.9106855e-15, -1, -0.8660254, -0.50000006, -3.7855173e-08, -6.233594, 12.120386, 17.101088)
+transform = Transform3D(-0.50000006, 0.8660254, -2.1855694e-08, 4.371139e-08, 1.9106855e-15, -1, -0.8660254, -0.50000006, -3.7855173e-08, -6.4273543, 15.913143, 14.551315)
 mesh = SubResource("PlaneMesh_xigk5")
 surface_material_override/0 = SubResource("StandardMaterial3D_7vm3f")
 

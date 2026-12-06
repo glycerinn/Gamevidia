@@ -6,13 +6,18 @@
 [ext_resource type="PackedScene" uid="uid://j8fkigdhkomd" path="res://assets/3DModels/supervisor.tscn" id="4_8oucq"]
 [ext_resource type="PackedScene" uid="uid://smpgxv74616g" path="res://assets/3DModels/BG.tscn" id="5_tss06"]
 [ext_resource type="Script" uid="uid://cvvmd35l7b3mr" path="res://scenes/tutorialCamera.gd" id="6_8oucq"]
+[ext_resource type="Script" uid="uid://p8wv64s1ql7k" path="res://scripts/reticle.gd" id="7_m0ffw"]
 [ext_resource type="PackedScene" uid="uid://crukdr5823fb" path="res://assets/3DModels/MorseCode.tscn" id="7_tss06"]
+[ext_resource type="Script" uid="uid://6ce4fs11ytcu" path="res://scenes/morsepanel.gd" id="8_aakg4"]
 [ext_resource type="PackedScene" uid="uid://dopwotawnk4su" path="res://assets/3DModels/morse_machine.tscn" id="8_tlc1s"]
 [ext_resource type="Script" uid="uid://csh1exvjohqbx" path="res://scenes/morsemachineLight.gd" id="8_x4te0"]
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="8_yqsm1"]
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="9_45j4i"]
 [ext_resource type="PackedScene" uid="uid://5rrdiddbh06v" path="res://assets/3DModels/Computer_Panel.tscn" id="10_45j4i"]
 [ext_resource type="PackedScene" uid="uid://y42m065ho8ev" path="res://scenes/subviewport_tutorial.tscn" id="11_jntcm"]
+[ext_resource type="AudioStream" uid="uid://c1howrqawhu0a" path="res://assets/Audio/Morse Audio/dot.wav" id="15_odoar"]
+[ext_resource type="Script" uid="uid://bs01ao73aat8w" path="res://scenes/tutorial_manager.gd" id="16_0y32o"]
+[ext_resource type="AudioStream" uid="uid://dt15fqeb03lwh" path="res://assets/Audio/Morse Audio/dash.wav" id="16_eaaao"]
 
 [sub_resource type="Environment" id="Environment_xigk5"]
 background_mode = 1
@@ -63,11 +68,27 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.302037, 3.469942, 0)
 [node name="OmniLight3D2" type="OmniLight3D" parent="Intro Scene" unique_id=1580221898]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7253542, 4.382882, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Intro Scene" unique_id=1819779771]
-transform = Transform3D(-4.131288e-08, -0.32669854, 0.9451287, -1.4280439e-08, 0.9451287, 0.32669854, -1, 5.3290705e-15, -4.371139e-08, 3.9116645, 1.6196697, 0)
+[node name="Player" type="Camera3D" parent="Intro Scene" unique_id=1819779771]
+transform = Transform3D(-3.877513e-08, -0.32669854, 0.9451286, -1.4280439e-08, 0.9451286, 0.32669854, -1, -8.290719e-10, -4.1312884e-08, 3.9116645, 1.6196697, 0)
 fov = 59.0
 near = 0.015
 script = ExtResource("6_8oucq")
+
+[node name="CenterContainer" type="CenterContainer" parent="Intro Scene/Player" unique_id=580989878 node_paths=PackedStringArray("raycast")]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_m0ffw")
+raycast = NodePath("../RayCast3D")
+
+[node name="RayCast3D" type="RayCast3D" parent="Intro Scene/Player" unique_id=210484240]
+transform = Transform3D(6, 0, 0, 0, -2.6226832e-07, -6, 0, 6, -2.6226832e-07, 0, 0, 0)
+collide_with_areas = true
 
 [node name="Morse Guide" parent="Intro Scene" unique_id=1798688771 instance=ExtResource("7_tss06")]
 transform = Transform3D(-6.5567085e-09, -0.15, 0, 0.15, -6.5567085e-09, 0, 0, 0, 0.15, 0.4185288, 1.2966735, 1.7648616)
@@ -85,6 +106,7 @@ light_energy = 3.54
 light_volumetric_fog_energy = 1.17
 spot_range = 2.709
 spot_attenuation = -2.75
+script = ExtResource("8_aakg4")
 
 [node name="Morsemachine" type="SpotLight3D" parent="Intro Scene" unique_id=1652053455]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.7044468, 3.0698435, -1.9310987)
@@ -92,12 +114,18 @@ visible = false
 light_color = Color(0.94097906, 0.75048697, 0.687692, 1)
 light_energy = 3.54
 light_volumetric_fog_energy = 1.17
-spot_range = 2.225
+spot_range = 2.7
 spot_attenuation = -2.75
 script = ExtResource("8_x4te0")
 
 [node name="MorseMachine" parent="Intro Scene" unique_id=940901626 instance=ExtResource("8_tlc1s")]
 transform = Transform3D(0.044541404, 0, -0.1432343, 0, 0.15, 0, 0.1432343, 0, 0.044541404, 0.89484465, 1.4653785, -1.7985115)
+
+[node name="Dits" type="AudioStreamPlayer3D" parent="Intro Scene" unique_id=1876782573]
+stream = ExtResource("15_odoar")
+
+[node name="Dahs" type="AudioStreamPlayer3D" parent="Intro Scene" unique_id=1096669918]
+stream = ExtResource("16_eaaao")
 
 [node name="CanvasLayer" type="Control" parent="." unique_id=20197135]
 layout_mode = 3
@@ -157,4 +185,10 @@ area_size = Vector2(1.3842556, 0.7838774)
 
 [node name="SubViewport" parent="Node3D15" unique_id=99181533 instance=ExtResource("11_jntcm")]
 
+[node name="food_manager" type="Node3D" parent="." unique_id=1561273633 node_paths=PackedStringArray("raycast")]
+script = ExtResource("16_0y32o")
+raycast = NodePath("../Intro Scene/Player/RayCast3D")
+
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
+
+[editable path="Intro Scene/MorseMachine"]

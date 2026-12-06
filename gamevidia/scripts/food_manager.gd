@@ -143,3 +143,6 @@ func finish_day() -> void:
 		GameProgress.day_failed()
 	await get_tree().create_timer(finish_delay).timeout
 	day_ready_to_finish.emit()
+
+func start_morse_guide():
+	pass
