@@ -93,6 +93,10 @@ project/assembly_name="Gamevidia"
 
 enabled=PackedStringArray("res://addons/dialogic/plugin.cfg")
 
+[global_group]
+
+morse_machine=""
+
 [gui]
 
 theme/default_font_multichannel_signed_distance_field=true

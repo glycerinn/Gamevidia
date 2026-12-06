@@ -61,7 +61,6 @@ func start_morse_input() -> void:
 		return
 	if Dialogic.current_timeline != null:
 		return
-
 	morse_input_started = true
 	request_panel.start_morse_input()
 
