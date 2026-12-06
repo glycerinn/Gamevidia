@@ -5,8 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://c5m7iv1ys4ko6" path="res://scenes/player.tscn" id="3_iywne"]
 [ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
+[ext_resource type="Script" uid="uid://0wen3hb3w7di" path="res://scripts/pause_button.gd" id="5_vtaks"]
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="6_u5sy4"]
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="7_gee14"]
+[ext_resource type="Script" uid="uid://fpajkqk6kucc" path="res://scripts/pause_panel.gd" id="8_0tnpc"]
 [ext_resource type="Script" uid="uid://bope3xmhg7gwi" path="res://scripts/food_manager.gd" id="8_gee14"]
 
 [sub_resource type="Environment" id="Environment_xigk5"]
@@ -28,6 +30,12 @@ texture = ExtResource("6_u5sy4")
 
 [sub_resource type="LabelSettings" id="LabelSettings_bjqgx"]
 font_size = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8jovo"]
+bg_color = Color(0.05093235, 0.074064925, 0.08955408, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8jovo"]
+font_size = 50
 
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
@@ -96,12 +104,14 @@ offset_bottom = 522.0
 mouse_default_cursor_shape = 2
 text = "Turn"
 
-[node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013]
+[node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013 node_paths=PackedStringArray("pause_menu")]
 offset_left = 877.0
 offset_top = 22.0
 offset_right = 945.0
 offset_bottom = 88.0
 text = "Pause"
+script = ExtResource("5_vtaks")
+pause_menu = NodePath("../PausePanel")
 
 [node name="MorseCheat" type="Panel" parent="CanvasLayer" unique_id=1728589746]
 visible = false
@@ -112,17 +122,55 @@ offset_bottom = 540.0
 theme_override_styles/panel = SubResource("StyleBoxTexture_bjqgx")
 script = ExtResource("7_gee14")
 
-[node name="transition" parent="CanvasLayer" unique_id=1786504673 instance=ExtResource("2_lnu2h")]
-visible = false
-
-[node name="transition_timer" type="Timer" parent="CanvasLayer/transition" unique_id=863734314]
-
 [node name="Morse Subtitle" type="Label" parent="CanvasLayer" unique_id=59472849]
 offset_left = 321.0
 offset_top = 419.0
 offset_right = 637.0
 offset_bottom = 464.0
 label_settings = SubResource("LabelSettings_bjqgx")
+
+[node name="PausePanel" type="Panel" parent="CanvasLayer" unique_id=278085147]
+offset_left = 312.0
+offset_top = 136.0
+offset_right = 651.0
+offset_bottom = 431.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8jovo")
+script = ExtResource("8_0tnpc")
+main_menu_scene = "uid://cshwm1h1ulpod"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PausePanel" unique_id=1535010716]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 8.0
+offset_right = 312.0
+offset_bottom = 272.0
+
+[node name="Label" type="Label" parent="CanvasLayer/PausePanel/VBoxContainer" unique_id=1300100565]
+layout_mode = 2
+text = "Paused"
+label_settings = SubResource("LabelSettings_8jovo")
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="CanvasLayer/PausePanel/VBoxContainer" unique_id=913468910]
+custom_minimum_size = Vector2(200, 0)
+custom_maximum_size = Vector2(200, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 0.0
+text = "Resume"
+icon_alignment = 1
+
+[node name="MainMenuButton" type="Button" parent="CanvasLayer/PausePanel/VBoxContainer" unique_id=136552249]
+custom_minimum_size = Vector2(200, 0)
+custom_maximum_size = Vector2(200, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Main Menu"
+
+[node name="transition" parent="CanvasLayer" unique_id=1786504673 instance=ExtResource("2_lnu2h")]
+visible = false
+
+[node name="transition_timer" type="Timer" parent="CanvasLayer/transition" unique_id=863734314]
 
 [node name="FoodManager" type="Node3D" parent="." unique_id=1178214839 node_paths=PackedStringArray("receiver", "request_panel", "clock")]
 script = ExtResource("8_gee14")
@@ -131,6 +179,7 @@ request_panel = NodePath("../CanvasLayer/OrderPanel")
 clock = NodePath("../MORSCOD/Node3D5")
 
 [connection signal="pressed" from="CanvasLayer/TurnButton" to="." method="_on_turn_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/PauseButton" to="CanvasLayer/PauseButton" method="_on_pressed"]
 [connection signal="timeout" from="CanvasLayer/transition/transition_timer" to="." method="_on_transition_timer_timeout"]
 
 [editable path="MORSCOD"]
