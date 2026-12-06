@@ -107,7 +107,7 @@ bind/0/pose = Transform3D(1, 0, 0, 0, 0.0034702849, -0.99999404, 0, 0.999994, 0.
 
 [node name="Clock" type="Node3D" unique_id=801565640]
 script = ExtResource("1_bupwi")
-day_duration = 480.0
+day_duration = 300.0
 
 [node name="Cylinder" type="MeshInstance3D" parent="." unique_id=1729909344]
 transform = Transform3D(10, 0, 0, 0, 0, -10, 0, 10, 0, 2.1766398, -6.0398674, 11.218146)
