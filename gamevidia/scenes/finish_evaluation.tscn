@@ -3,14 +3,19 @@
 [ext_resource type="Script" uid="uid://dv4oqs72pfui8" path="res://scripts/finish_scene.gd" id="1_s0qru"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_4dlyg"]
 [ext_resource type="Script" uid="uid://b3t7u6rw0tmsp" path="res://scripts/evaluation.gd" id="3_4dlyg"]
+[ext_resource type="FontFile" uid="uid://dt41yq236quav" path="res://assets/Font/JMH Typewriter-Bold.otf" id="3_x8nr7"]
+[ext_resource type="FontFile" uid="uid://cpy5on32vha8k" path="res://assets/Font/JMH Typewriter-Thin.otf" id="4_r4xtl"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bjqgx"]
+font = ExtResource("3_x8nr7")
 font_size = 60
 
 [sub_resource type="LabelSettings" id="LabelSettings_4dlyg"]
+font = ExtResource("3_x8nr7")
 font_size = 32
 
 [sub_resource type="LabelSettings" id="LabelSettings_wn404"]
+font = ExtResource("4_r4xtl")
 font_size = 24
 
 [node name="finish evaluation" type="Node2D" unique_id=876281312 node_paths=PackedStringArray("new_day_button")]
@@ -23,6 +28,7 @@ offset_top = 400.0
 offset_right = 696.0
 offset_bottom = 469.0
 scale = Vector2(0.9588989, 1.0658326)
+theme_override_fonts/font = ExtResource("3_x8nr7")
 text = "Next Day"
 
 [node name="Main Menu" type="Button" parent="." unique_id=1514701510]
@@ -31,12 +37,8 @@ offset_top = 400.0
 offset_right = 471.99997
 offset_bottom = 469.0
 scale = Vector2(0.9588989, 1.0658326)
+theme_override_fonts/font = ExtResource("3_x8nr7")
 text = "Main Menu"
-
-[node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_4dlyg")]
-visible = false
-
-[node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
 
 [node name="evaluation" type="Control" parent="." unique_id=1658547710]
 layout_mode = 3
@@ -66,6 +68,7 @@ label_settings = SubResource("LabelSettings_4dlyg")
 horizontal_alignment = 1
 
 [node name="Message" type="Label" parent="evaluation" unique_id=1828181911]
+custom_maximum_size = Vector2(1000, -1)
 layout_mode = 0
 offset_left = 256.0
 offset_top = 304.0
@@ -74,6 +77,11 @@ offset_bottom = 384.0
 text = "Evaluation"
 label_settings = SubResource("LabelSettings_wn404")
 autowrap_mode = 2
+
+[node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_4dlyg")]
+visible = false
+
+[node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
 
 [connection signal="pressed" from="NewDay" to="." method="_on_new_day_pressed"]
 [connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]

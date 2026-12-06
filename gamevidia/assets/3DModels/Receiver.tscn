@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://dk4mfqw8brhnx"]
 
-[ext_resource type="Texture2D" uid="uid://cs0floxi1apql" path="res://assets/Sprites/6514911.png" id="1_jmwvt"]
 [ext_resource type="Script" uid="uid://ckf368v16b8to" path="res://scripts/receiver.gd" id="1_mjwq0"]
 [ext_resource type="Script" uid="uid://bp46o2qby5d3o" path="res://scripts/notification.gd" id="2_k3kf8"]
 [ext_resource type="Script" uid="uid://1piti3g6kru4" path="res://scripts/food_characteristics.gd" id="2_s2rnu"]
@@ -43,6 +42,7 @@
 [ext_resource type="AudioStream" uid="uid://dae7jj6kdx6gu" path="res://assets/Audio/Morse Audio/x.wav" id="38_doblg"]
 [ext_resource type="AudioStream" uid="uid://dc0qk76fp3hu8" path="res://assets/Audio/Morse Audio/y.wav" id="39_yp4wg"]
 [ext_resource type="AudioStream" uid="uid://cfhww11u82wh6" path="res://assets/Audio/Morse Audio/z.wav" id="40_iyvnh"]
+[ext_resource type="Texture2D" uid="uid://g8lcl61cct7h" path="res://assets/Sprites/pixil-frame-0.png" id="42_jr72s"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lnu2h"]
 size = Vector3(13.468399, 8.984894, 15.354039)
@@ -133,8 +133,10 @@ input_capture_on_drag = true
 script = ExtResource("2_k3kf8")
 
 [node name="NotificationSprite" type="Sprite3D" parent="Notification" unique_id=448320192]
-transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1.0000002, -1.8332739, 0, 1.9179363)
-texture = ExtResource("1_jmwvt")
+transform = Transform3D(0.97434175, 0, 0.22507569, 0, 1, 0, -0.22507569, 0, 0.97434175, -2.5728164, 1.210949, 1.7814965)
+pixel_size = 0.07
+texture_filter = 0
+texture = ExtResource("42_jr72s")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Notification" unique_id=1289781350]
 transform = Transform3D(0.98163986, 0, -0.19074365, 0, 1, 0, 0.19074365, 0, 0.98163986, 1.6352346, -0.88978577, 5.7304835)

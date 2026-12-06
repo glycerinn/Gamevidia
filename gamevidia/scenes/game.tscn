@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="7_gee14"]
 [ext_resource type="Script" uid="uid://fpajkqk6kucc" path="res://scripts/pause_panel.gd" id="8_0tnpc"]
 [ext_resource type="Script" uid="uid://bope3xmhg7gwi" path="res://scripts/food_manager.gd" id="8_gee14"]
+[ext_resource type="FontFile" uid="uid://b4qhn2tm3h3da" path="res://assets/Font/JMH Typewriter.otf" id="8_ir15t"]
 
 [sub_resource type="Environment" id="Environment_xigk5"]
 
@@ -83,14 +84,14 @@ size_flags_horizontal = 0
 theme_override_constants/separation = 1
 
 [node name="IDLabel" type="Label" parent="CanvasLayer/OrderPanel/VBoxContainer" unique_id=1877400468]
-custom_minimum_size = Vector2(45, 0)
+custom_minimum_size = Vector2(40, 0)
 layout_mode = 2
 text = "test"
 label_settings = SubResource("LabelSettings_lbhrr")
 autowrap_mode = 3
 
 [node name="Request" type="Label" parent="CanvasLayer/OrderPanel/VBoxContainer" unique_id=2095860996]
-custom_minimum_size = Vector2(45, 0)
+custom_minimum_size = Vector2(30, 0)
 layout_mode = 2
 text = "post"
 label_settings = SubResource("LabelSettings_iywne")
@@ -108,6 +109,7 @@ offset_top = 99.0
 offset_right = 945.0
 offset_bottom = 168.0
 mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("8_ir15t")
 text = "Toggle"
 
 [node name="TurnButton" type="Button" parent="CanvasLayer" unique_id=1010456078]
@@ -116,6 +118,7 @@ offset_top = 480.0
 offset_right = 583.0
 offset_bottom = 522.0
 mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("8_ir15t")
 text = "Turn"
 
 [node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013 node_paths=PackedStringArray("pause_menu")]
@@ -123,6 +126,7 @@ offset_left = 877.0
 offset_top = 22.0
 offset_right = 945.0
 offset_bottom = 88.0
+theme_override_fonts/font = ExtResource("8_ir15t")
 text = "Pause"
 script = ExtResource("5_vtaks")
 pause_menu = NodePath("../PausePanel")

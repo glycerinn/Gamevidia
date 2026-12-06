@@ -122,7 +122,7 @@ transform = Transform3D(0.9775617, 0, -0.21064915, 0, 1, 0, 0.21064915, 0, 0.977
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.536499, 13.060022, -12.73308)
 
 [node name="HologramMascot" parent="." unique_id=1380376453 instance=ExtResource("15_1bn5p")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.0317636)
+transform = Transform3D(1.825, 0, 0, 0, -4.156953e-08, -2.187, 0, 0.951, -9.559681e-08, 7.2668257, 20.230925, 0.5023384)
 
 [node name="Transmission" parent="." unique_id=1846896586 instance=ExtResource("16_emgdc")]
 transform = Transform3D(0.9999932, 0, 0.0037101358, 0, 1, 0, -0.0037101358, 0, 0.9999932, -6.7373695, -1.3408923, 1.6183167)
