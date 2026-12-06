@@ -134,12 +134,14 @@ func end_day() -> void:
 func finish_day() -> void:
 	if finishing_day:
 		return
+
 	finishing_day = true
+	GameProgress.save_day_results(correct_orders, wrong_orders)
 	if correct_orders > wrong_orders:
 		GameProgress.day_passed()
 	else:
 		GameProgress.day_failed()
-	print("DAY RESULTS: ", correct_orders, " correct / ", wrong_orders, " wrong")
 
+	print("DAY RESULTS: ", correct_orders, " correct / ", wrong_orders, " wrong")
 	await get_tree().create_timer(finish_delay).timeout
 	day_ready_to_finish.emit()
