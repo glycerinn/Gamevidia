@@ -119,13 +119,13 @@ func generate_single_characteristic(food: food_characteristics) -> Array:
 		var value = characteristic.value
 		var requirement = {characteristic.property: value}
 
-		messages.append({"message": "I want something that is %s." % value, "requirements": requirement})
-		messages.append({"message": "Give me something that is %s." % value, "requirements": requirement})
-		messages.append({"message": "My family is starving, we need food that is %s." % value, "requirements": requirement})
+		messages.append({"message": "I want something that is %s" % value, "requirements": requirement})
+		messages.append({"message": "Give me something that is %s" % value, "requirements": requirement})
+		messages.append({"message": "My family is starving, we need food that is %s" % value, "requirements": requirement})
 
 	if food.packaging != "":
 		var requirement = {"packaging": food.packaging}
-		messages.append({"message": "Give me something in a %s." % food.packaging, "requirements": requirement})
+		messages.append({"message": "Give me something in a %s" % food.packaging, "requirements": requirement})
 
 	if not food.types.is_empty():
 		var value = food.types.pick_random()
@@ -133,13 +133,13 @@ func generate_single_characteristic(food: food_characteristics) -> Array:
 		messages.append({"message": "My son wants %s food!" % value, "requirements": requirement})
 		messages.append({"message": "My daughter wants %s food!" % value, "requirements": requirement})
 		messages.append({"message": "My dog wants %s food!" % value, "requirements": requirement})
-		messages.append({"message": "Calling to you from the zone, we are in desperate need of %s." % value, "requirements": requirement})
+		messages.append({"message": "Calling to you from the zone, we are in desperate need of %s" % value, "requirements": requirement})
 
 	if not food.taste.is_empty():
 		var value = food.taste.pick_random()
 		var requirement = {"taste": value}
-		messages.append({"message": "I want something that tastes %s." % value, "requirements": requirement})
-		messages.append({"message": "My taste buds long for something %s." % value, "requirements": requirement})
+		messages.append({"message": "I want something that tastes %s" % value, "requirements": requirement})
+		messages.append({"message": "My taste buds long for something %s" % value, "requirements": requirement})
 
 	return messages
 
@@ -151,7 +151,7 @@ func generate_two_characteristics(food: food_characteristics) -> Array:
 			"dry_wet": food.dry_wet,
 			"packaging": food.packaging
 		}
-		messages.append({"message": "I want something %s in a %s." % [food.dry_wet, food.packaging], "requirements": requirement})
+		messages.append({"message": "I want something %s in a %s" % [food.dry_wet, food.packaging], "requirements": requirement})
 
 	if not food.types.is_empty() and food.packaging != "":
 		var value = food.types.pick_random()
@@ -159,7 +159,7 @@ func generate_two_characteristics(food: food_characteristics) -> Array:
 			"types": value,
 			"packaging": food.packaging
 		}
-		messages.append({"message": "They're cutting off the trade route, we need %s food in a %s." % [value, food.packaging], "requirements": requirement})
+		messages.append({"message": "They're cutting off the trade route, we need %s food in a %s" % [value, food.packaging], "requirements": requirement})
 
 	if not food.types.is_empty() and food.dry_wet != "":
 		var value = food.types.pick_random()
@@ -184,14 +184,14 @@ func generate_absolute_descriptor(food: food_characteristics) -> Array:
 
 	if food.item_name != "":
 		var requirement = {"item_name": food.item_name}
-		messages.append({"message": "I want %s." % food.item_name, "requirements": requirement})
+		messages.append({"message": "I want %s" % food.item_name, "requirements": requirement})
 		messages.append({"message": "Hey, can you hook me up with some %s?" % food.item_name, "requirements": requirement})
-		messages.append({"message": "Yo i kinda want %s." % food.item_name, "requirements": requirement})
+		messages.append({"message": "Yo i kinda want %s" % food.item_name, "requirements": requirement})
 
 	if not food.absolute_descriptor.is_empty():
 		var value = food.absolute_descriptor.pick_random()
 		var requirement = {"absolute_descriptor": value}
-		messages.append({"message": "I want something that is %s." % value, "requirements": requirement})
+		messages.append({"message": "I want something that is %s" % value, "requirements": requirement})
 
 	return messages
 
