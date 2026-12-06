@@ -4,13 +4,8 @@
 [ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="1_rtkbo"]
 [ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="2_dj0qn"]
 [ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_xpr27"]
-[ext_resource type="PackedScene" uid="uid://cy1y14inwkplb" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Portraits/vn_portrait_layer.tscn" id="4_t5w16"]
-[ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="5_u70ee"]
 [ext_resource type="PackedScene" uid="uid://bquja8jyk8kbr" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Textbox/vn_textbox_layer.tscn" id="6_hpfrp"]
-[ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="7_62t7u"]
-[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="8_tpadw"]
 [ext_resource type="PackedScene" uid="uid://cvgf4c6gg0tsy" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn" id="9_i2428"]
-[ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="10_qe4lx"]
 
 [sub_resource type="Resource" id="Resource_bdfjh"]
 script = ExtResource("1_rtkbo")
@@ -20,53 +15,37 @@ scene = ExtResource("1_7vm3f")
 script = ExtResource("1_rtkbo")
 scene = ExtResource("3_xpr27")
 
-[sub_resource type="Resource" id="Resource_8s4fj"]
-script = ExtResource("1_rtkbo")
-scene = ExtResource("4_t5w16")
-
-[sub_resource type="Resource" id="Resource_gnuu6"]
-script = ExtResource("1_rtkbo")
-scene = ExtResource("5_u70ee")
-
 [sub_resource type="Resource" id="Resource_w1kad"]
 script = ExtResource("1_rtkbo")
 scene = ExtResource("6_hpfrp")
 overrides = {
-"box_color_custom": "Color(0.546875, 0.38892746, 0.18585205, 1)",
+"autoadvance_progressbar": "false",
+"box_color_custom": "Color(0, 0, 0, 0)",
 "box_color_use_global": "false",
-"text_custom_color": "Color(0, 0, 0, 1)",
-"text_use_global_color": "false"
+"box_margin_bottom": "10.0",
+"box_size": "Vector2(600, 80)",
+"next_indicator_enabled": "false",
+"next_indicator_show_on_questions": "false",
+"next_indicator_size": "Vector2(10, 10)",
+"normal_font": "\"res://assets/Font/VerilySerifMono.otf\"",
+"text_alignment": "1",
+"text_size": "12.0",
+"text_use_global_color": "false",
+"text_use_global_font": "false"
 }
-
-[sub_resource type="Resource" id="Resource_f27oj"]
-script = ExtResource("1_rtkbo")
-scene = ExtResource("7_62t7u")
-
-[sub_resource type="Resource" id="Resource_fruw5"]
-script = ExtResource("1_rtkbo")
-scene = ExtResource("8_tpadw")
 
 [sub_resource type="Resource" id="Resource_rhtob"]
 script = ExtResource("1_rtkbo")
 scene = ExtResource("9_i2428")
 
-[sub_resource type="Resource" id="Resource_yd3wq"]
-script = ExtResource("1_rtkbo")
-scene = ExtResource("10_qe4lx")
-
 [resource]
 script = ExtResource("2_dj0qn")
 name = "MORSCOD"
-layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16", "17"])
+layer_list = Array[String](["10", "13", "16"])
 layer_info = {
 "": SubResource("Resource_bdfjh"),
 "10": SubResource("Resource_1yef5"),
-"11": SubResource("Resource_8s4fj"),
-"12": SubResource("Resource_gnuu6"),
 "13": SubResource("Resource_w1kad"),
-"14": SubResource("Resource_f27oj"),
-"15": SubResource("Resource_fruw5"),
-"16": SubResource("Resource_rhtob"),
-"17": SubResource("Resource_yd3wq")
+"16": SubResource("Resource_rhtob")
 }
 metadata/_latest_layer = "13"

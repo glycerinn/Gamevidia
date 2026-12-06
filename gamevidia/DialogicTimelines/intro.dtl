@@ -1,4 +1,17 @@
-What is your name?
+Wakey wakey
+About time you woke up
+You must be wondering where you are?
+Or what am I?
+You are in another plane of existence
+Your body was discombobulated and reassembled
+We are in Morozvich
+So tell me, what is your name?
 [text_input var="PlayerName" placeholder="John Doe" default="John Doe"]
-"{PlayerName}" huh, why don't you type that in morse code?
-[end_timeline]
+"{PlayerName}" Huh
+No, I don't like it
+I know a better name for you
+How about "Dirt"
+Yes, what an apt name for you
+Why don't you spell that out in morse?
+[signal arg="morseMachine"]
+Over to your right is a morse machine

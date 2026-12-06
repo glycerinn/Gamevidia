@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://d25rde50r7bom"]
+
+[node name="Button_Manager" type="Control" unique_id=499420461]
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 961.0
+offset_bottom = 540.0
+mouse_filter = 2
+
+[node name="Start" type="Button" parent="." unique_id=1061062589]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 392.99997
+offset_top = 323.0
+offset_right = -375.99994
+offset_bottom = -148.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9588989, 1.0658326)
+text = "Start"
+
+[node name="Credits" type="Button" parent="." unique_id=1788975249]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 392.00003
+offset_top = 382.0
+offset_right = -377.0
+offset_bottom = -89.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9588989, 1.0658326)
+text = "Credits"
+
+[node name="Quit" type="Button" parent="." unique_id=1095212323]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 392.0
+offset_top = 444.99997
+offset_right = -377.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9588988, 1.0658325)
+text = "Quit"

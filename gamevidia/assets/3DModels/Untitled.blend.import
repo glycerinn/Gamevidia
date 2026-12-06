@@ -4,12 +4,11 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dd47wjtf4abc"
-path="res://.godot/imported/Untitled.blend-c39d48d471cf9f21986c33ba26c0dce9.scn"
+valid=false
 
 [deps]
 
 source_file="res://assets/3DModels/Untitled.blend"
-dest_files=["res://.godot/imported/Untitled.blend-c39d48d471cf9f21986c33ba26c0dce9.scn"]
 
 [params]
 
