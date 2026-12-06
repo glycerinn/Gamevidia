@@ -22,8 +22,8 @@
 [sub_resource type="Environment" id="Environment_xigk5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u5sy4"]
-content_margin_left = 10.0
-content_margin_top = 2.0
+content_margin_left = 20.0
+content_margin_top = 10.0
 content_margin_right = 10.0
 content_margin_bottom = 2.0
 bg_color = Color(0.001711311, 0.0016419563, 0.0015742695, 1)
@@ -64,6 +64,9 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 40.6
 
 [node name="HologramMascot" parent="MORSCOD" index="16" unique_id=1380376453]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.0317636)
+
+[node name="Node3D14" parent="MORSCOD" index="18" unique_id=1152390020]
+transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 0, 18.137314)
 
 [node name="ViewTarget" parent="MORSCOD" index="25" unique_id=87517423]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.7271757, 11.748394, 27.462214)
