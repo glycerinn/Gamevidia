@@ -2,9 +2,26 @@
 
 [ext_resource type="Script" uid="uid://dv4oqs72pfui8" path="res://scripts/finish_scene.gd" id="1_s0qru"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_4dlyg"]
+[ext_resource type="PackedScene" uid="uid://2suhyu7j27ms" path="res://assets/3DModels/3DSetup.tscn" id="2_ghu7c"]
 [ext_resource type="Script" uid="uid://b3t7u6rw0tmsp" path="res://scripts/evaluation.gd" id="3_4dlyg"]
+[ext_resource type="Script" uid="uid://dneoy3sr2kp8e" path="res://scripts/mmCamera.gd" id="3_dujat"]
 [ext_resource type="FontFile" uid="uid://dt41yq236quav" path="res://assets/Font/JMH Typewriter-Bold.otf" id="3_x8nr7"]
 [ext_resource type="FontFile" uid="uid://cpy5on32vha8k" path="res://assets/Font/JMH Typewriter-Thin.otf" id="4_r4xtl"]
+[ext_resource type="PackedScene" uid="uid://5vvq8xwqtqdx" path="res://scenes/sub_viewport.tscn" id="4_r41ph"]
+[ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="6_r4xtl"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ghu7c"]
+size = Vector2(5.99, 4.49)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_dujat"]
+viewport_path = NodePath("Map/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r41ph"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_dujat")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ghu7c"]
+bg_color = Color(0.019891232, 0.03392761, 0.03878724, 0.83137256)
 
 [sub_resource type="LabelSettings" id="LabelSettings_bjqgx"]
 font = ExtResource("3_x8nr7")
@@ -21,6 +38,63 @@ font_size = 24
 [node name="finish evaluation" type="Node2D" unique_id=876281312 node_paths=PackedStringArray("new_day_button")]
 script = ExtResource("1_s0qru")
 new_day_button = NodePath("NewDay")
+
+[node name="Map" type="Node3D" parent="." unique_id=1187504504]
+
+[node name="AreaLight3D" type="AreaLight3D" parent="Map" unique_id=1121778960]
+transform = Transform3D(0.5214956, -0.041681215, 0.8522353, 8.73184e-08, -0.9988062, -0.048849773, 0.853254, 0.025475014, -0.520873, -4.0017533, 14.698309, 13.322903)
+light_energy = 6.496
+light_indirect_energy = 0.47
+area_range = 10.548
+
+[node name="MORSCOD" parent="Map" unique_id=1089665748 instance=ExtResource("2_ghu7c")]
+
+[node name="Light" parent="Map/MORSCOD" index="0" unique_id=211472428]
+transform = Transform3D(-0.2908647, -0.77110094, 0.56639314, -0.05518904, 0.6045247, 0.79467237, -0.95517117, 0.19988346, -0.2183912, 2.6227427, 12.059521, 13.67507)
+visible = false
+
+[node name="Light2" parent="Map/MORSCOD" index="1" unique_id=346995882]
+visible = false
+
+[node name="Light3" parent="Map/MORSCOD" index="2" unique_id=93623765]
+visible = false
+
+[node name="Light5" parent="Map/MORSCOD" index="4" unique_id=1806400469]
+visible = false
+
+[node name="Node3D6" parent="Map/MORSCOD" index="12" unique_id=206722446]
+visible = false
+
+[node name="Node3D13" parent="Map/MORSCOD" index="15" unique_id=1798688771]
+visible = false
+
+[node name="MorseCode" parent="Map/MORSCOD/Node3D13" index="0" unique_id=1062171053]
+visible = false
+script = null
+
+[node name="CollisionShape3D" parent="Map/MORSCOD/Node3D13/MorseCode" index="0" unique_id=1716765854]
+visible = false
+
+[node name="MorseCode2" parent="Map/MORSCOD/Node3D13" index="1" unique_id=644030020]
+visible = false
+
+[node name="HologramMascot" parent="Map/MORSCOD" index="16" unique_id=1380376453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.0317636)
+visible = false
+
+[node name="Node3D14" parent="Map/MORSCOD" index="18" unique_id=1152390020]
+transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 0, 18.137314)
+
+[node name="MainMenuCam" type="Camera3D" parent="Map/MORSCOD" unique_id=2051929841]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, -0.1072011, 12.333171, 13.944569)
+script = ExtResource("3_dujat")
+
+[node name="SubViewport" parent="Map" unique_id=1260469102 instance=ExtResource("4_r41ph")]
+
+[node name="Screen" type="MeshInstance3D" parent="Map" unique_id=1668077792]
+transform = Transform3D(-0.50000006, 0.8660254, -2.1855694e-08, 4.371139e-08, 1.9106855e-15, -1, -0.8660254, -0.50000006, -3.7855173e-08, -6.4273543, 12.153276, 17.072147)
+mesh = SubResource("PlaneMesh_ghu7c")
+surface_material_override/0 = SubResource("StandardMaterial3D_r41ph")
 
 [node name="NewDay" type="Button" parent="." unique_id=255406507]
 offset_left = 503.99994
@@ -46,6 +120,14 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("3_4dlyg")
+
+[node name="Panel" type="Panel" parent="evaluation" unique_id=366421570]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 48.0
+offset_right = 736.0
+offset_bottom = 376.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ghu7c")
 
 [node name="title" type="Label" parent="evaluation" unique_id=1940785930]
 layout_mode = 0
@@ -83,6 +165,13 @@ visible = false
 
 [node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
 
+[node name="ClickSFX" type="AudioStreamPlayer" parent="." unique_id=2076604346]
+stream = ExtResource("6_r4xtl")
+volume_db = -7.47
+
 [connection signal="pressed" from="NewDay" to="." method="_on_new_day_pressed"]
 [connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
+
+[editable path="Map/MORSCOD"]
+[editable path="Map/MORSCOD/Node3D13"]

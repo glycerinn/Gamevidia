@@ -17,12 +17,14 @@
 [ext_resource type="Script" uid="uid://fpajkqk6kucc" path="res://scripts/pause_panel.gd" id="8_0tnpc"]
 [ext_resource type="Script" uid="uid://bope3xmhg7gwi" path="res://scripts/food_manager.gd" id="8_gee14"]
 [ext_resource type="FontFile" uid="uid://b4qhn2tm3h3da" path="res://assets/Font/JMH Typewriter.otf" id="8_ir15t"]
+[ext_resource type="AudioStream" uid="uid://2i5i5qw73yuq" path="res://assets/Audio/BGM/Gameplay.mp3" id="16_ca42v"]
+[ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="17_rysoc"]
 
 [sub_resource type="Environment" id="Environment_xigk5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u5sy4"]
-content_margin_left = 10.0
-content_margin_top = 2.0
+content_margin_left = 20.0
+content_margin_top = 10.0
 content_margin_right = 10.0
 content_margin_bottom = 2.0
 bg_color = Color(0.001711311, 0.0016419563, 0.0015742695, 1)
@@ -241,6 +243,15 @@ script = ExtResource("8_gee14")
 receiver = NodePath("../MORSCOD/Node3D6")
 request_panel = NodePath("../CanvasLayer/OrderPanel")
 clock = NodePath("../MORSCOD/Node3D5")
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=580805991]
+stream = ExtResource("16_ca42v")
+volume_db = -25.0
+parameters/looping = true
+
+[node name="ClickSFX" type="AudioStreamPlayer" parent="." unique_id=1225401685]
+stream = ExtResource("17_rysoc")
+volume_db = -7.47
 
 [connection signal="pressed" from="CanvasLayer/TurnButton" to="." method="_on_turn_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Tooltip" to="." method="_on_turn_button_pressed"]

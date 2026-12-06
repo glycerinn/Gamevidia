@@ -151,4 +151,5 @@ skeleton = NodePath("..")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.96237135, 0.88429177, -0.32709163)
 text = "hello"
 font = ExtResource("4_vkbuy")
-font_size = 50
+font_size = 72
+outline_size = 48
