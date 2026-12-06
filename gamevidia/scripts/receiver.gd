@@ -7,8 +7,13 @@ signal order_received(order_id: String, message: String, requirements: Dictionar
 @onready var notif = $Notification/NotificationSprite
 @onready var notification = $Notification
 
+var current_order_requirements: Dictionary = {}
+var is_audio_playing := false
 var day_ending := false
 var request_active := false
+@onready var morse_audio: AudioStreamPlayer = $Notification/AudioStreamPlayer
+
+@export var morse_letter_audio: Array[AudioStream] = []
 
 var morse_dictionary = {
 	"A": ".-", "B": "-...", "C": "-.-.", "D": "-..",
@@ -85,12 +90,13 @@ func generate_order() -> bool:
 	var morse_message = make_message(selected_order.message, selected_order.requirements)
 	print("Generated message: ", morse_message)
 	print("Requirements: ", selected_order.requirements)
-
+	current_order_requirements = selected_order.requirements.duplicate()
 	order_received.emit(
-		order_id,
-		morse_message,
-		selected_order.requirements
+	order_id,
+	morse_message,
+	selected_order.requirements
 	)
+	await replay_order_audio()
 	return true
 
 func generate_single_characteristic(food: food_characteristics) -> Array:
@@ -194,7 +200,7 @@ func accept_request() -> void:
 		return
 	request_active = true
 	hide_notification()
-	if not generate_order():
+	if not await generate_order():
 		request_active = false
 		show_notification_after_delay()
 
@@ -244,3 +250,31 @@ func generate_order_id() -> String:
 	for i in range(GameProgress.id_length):
 		result += alphabet.pick_random()
 	return result
+
+func play_morse_word(word: String) -> void:
+	for letter in word.to_upper():
+		if letter == " ":
+			await get_tree().create_timer(0.4).timeout
+			continue
+		var index = letter.unicode_at(0) - 65
+		if index < 0 or index >= morse_letter_audio.size():
+			continue
+		var audio = morse_letter_audio[index]
+		if audio == null:
+			continue
+		morse_audio.stream = audio
+		morse_audio.play()
+		await morse_audio.finished
+		await get_tree().create_timer(0.2).timeout
+
+func replay_order_audio() -> void:
+	if is_audio_playing or current_order_requirements.is_empty():
+		return
+
+	is_audio_playing = true
+
+	for value in current_order_requirements.values():
+		await play_morse_word(str(value))
+		await get_tree().create_timer(0.5).timeout
+
+	is_audio_playing = false

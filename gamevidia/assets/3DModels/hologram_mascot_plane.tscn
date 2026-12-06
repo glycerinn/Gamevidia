@@ -32,8 +32,20 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_yqjlw")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rd80x"]
+load_path = "res://.godot/imported/TakanikovSviet.PNG-d0835bfcba69ac204b228be2ad4b77cf.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ir15t"]
+transparency = 1
+albedo_texture = SubResource("CompressedTexture2D_rd80x")
+metallic_specular = 0.18
+subsurf_scatter_enabled = true
+texture_filter = 0
+billboard_keep_scale = true
+
 [node name="HologramMascot" type="Node3D" unique_id=1380376453]
 
 [node name="Plane_001" type="MeshInstance3D" parent="." unique_id=994747530]
 transform = Transform3D(0, 1, 0, -6.8175945, 0, 0, 0, 0, 3.2963073, -9.42815, 7.47444, 6.093287)
 mesh = SubResource("ArrayMesh_42ho2")
+surface_material_override/0 = SubResource("StandardMaterial3D_ir15t")

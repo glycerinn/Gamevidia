@@ -6,6 +6,8 @@ signal request_completed(is_id_correct: bool)
 @onready var requestlabel = $VBoxContainer/Request
 @onready var toggleButton = $"../ToggleButton"
 @onready var morse_input_label = $"../Morse Subtitle"
+@onready var dit_sound: AudioStreamPlayer3D = $VBoxContainer/Dits
+@onready var dah_sound: AudioStreamPlayer3D = $VBoxContainer/Dahs
 
 var morse_dictionary = {
 	"A": ".-", "B": "-...", "C": "-.-.", "D": "-..",
@@ -78,17 +80,21 @@ func _input(event: InputEvent) -> void:
 
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			add_morse_character(".")
+			dit_sound.play()
 			get_viewport().set_input_as_handled()
 		elif event.button_index == MOUSE_BUTTON_RIGHT:
 			add_morse_character("-")
+			dah_sound.play()
 			get_viewport().set_input_as_handled()
 
 	elif event is InputEventKey and event.pressed and not event.echo:
 		match event.keycode:
 			KEY_PERIOD:
 				add_morse_character(".")
+				dit_sound.play()
 			KEY_MINUS, KEY_KP_SUBTRACT:
 				add_morse_character("-")
+				dah_sound.play()
 			KEY_SPACE:
 				add_morse_character(" ")
 			KEY_BACKSPACE:

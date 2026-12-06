@@ -3,10 +3,9 @@ extends Interactable
 @onready var receiver = get_parent()
 
 func interact() -> void:
-	print("Notification clicked!")
+	print("Receiver clicked!")
 
-	if not receiver.notif.visible:
-		print("Notification is not visible!")
-		return
-
-	receiver.accept_request()
+	if receiver.notif.visible:
+		receiver.accept_request()
+	elif receiver.request_active:
+		receiver.replay_order_audio()
