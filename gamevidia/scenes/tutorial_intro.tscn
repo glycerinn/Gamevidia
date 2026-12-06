@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://smpgxv74616g" path="res://assets/3DModels/BG.tscn" id="5_tss06"]
 [ext_resource type="Script" uid="uid://cvvmd35l7b3mr" path="res://scenes/tutorialCamera.gd" id="6_8oucq"]
 [ext_resource type="PackedScene" uid="uid://crukdr5823fb" path="res://assets/3DModels/MorseCode.tscn" id="7_tss06"]
+[ext_resource type="PackedScene" uid="uid://dopwotawnk4su" path="res://assets/3DModels/morse_machine.tscn" id="8_tlc1s"]
+[ext_resource type="Script" uid="uid://csh1exvjohqbx" path="res://scenes/morsemachineLight.gd" id="8_x4te0"]
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="8_yqsm1"]
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="9_45j4i"]
 [ext_resource type="PackedScene" uid="uid://5rrdiddbh06v" path="res://assets/3DModels/Computer_Panel.tscn" id="10_45j4i"]
@@ -18,8 +20,8 @@ background_color = Color(0.18855089, 0.20103008, 0.22932285, 1)
 ambient_light_sky_contribution = 0.68
 ssao_enabled = true
 fog_enabled = true
-fog_light_color = Color(0, 0, 0, 1)
-fog_density = 0.19
+fog_light_color = Color(0.048185095, 0.05162596, 0.055066817, 1)
+fog_density = 0.15
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jntcm"]
 texture = ExtResource("8_yqsm1")
@@ -72,7 +74,30 @@ transform = Transform3D(-6.5567085e-09, -0.15, 0, 0.15, -6.5567085e-09, 0, 0, 0,
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Intro Scene" unique_id=957029294]
 transform = Transform3D(1, 0, 0, 0, -0.012240506, 0.9999251, 0, -0.9999251, -0.012240506, 0, 5.829753, 0.1455574)
+visible = false
 light_color = Color(0.801556, 0.6646232, 0.39572775, 1)
+
+[node name="Morsepanel" type="SpotLight3D" parent="Intro Scene" unique_id=807263640]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.30190873, 3.4773953, 1.6366832)
+visible = false
+light_color = Color(0.9306453, 0.78635216, 0.70263594, 1)
+light_energy = 3.54
+light_volumetric_fog_energy = 1.17
+spot_range = 2.709
+spot_attenuation = -2.75
+
+[node name="Morsemachine" type="SpotLight3D" parent="Intro Scene" unique_id=1652053455]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.7044468, 3.0698435, -1.9310987)
+visible = false
+light_color = Color(0.94097906, 0.75048697, 0.687692, 1)
+light_energy = 3.54
+light_volumetric_fog_energy = 1.17
+spot_range = 2.225
+spot_attenuation = -2.75
+script = ExtResource("8_x4te0")
+
+[node name="MorseMachine" parent="Intro Scene" unique_id=940901626 instance=ExtResource("8_tlc1s")]
+transform = Transform3D(0.044541404, 0, -0.1432343, 0, 0.15, 0, 0.1432343, 0, 0.044541404, 0.89484465, 1.4653785, -1.7985115)
 
 [node name="CanvasLayer" type="Control" parent="." unique_id=20197135]
 layout_mode = 3
@@ -91,7 +116,7 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_jntcm")
 script = ExtResource("9_45j4i")
 
 [node name="Node3D14" parent="." unique_id=1152390020 instance=ExtResource("10_45j4i")]
-transform = Transform3D(0.26077694, 0, 0.14830843, 0, 0.3, 0, -0.14830843, 0, 0.26077694, -5.204562, 1.9776301, 4.4128094)
+transform = Transform3D(0.26077694, 0, 0.14830843, 0, 0.3, 0, -0.14830843, 0, 0.26077694, -4.552801, 1.9776301, 4.4128094)
 
 [node name="Screen" type="MeshInstance3D" parent="Node3D14" unique_id=1635564007]
 transform = Transform3D(-0.006498724, 0.9999789, 2.4477576e-09, 4.284084e-08, 3.7252903e-09, -1, -0.9999789, -0.006498724, -4.5749577e-08, 2.4020271, 12.120386, 0.17399216)
@@ -110,5 +135,26 @@ area_attenuation = 2.004
 area_size = Vector2(1.3842556, 0.7838774)
 
 [node name="SubViewport" parent="Node3D14" unique_id=1059291670 instance=ExtResource("11_jntcm")]
+
+[node name="Node3D15" parent="." unique_id=1604875579 instance=ExtResource("10_45j4i")]
+transform = Transform3D(0.22281331, 0, -0.20088361, 0, 0.29999998, 0, 0.20088361, 0, 0.22281331, -4.552801, 1.9776301, -4.436957)
+
+[node name="Screen" type="MeshInstance3D" parent="Node3D15" unique_id=828900095]
+transform = Transform3D(-0.006498724, 0.9999789, 2.4477576e-09, 4.284084e-08, 3.7252903e-09, -1, -0.9999789, -0.006498724, -4.5749577e-08, 2.4020271, 12.120386, 0.17399216)
+mesh = SubResource("PlaneMesh_jntcm")
+surface_material_override/0 = SubResource("StandardMaterial3D_x4te0")
+
+[node name="AreaLight3D" type="AreaLight3D" parent="Node3D15" unique_id=1084496496]
+transform = Transform3D(-0.09307146, -0.16276915, 3.3280556, -2.910612e-07, -3.329353, -0.16283262, 3.3320336, -0.0045468137, 0.09296036, 3.6823692, 12.058634, -0.10750198)
+light_color = Color(1, 0.9372549, 0.84313726, 1)
+light_energy = 16.0
+light_indirect_energy = 0.435
+light_volumetric_fog_energy = 1.245
+light_size = 0.329
+area_range = 0.523
+area_attenuation = 2.004
+area_size = Vector2(1.3842556, 0.7838774)
+
+[node name="SubViewport" parent="Node3D15" unique_id=99181533 instance=ExtResource("11_jntcm")]
 
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
