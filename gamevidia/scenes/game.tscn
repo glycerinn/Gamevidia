@@ -16,6 +16,7 @@
 [ext_resource type="Script" uid="uid://fpajkqk6kucc" path="res://scripts/pause_panel.gd" id="8_0tnpc"]
 [ext_resource type="Script" uid="uid://bope3xmhg7gwi" path="res://scripts/food_manager.gd" id="8_gee14"]
 [ext_resource type="FontFile" uid="uid://b4qhn2tm3h3da" path="res://assets/Font/JMH Typewriter.otf" id="8_ir15t"]
+[ext_resource type="FontFile" uid="uid://p681glj3fasd" path="res://assets/Font/JMH Typewriter.ttf" id="16_1kice"]
 [ext_resource type="FontFile" uid="uid://dh1b6na382ovg" path="res://assets/Font/VerilySerifMono.otf" id="16_264po"]
 [ext_resource type="AudioStream" uid="uid://2i5i5qw73yuq" path="res://assets/Audio/BGM/Gameplay.mp3" id="16_ca42v"]
 [ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="17_rysoc"]
@@ -32,13 +33,13 @@ corner_detail = 1
 
 [sub_resource type="LabelSettings" id="LabelSettings_lbhrr"]
 font = ExtResource("5_ir15t")
-font_size = 32
+font_size = 28
 shadow_size = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_iywne"]
 line_spacing = 1.0
 font = ExtResource("6_ca42v")
-font_size = 24
+font_size = 20
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bjqgx"]
 texture = ExtResource("6_u5sy4")
@@ -54,6 +55,7 @@ font_size = 50
 
 [sub_resource type="LabelSettings" id="LabelSettings_1xlpn"]
 font = ExtResource("16_264po")
+font_size = 12
 
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
@@ -90,10 +92,15 @@ horizontal_limit = 50.0
 
 [node name="OrderPanel" type="PanelContainer" parent="CanvasLayer" unique_id=1662363794]
 clip_contents = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 648.0
 offset_top = 184.0
-offset_right = 937.0
-offset_bottom = 384.0
+offset_right = -23.0
+offset_bottom = -156.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_u5sy4")
 script = ExtResource("4_lbhrr")
 
@@ -123,19 +130,30 @@ stream = ExtResource("5_dinhu")
 stream = ExtResource("6_kvuet")
 
 [node name="ToggleButton" type="Button" parent="CanvasLayer" unique_id=467481931]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 835.0
 offset_top = 488.0
-offset_right = 932.0
-offset_bottom = 518.0
+offset_right = -28.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_default_cursor_shape = 2
 theme_override_fonts/font = ExtResource("8_ir15t")
+theme_override_font_sizes/font_size = 15
 text = "Toggle"
 
 [node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013 node_paths=PackedStringArray("pause_menu")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 897.0
 offset_top = 22.0
-offset_right = 939.2424
-offset_bottom = 63.0
+offset_right = -20.75763
+offset_bottom = -477.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("5_ir15t")
 text = "| |"
 script = ExtResource("5_vtaks")
@@ -204,11 +222,15 @@ visible = false
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1759591722]
 offset_left = 18.0
 offset_top = 22.0
-offset_right = 307.0
-offset_bottom = 63.0
-text = "Press [esc] to free the cursor
+offset_right = 375.0
+offset_bottom = 129.0
+theme_override_fonts/font = ExtResource("16_1kice")
+theme_override_font_sizes/font_size = 12
+text = "Press on the ! to accept transmission
+Press [esc] to free the cursor
 Press [T] to access shelf
-Press [enter] to submit"
+Press [enter] to submit
+Drop food in chute on your left"
 label_settings = SubResource("LabelSettings_1xlpn")
 
 [node name="FoodManager" type="Node3D" parent="." unique_id=1178214839 node_paths=PackedStringArray("receiver", "request_panel", "clock")]
