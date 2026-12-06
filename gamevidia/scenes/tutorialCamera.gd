@@ -72,9 +72,9 @@ func _input(event: InputEvent):
 			if raycast.is_colliding():
 				print("I am interacting")
 				handle_interaction(raycast.get_collider())
-			else:
-				#try_cursor_interaction(event.position)
-				get_viewport().set_input_as_handled()
+			#else:
+				##try_cursor_interaction(event.position)
+				#get_viewport().set_input_as_handled()
 			
 func handle_interaction(target):
 	var current = target as Node

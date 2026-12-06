@@ -17,9 +17,4 @@ Over to your right is a morse machine
 [signal arg="morseMachine"]
 Try clicking on it
 [signal arg="focus"]
-if {$TIMELINE.morseClicked} == 1.0:
-	Over to your left is a practical guide for you
-	<Empty Text Event>
-	[signal arg="morseGuide"]
-	Click on it
-[wait_input]
+[end_timeline]

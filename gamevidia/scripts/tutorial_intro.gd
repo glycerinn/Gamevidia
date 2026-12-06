@@ -1,9 +1,10 @@
 extends Node2D
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$transition/AnimationPlayer.play("fade_out")
-	Dialogic.timeline_ended.connect(on_tutorial_finished, CONNECT_ONE_SHOT)
+	#Dialogic.timeline_ended.connect(on_tutorial_finished, CONNECT_ONE_SHOT)
 	Dialogic.start("intro")
 
 func on_tutorial_finished():
