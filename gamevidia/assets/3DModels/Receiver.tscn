@@ -17,6 +17,32 @@
 [ext_resource type="Resource" uid="uid://dqdao4pojcuvs" path="res://Foodstuff/rice.tres" id="12_sfok5"]
 [ext_resource type="Resource" uid="uid://npgjbyauq7ro" path="res://Foodstuff/beef_can.tres" id="13_l8hea"]
 [ext_resource type="Resource" uid="uid://cr7xwtkitm0fx" path="res://Foodstuff/tack.tres" id="14_jc67g"]
+[ext_resource type="AudioStream" uid="uid://dpkh5ulr7jdjt" path="res://assets/Audio/Morse Audio/a.wav" id="15_jr72s"]
+[ext_resource type="AudioStream" uid="uid://ctskailswo4yu" path="res://assets/Audio/Morse Audio/b.wav" id="16_3jm4v"]
+[ext_resource type="AudioStream" uid="uid://dd7s7nnyetvrm" path="res://assets/Audio/Morse Audio/c.wav" id="17_fsq0y"]
+[ext_resource type="AudioStream" uid="uid://bg6t0kauctxgl" path="res://assets/Audio/Morse Audio/d.wav" id="18_jne0d"]
+[ext_resource type="AudioStream" uid="uid://dckn5d0352jus" path="res://assets/Audio/Morse Audio/e.wav" id="19_1mk4q"]
+[ext_resource type="AudioStream" uid="uid://2whg5qmr68t" path="res://assets/Audio/Morse Audio/f.wav" id="20_ru20b"]
+[ext_resource type="AudioStream" uid="uid://c55d8unj32oax" path="res://assets/Audio/Morse Audio/g.wav" id="21_ygjqk"]
+[ext_resource type="AudioStream" uid="uid://ckpfg8aimgfke" path="res://assets/Audio/Morse Audio/h.wav" id="22_00vx6"]
+[ext_resource type="AudioStream" uid="uid://bey0mcuspq0e0" path="res://assets/Audio/Morse Audio/i.wav" id="23_rra8c"]
+[ext_resource type="AudioStream" uid="uid://pv6k1myp5eyi" path="res://assets/Audio/Morse Audio/j.wav" id="24_oea8a"]
+[ext_resource type="AudioStream" uid="uid://b0bl41ybvad51" path="res://assets/Audio/Morse Audio/k.wav" id="25_ge48t"]
+[ext_resource type="AudioStream" uid="uid://qmmhhg2ksyfl" path="res://assets/Audio/Morse Audio/l.wav" id="26_6h11o"]
+[ext_resource type="AudioStream" uid="uid://kvy7ksybrq7q" path="res://assets/Audio/Morse Audio/m.wav" id="27_1uysn"]
+[ext_resource type="AudioStream" uid="uid://bpa8wft1c8qj0" path="res://assets/Audio/Morse Audio/n.wav" id="28_k1pdn"]
+[ext_resource type="AudioStream" uid="uid://bwjt27w5ann6w" path="res://assets/Audio/Morse Audio/o.wav" id="29_gbkxl"]
+[ext_resource type="AudioStream" uid="uid://bp2h1cvouq38m" path="res://assets/Audio/Morse Audio/p.wav" id="30_gq04l"]
+[ext_resource type="AudioStream" uid="uid://c3i4wojwiqksk" path="res://assets/Audio/Morse Audio/q.wav" id="31_b71ih"]
+[ext_resource type="AudioStream" uid="uid://c8laeatjgsu05" path="res://assets/Audio/Morse Audio/r.wav" id="32_ok0j5"]
+[ext_resource type="AudioStream" uid="uid://cg7pk3860mng5" path="res://assets/Audio/Morse Audio/s.wav" id="33_87l5s"]
+[ext_resource type="AudioStream" uid="uid://b2b534cticm28" path="res://assets/Audio/Morse Audio/t.wav" id="34_7xp1a"]
+[ext_resource type="AudioStream" uid="uid://0108js1wql2e" path="res://assets/Audio/Morse Audio/u.wav" id="35_yf57y"]
+[ext_resource type="AudioStream" uid="uid://xuqapbmo27ju" path="res://assets/Audio/Morse Audio/v.wav" id="36_jy6sb"]
+[ext_resource type="AudioStream" uid="uid://bm01kp1eu834h" path="res://assets/Audio/Morse Audio/w.wav" id="37_7f4lo"]
+[ext_resource type="AudioStream" uid="uid://dae7jj6kdx6gu" path="res://assets/Audio/Morse Audio/x.wav" id="38_doblg"]
+[ext_resource type="AudioStream" uid="uid://dc0qk76fp3hu8" path="res://assets/Audio/Morse Audio/y.wav" id="39_yp4wg"]
+[ext_resource type="AudioStream" uid="uid://cfhww11u82wh6" path="res://assets/Audio/Morse Audio/z.wav" id="40_iyvnh"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lnu2h"]
 size = Vector3(13.468399, 8.984894, 15.354039)
@@ -97,6 +123,7 @@ shadow_mesh = SubResource("ArrayMesh_2p4g4")
 [node name="Node3D" type="Node3D" unique_id=206722446]
 script = ExtResource("1_mjwq0")
 available_foods = Array[ExtResource("2_s2rnu")]([ExtResource("3_iklk6"), ExtResource("4_uctj5"), ExtResource("5_3weff"), ExtResource("6_52g2v"), ExtResource("7_hvrqr"), ExtResource("8_qa2rx"), ExtResource("9_w48e1"), ExtResource("10_d0xpl"), ExtResource("11_gb0v4"), ExtResource("12_sfok5"), ExtResource("13_l8hea"), ExtResource("14_jc67g")])
+morse_letter_audio = Array[AudioStream]([ExtResource("15_jr72s"), ExtResource("16_3jm4v"), ExtResource("17_fsq0y"), ExtResource("18_jne0d"), ExtResource("19_1mk4q"), ExtResource("20_ru20b"), ExtResource("21_ygjqk"), ExtResource("22_00vx6"), ExtResource("23_rra8c"), ExtResource("24_oea8a"), ExtResource("25_ge48t"), ExtResource("26_6h11o"), ExtResource("27_1uysn"), ExtResource("28_k1pdn"), ExtResource("29_gbkxl"), ExtResource("30_gq04l"), ExtResource("31_b71ih"), ExtResource("32_ok0j5"), ExtResource("33_87l5s"), ExtResource("34_7xp1a"), ExtResource("35_yf57y"), ExtResource("36_jy6sb"), ExtResource("37_7f4lo"), ExtResource("38_doblg"), ExtResource("39_yp4wg"), ExtResource("40_iyvnh")])
 
 [node name="Notification" type="Area3D" parent="." unique_id=974732215]
 transform = Transform3D(-0.09071559, 0, 0.49170178, 0, 0.5, 0, -0.49170178, 0, -0.09071559, 0.04648781, 3.6303506, 2.1945066)
@@ -120,5 +147,7 @@ mesh = SubResource("ArrayMesh_08odg")
 [node name="Button_Receiver" type="MeshInstance3D" parent="Notification" unique_id=1968247618]
 transform = Transform3D(-3.6286244, -19.668076, 0, 0, 0, -20, 19.668076, -3.6286244, 0, 21.388775, -19.362133, 7.6705346)
 mesh = SubResource("ArrayMesh_d2167")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Notification" unique_id=1290816988]
 
 [connection signal="input_event" from="Notification" to="." method="_on_notification_input_event"]
