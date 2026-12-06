@@ -16,6 +16,7 @@
 [ext_resource type="Script" uid="uid://fpajkqk6kucc" path="res://scripts/pause_panel.gd" id="8_0tnpc"]
 [ext_resource type="Script" uid="uid://bope3xmhg7gwi" path="res://scripts/food_manager.gd" id="8_gee14"]
 [ext_resource type="FontFile" uid="uid://b4qhn2tm3h3da" path="res://assets/Font/JMH Typewriter.otf" id="8_ir15t"]
+[ext_resource type="FontFile" uid="uid://dh1b6na382ovg" path="res://assets/Font/VerilySerifMono.otf" id="16_264po"]
 [ext_resource type="AudioStream" uid="uid://2i5i5qw73yuq" path="res://assets/Audio/BGM/Gameplay.mp3" id="16_ca42v"]
 [ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="17_rysoc"]
 
@@ -50,6 +51,9 @@ bg_color = Color(0.05093235, 0.074064925, 0.08955408, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_8jovo"]
 font_size = 50
+
+[sub_resource type="LabelSettings" id="LabelSettings_1xlpn"]
+font = ExtResource("16_264po")
 
 [node name="Game" type="Node3D" unique_id=786103174]
 script = ExtResource("1_yqjtg")
@@ -119,30 +123,21 @@ stream = ExtResource("5_dinhu")
 stream = ExtResource("6_kvuet")
 
 [node name="ToggleButton" type="Button" parent="CanvasLayer" unique_id=467481931]
-offset_left = 848.0
-offset_top = 104.0
-offset_right = 945.0
-offset_bottom = 173.0
+offset_left = 835.0
+offset_top = 488.0
+offset_right = 932.0
+offset_bottom = 518.0
 mouse_default_cursor_shape = 2
 theme_override_fonts/font = ExtResource("8_ir15t")
 text = "Toggle"
 
-[node name="TurnButton" type="Button" parent="CanvasLayer" unique_id=1010456078]
-offset_left = 368.0
-offset_top = 480.0
-offset_right = 583.0
-offset_bottom = 522.0
-mouse_default_cursor_shape = 2
-theme_override_fonts/font = ExtResource("8_ir15t")
-text = "Turn"
-
 [node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013 node_paths=PackedStringArray("pause_menu")]
-offset_left = 877.0
+offset_left = 897.0
 offset_top = 22.0
-offset_right = 945.0
-offset_bottom = 88.0
-theme_override_fonts/font = ExtResource("8_ir15t")
-text = "Pause"
+offset_right = 939.2424
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("5_ir15t")
+text = "| |"
 script = ExtResource("5_vtaks")
 pause_menu = NodePath("../PausePanel")
 
@@ -206,6 +201,16 @@ visible = false
 
 [node name="transition_timer" type="Timer" parent="CanvasLayer/transition" unique_id=863734314]
 
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1759591722]
+offset_left = 18.0
+offset_top = 22.0
+offset_right = 307.0
+offset_bottom = 63.0
+text = "Press [esc] to free the cursor
+Press [T] to access shelf
+Press [enter] to submit"
+label_settings = SubResource("LabelSettings_1xlpn")
+
 [node name="FoodManager" type="Node3D" parent="." unique_id=1178214839 node_paths=PackedStringArray("receiver", "request_panel", "clock")]
 visible = false
 script = ExtResource("8_gee14")
@@ -222,7 +227,6 @@ parameters/looping = true
 stream = ExtResource("17_rysoc")
 volume_db = -7.47
 
-[connection signal="pressed" from="CanvasLayer/TurnButton" to="." method="_on_turn_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseButton" to="CanvasLayer/PauseButton" method="_on_pressed"]
 [connection signal="timeout" from="CanvasLayer/transition/transition_timer" to="." method="_on_transition_timer_timeout"]
 

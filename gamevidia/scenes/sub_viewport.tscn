@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://5vvq8xwqtqdx"]
 
 [ext_resource type="PackedScene" uid="uid://b3o6v8hati4yh" path="res://scenes/main_menu_video.tscn" id="1_isxi3"]
+[ext_resource type="Texture2D" uid="uid://c44nq4bt5bcra" path="res://assets/Sprites/MORSCOD_Logo.png" id="2_ucwnr"]
 
 [node name="SubViewport" type="SubViewport" unique_id=1260469102]
 size = Vector2i(960, 540)
@@ -11,5 +12,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.049494, 0)
 [node name="Main Menu" parent="." unique_id=1996923839 instance=ExtResource("1_isxi3")]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=9073093]
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -540.0
+offset_top = -540.0
+offset_right = 540.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ucwnr")
