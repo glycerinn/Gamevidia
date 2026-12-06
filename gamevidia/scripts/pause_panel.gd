@@ -5,6 +5,7 @@ extends Control
 @onready var main_menu_button = $VBoxContainer/MainMenuButton
 @onready var transition = $"../transition"
 @onready var animation_player = $"../transition/AnimationPlayer"
+@onready var click_sfx: AudioStreamPlayer = $"../../ClickSFX"
 
 @export_file("*.tscn") var main_menu_scene: String
 
@@ -20,16 +21,19 @@ func _ready() -> void:
 	animation_player.animation_finished.connect(_on_animation_finished)
 
 func open_pause_menu() -> void:
+	click_sfx.play()
 	show()
 	get_tree().paused = true
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
 func resume_game() -> void:
+	click_sfx.play()
 	get_tree().paused = false
 	hide()
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func go_to_main_menu() -> void:
+	click_sfx.play()
 	if leaving_game:
 		return
 

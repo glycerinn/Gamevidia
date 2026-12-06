@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://b3t7u6rw0tmsp" path="res://scripts/evaluation.gd" id="3_4dlyg"]
 [ext_resource type="FontFile" uid="uid://dt41yq236quav" path="res://assets/Font/JMH Typewriter-Bold.otf" id="3_x8nr7"]
 [ext_resource type="FontFile" uid="uid://cpy5on32vha8k" path="res://assets/Font/JMH Typewriter-Thin.otf" id="4_r4xtl"]
+[ext_resource type="AudioStream" uid="uid://curuoma2uyhbw" path="res://assets/Audio/BGM/click.ogg" id="6_r4xtl"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bjqgx"]
 font = ExtResource("3_x8nr7")
@@ -82,6 +83,10 @@ autowrap_mode = 2
 visible = false
 
 [node name="transition_timer" type="Timer" parent="transition" unique_id=1144079188]
+
+[node name="ClickSFX" type="AudioStreamPlayer" parent="." unique_id=2076604346]
+stream = ExtResource("6_r4xtl")
+volume_db = -7.47
 
 [connection signal="pressed" from="NewDay" to="." method="_on_new_day_pressed"]
 [connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]

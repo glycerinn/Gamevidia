@@ -7,13 +7,17 @@ extends Node3D
 @onready var food_manager = $FoodManager
 var day_ending := false
 @onready var camera_pivot = $player/Camera_pivot
+@onready var bgm: AudioStreamPlayer = $BGM
+@onready var click_sfx: AudioStreamPlayer = $ClickSFX
 
 func _on_turn_button_pressed():
+	click_sfx.play()
 	camera_pivot.toggle_camera()
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	$CanvasLayer/transition.show()
+	bgm.play()
 	clock.day_over.connect(_on_day_over)
 	food_manager.day_ready_to_finish.connect(finish_day)
 	clock.start_day()
@@ -24,6 +28,7 @@ func _on_day_over():
 	if day_ending:
 		return
 	day_ending = true
+	bgm.stop()
 	food_manager.end_day()
 
 func finish_day():
