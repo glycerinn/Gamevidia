@@ -1,0 +1,51 @@
+extends Camera3D
+
+@export_range(0.1, 1.5, 0.1) var sensitivity := 0.01
+const bobFreq = 2.0
+const bobAmp = 0.08
+var can_look := true
+var t
+
+@export var horizontal_limit := 60.0
+var initial_horizontal_rotation: float
+
+#camera for the main menu
+
+func _ready() -> void:
+	pass
+	initial_horizontal_rotation = rotation_degrees.y
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	t = delta * 0.3
+	rotation.x = lerp_angle(rotation.x, 0.20, t)
+
+func _unhandled_input(_event: InputEvent) -> void:
+		
+	#if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and Input.is_action_just_pressed("click_l"):
+		#Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	
+	if Input.is_action_pressed("escape"):
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+
+# ---------- Camera rotation ----------
+func _input(event: InputEvent):
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_SHIFT:
+			if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+				Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			else:
+				Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+		if event.keycode == KEY_ESCAPE:
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	
+	if event is InputEventMouseMotion:
+		
+		rotation_degrees.y -= event.screen_relative.x * sensitivity
+		var min_rotation = initial_horizontal_rotation - horizontal_limit
+		var max_rotation = initial_horizontal_rotation + horizontal_limit
+
+		rotation_degrees.y = clampf(rotation_degrees.y, min_rotation, max_rotation)
+		
+		rotation_degrees.x -= event.screen_relative.y * sensitivity
+		rotation_degrees.x = clampf(rotation_degrees.x, -90, 90)

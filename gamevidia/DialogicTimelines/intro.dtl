@@ -1,3 +1,7 @@
+Ah
+You are finally awake...
+You must be wondering where you are?
+Or what am I?
 What is your name?
 [text_input var="PlayerName" placeholder="John Doe" default="John Doe"]
 "{PlayerName}" huh, why don't you type that in morse code?

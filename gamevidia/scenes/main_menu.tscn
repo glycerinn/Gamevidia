@@ -6,7 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://b20ikv3lg7ghe" path="res://icon.svg" id="3_bqqt6"]
 [ext_resource type="Script" uid="uid://dneoy3sr2kp8e" path="res://scripts/mmCamera.gd" id="3_rtw2f"]
 [ext_resource type="Script" uid="uid://cnr7higo40kuh" path="res://scripts/credits_window.gd" id="3_wu84c"]
-[ext_resource type="PackedScene" uid="uid://b3o6v8hati4yh" path="res://scenes/main_menu_video.tscn" id="4_oa1go"]
+[ext_resource type="PackedScene" uid="uid://5vvq8xwqtqdx" path="res://scenes/sub_viewport.tscn" id="4_oa1go"]
+[ext_resource type="FontFile" uid="uid://dlrhfwtsp2wp3" path="res://assets/Font/HunDIN1451.ttf" id="5_tbmy8"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_xigk5"]
 size = Vector2(5.9, 4.4)
@@ -17,6 +18,12 @@ viewport_path = NodePath("Map/SubViewport")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7vm3f"]
 resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_t5w16")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jk1qb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tbmy8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5dd4i"]
 
 [node name="MainMenu" type="Node2D" unique_id=72395550]
 script = ExtResource("1_l6cm7")
@@ -64,16 +71,10 @@ visible = false
 visible = false
 
 [node name="MainMenuCam" type="Camera3D" parent="Map/MORSCOD" unique_id=1446005090]
-transform = Transform3D(-0.52124655, 0, 0.85340613, 0, 1, 0, -0.85340613, 0, -0.52124655, 1.8536263, 9.7727585, 12.236332)
+transform = Transform3D(-0.5135258, 0, 0.8580741, 0, 1, 0, -0.8580741, 0, -0.5135258, 1.8536263, 9.7727585, 12.236332)
 script = ExtResource("3_rtw2f")
 
-[node name="SubViewport" type="SubViewport" parent="Map" unique_id=51151203]
-size = Vector2i(960, 540)
-
-[node name="Camera3D" type="Camera3D" parent="Map/SubViewport" unique_id=567003279]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.049494, 0)
-
-[node name="Main Menu" parent="Map/SubViewport" unique_id=1996923839 instance=ExtResource("4_oa1go")]
+[node name="SubViewport" parent="Map" unique_id=1260469102 instance=ExtResource("4_oa1go")]
 
 [node name="Screen" type="MeshInstance3D" parent="Map" unique_id=2147326426]
 transform = Transform3D(-0.50000006, 0.8660254, -2.1855694e-08, 4.371139e-08, 1.9106855e-15, -1, -0.8660254, -0.50000006, -3.7855173e-08, -6.233594, 12.120386, 17.101088)
@@ -100,6 +101,9 @@ offset_bottom = -148.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.9588989, 1.0658326)
+theme_override_fonts/font = ExtResource("5_tbmy8")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jk1qb")
 text = "Start"
 
 [node name="Credits" type="Button" parent="Button_Manager" unique_id=372547190]
@@ -107,13 +111,16 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 392.00003
-offset_top = 382.0
-offset_right = -377.0
-offset_bottom = -89.0
+offset_left = 391.99997
+offset_top = 385.00003
+offset_right = -377.00006
+offset_bottom = -85.99997
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.9588989, 1.0658326)
+theme_override_fonts/font = ExtResource("5_tbmy8")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_tbmy8")
 text = "Credits"
 
 [node name="Quit" type="Button" parent="Button_Manager" unique_id=1795804695]
@@ -128,6 +135,9 @@ offset_bottom = -26.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.9588988, 1.0658325)
+theme_override_fonts/font = ExtResource("5_tbmy8")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_5dd4i")
 text = "Quit"
 
 [node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_ekxnf")]

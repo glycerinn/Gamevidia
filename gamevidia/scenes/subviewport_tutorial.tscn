@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://y42m065ho8ev"]
+
+[ext_resource type="VideoStream" uid="uid://d4g0nuovau6p3" path="res://assets/Video/snowstorm.ogv" id="1_uwob8"]
+
+[node name="SubViewport" type="SubViewport" unique_id=1059291670]
+size = Vector2i(960, 540)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1479816556]
+
+[node name="Video" type="VideoStreamPlayer" parent="." unique_id=1234386777]
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("1_uwob8")
+volume_db = -54.409996
+autoplay = true
+loop = true

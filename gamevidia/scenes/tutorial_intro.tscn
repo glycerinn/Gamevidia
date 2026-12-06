@@ -2,6 +2,37 @@
 
 [ext_resource type="Script" uid="uid://cf2cnmxy3mkvn" path="res://scripts/tutorial_intro.gd" id="1_3e1f3"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_bs2ds"]
+[ext_resource type="PackedScene" uid="uid://ceycnw47fqjrj" path="res://assets/3DModels/DeliveryChute_Table.tscn" id="3_toqry"]
+[ext_resource type="PackedScene" uid="uid://j8fkigdhkomd" path="res://assets/3DModels/supervisor.tscn" id="4_8oucq"]
+[ext_resource type="PackedScene" uid="uid://smpgxv74616g" path="res://assets/3DModels/BG.tscn" id="5_tss06"]
+[ext_resource type="Script" uid="uid://cvvmd35l7b3mr" path="res://scenes/tutorialCamera.gd" id="6_8oucq"]
+[ext_resource type="PackedScene" uid="uid://crukdr5823fb" path="res://assets/3DModels/MorseCode.tscn" id="7_tss06"]
+[ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="8_yqsm1"]
+[ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="9_45j4i"]
+[ext_resource type="PackedScene" uid="uid://5rrdiddbh06v" path="res://assets/3DModels/Computer_Panel.tscn" id="10_45j4i"]
+[ext_resource type="PackedScene" uid="uid://y42m065ho8ev" path="res://scenes/subviewport_tutorial.tscn" id="11_jntcm"]
+
+[sub_resource type="Environment" id="Environment_xigk5"]
+background_mode = 1
+background_color = Color(0.18855089, 0.20103008, 0.22932285, 1)
+ambient_light_sky_contribution = 0.68
+ssao_enabled = true
+fog_enabled = true
+fog_light_color = Color(0, 0, 0, 1)
+fog_density = 0.19
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jntcm"]
+texture = ExtResource("8_yqsm1")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_jntcm"]
+size = Vector2(5.9, 4.4)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_tlc1s"]
+viewport_path = NodePath("Node3D14/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x4te0"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_tlc1s")
 
 [node name="tutorialIntro" type="Node2D" unique_id=1473762168]
 script = ExtResource("1_3e1f3")
@@ -9,5 +40,75 @@ script = ExtResource("1_3e1f3")
 [node name="transition" parent="." unique_id=1786504673 instance=ExtResource("2_bs2ds")]
 
 [node name="transition_timer" type="Timer" parent="transition" unique_id=1627397898]
+
+[node name="Intro Scene" type="Node3D" parent="." unique_id=1836464118]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Intro Scene" unique_id=534246709]
+environment = SubResource("Environment_xigk5")
+
+[node name="Table" parent="Intro Scene" unique_id=1887167269 instance=ExtResource("3_toqry")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.34430957, 0.031923294, 0)
+
+[node name="Supervisor" parent="Intro Scene" unique_id=1976714270 instance=ExtResource("4_8oucq")]
+transform = Transform3D(0.95000494, 0.31223485, 0, -0.31223485, 0.95000494, 0, 0, 0, 1, -1.8657825, 2.9024305, 0.16846037)
+
+[node name="Node3D" parent="Intro Scene" unique_id=278561760 instance=ExtResource("5_tss06")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.0030794144, 0, 0.018976212)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Intro Scene" unique_id=782332126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.302037, 3.469942, 0)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Intro Scene" unique_id=1580221898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7253542, 4.382882, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Intro Scene" unique_id=1819779771]
+transform = Transform3D(-4.131288e-08, -0.32669854, 0.9451287, -1.4280439e-08, 0.9451287, 0.32669854, -1, 5.3290705e-15, -4.371139e-08, 3.9116645, 1.6196697, 0)
+fov = 59.0
+near = 0.015
+script = ExtResource("6_8oucq")
+
+[node name="Morse Guide" parent="Intro Scene" unique_id=1798688771 instance=ExtResource("7_tss06")]
+transform = Transform3D(-6.5567085e-09, -0.15, 0, 0.15, -6.5567085e-09, 0, 0, 0, 0.15, 0.4185288, 1.2966735, 1.7648616)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Intro Scene" unique_id=957029294]
+transform = Transform3D(1, 0, 0, 0, -0.012240506, 0.9999251, 0, -0.9999251, -0.012240506, 0, 5.829753, 0.1455574)
+light_color = Color(0.801556, 0.6646232, 0.39572775, 1)
+
+[node name="CanvasLayer" type="Control" parent="." unique_id=20197135]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MorseCheat" type="Panel" parent="CanvasLayer" unique_id=1113247364]
+visible = false
+layout_mode = 0
+offset_left = 18.0
+offset_top = 238.0
+offset_right = 236.0
+offset_bottom = 540.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_jntcm")
+script = ExtResource("9_45j4i")
+
+[node name="Node3D14" parent="." unique_id=1152390020 instance=ExtResource("10_45j4i")]
+transform = Transform3D(0.26077694, 0, 0.14830843, 0, 0.3, 0, -0.14830843, 0, 0.26077694, -5.204562, 1.9776301, 4.4128094)
+
+[node name="Screen" type="MeshInstance3D" parent="Node3D14" unique_id=1635564007]
+transform = Transform3D(-0.006498724, 0.9999789, 2.4477576e-09, 4.284084e-08, 3.7252903e-09, -1, -0.9999789, -0.006498724, -4.5749577e-08, 2.4020271, 12.120386, 0.17399216)
+mesh = SubResource("PlaneMesh_jntcm")
+surface_material_override/0 = SubResource("StandardMaterial3D_x4te0")
+
+[node name="AreaLight3D" type="AreaLight3D" parent="Node3D14" unique_id=450559543]
+transform = Transform3D(-0.09307146, -0.16276915, 3.3280556, -2.910612e-07, -3.329353, -0.16283262, 3.3320336, -0.0045468137, 0.09296036, 3.6823692, 12.058634, -0.10750198)
+light_color = Color(1, 0.9372549, 0.84313726, 1)
+light_energy = 16.0
+light_indirect_energy = 0.435
+light_volumetric_fog_energy = 1.245
+light_size = 0.329
+area_range = 0.523
+area_attenuation = 2.004
+area_size = Vector2(1.3842556, 0.7838774)
+
+[node name="SubViewport" parent="Node3D14" unique_id=1059291670 instance=ExtResource("11_jntcm")]
 
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]

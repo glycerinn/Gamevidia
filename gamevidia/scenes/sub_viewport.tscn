@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://5vvq8xwqtqdx"]
+
+[ext_resource type="PackedScene" uid="uid://b3o6v8hati4yh" path="res://scenes/main_menu_video.tscn" id="1_isxi3"]
+
+[node name="SubViewport" type="SubViewport" unique_id=1260469102]
+size = Vector2i(960, 540)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=989347983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.049494, 0)
+
+[node name="Main Menu" parent="." unique_id=1996923839 instance=ExtResource("1_isxi3")]

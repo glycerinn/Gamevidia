@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if raycast.get_collider() != null:
-		ring_radius = lerp(ring_radius, 30.0, 25 * delta)
+		ring_radius = lerp(ring_radius, 15.0, 25 * delta)
 		queue_redraw()
 	else:
 		ring_radius = lerp(ring_radius, 0.0, 25 * delta)
