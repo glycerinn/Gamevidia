@@ -27,6 +27,7 @@ albedo_texture = SubResource("ViewportTexture_t5w16")
 
 [node name="MainMenu" type="Node2D" unique_id=72395550]
 script = ExtResource("1_l6cm7")
+debug_play_tutorial = true
 
 [node name="Map" type="Node3D" parent="." unique_id=1560931644]
 
