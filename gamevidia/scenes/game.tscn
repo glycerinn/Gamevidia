@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://c5m7iv1ys4ko6" path="res://scenes/player.tscn" id="3_iywne"]
 [ext_resource type="PackedScene" uid="uid://smpgxv74616g" path="res://assets/3DModels/BG.tscn" id="3_kvpfn"]
+[ext_resource type="PackedScene" uid="uid://d2gs4qjn7ti08" path="res://assets/3DModels/hologram_mascot_plane.tscn" id="4_264po"]
 [ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
 [ext_resource type="AudioStream" uid="uid://c1howrqawhu0a" path="res://assets/Audio/Morse Audio/dot.wav" id="5_dinhu"]
 [ext_resource type="FontFile" uid="uid://dt2rydyfpljs1" path="res://assets/Font/JMH Typewriter-Black.otf" id="5_ir15t"]
@@ -39,6 +40,15 @@ line_spacing = 1.0
 font = ExtResource("6_ca42v")
 font_size = 24
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ssvqc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1kice"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5newe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_264po"]
+bg_color = Color(0, 0, 0, 1)
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bjqgx"]
 texture = ExtResource("6_u5sy4")
 
@@ -63,12 +73,13 @@ environment = SubResource("Environment_xigk5")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 40.675076, 0, 3.0968828)
 
 [node name="HologramMascot" parent="MORSCOD" index="16" unique_id=1380376453]
-transform = Transform3D(2, 0, 0, 0, -5.1142322e-08, -2.516, 0, 1.17, -1.09977854e-07, 6.156765, 22.707346, 0.56735563)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6109023)
+visible = false
 
-[node name="Node3D14" parent="MORSCOD" index="18" unique_id=1152390020]
-transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 0, 18.137314)
+[node name="HologramMascot2" parent="MORSCOD" unique_id=162990348 instance=ExtResource("4_264po")]
+transform = Transform3D(1.825, 0, 0, 0, -4.156953e-08, -2.187, 0, 0.951, -9.559681e-08, 7.2668257, 21.405891, -1.1208558)
 
-[node name="ViewTarget" parent="MORSCOD" index="25" unique_id=87517423]
+[node name="ViewTarget" parent="MORSCOD" index="26" unique_id=87517423]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.7271757, 11.748394, 27.462214)
 
 [node name="player" parent="." unique_id=1712394249 instance=ExtResource("3_iywne")]
@@ -101,6 +112,7 @@ theme_override_constants/separation = 1
 [node name="IDLabel" type="Label" parent="CanvasLayer/OrderPanel/VBoxContainer" unique_id=1877400468]
 custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
+theme_override_font_sizes/font_size = 12
 text = "test"
 label_settings = SubResource("LabelSettings_lbhrr")
 autowrap_mode = 3
@@ -108,6 +120,7 @@ autowrap_mode = 3
 [node name="Request" type="Label" parent="CanvasLayer/OrderPanel/VBoxContainer" unique_id=2095860996]
 custom_maximum_size = Vector2(250, -1)
 layout_mode = 2
+theme_override_font_sizes/font_size = 8
 text = "post"
 label_settings = SubResource("LabelSettings_iywne")
 autowrap_mode = 2
@@ -119,30 +132,48 @@ stream = ExtResource("5_dinhu")
 stream = ExtResource("6_kvuet")
 
 [node name="ToggleButton" type="Button" parent="CanvasLayer" unique_id=467481931]
-offset_left = 848.0
-offset_top = 104.0
-offset_right = 945.0
-offset_bottom = 173.0
+offset_left = 835.0
+offset_top = 496.0
+offset_right = 932.0
+offset_bottom = 523.0
 mouse_default_cursor_shape = 2
-theme_override_fonts/font = ExtResource("8_ir15t")
+theme_override_fonts/font = ExtResource("11_264po")
 text = "Toggle"
 
 [node name="TurnButton" type="Button" parent="CanvasLayer" unique_id=1010456078]
-offset_left = 368.0
-offset_top = 480.0
-offset_right = 583.0
-offset_bottom = 522.0
+offset_left = 1.0
+offset_top = 30.0
+offset_right = 216.0
+offset_bottom = 72.0
 mouse_default_cursor_shape = 2
-theme_override_fonts/font = ExtResource("8_ir15t")
-text = "Turn"
+theme_override_fonts/font = ExtResource("11_264po")
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ssvqc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1kice")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5newe")
+text = "Press [T] to access shelf"
+
+[node name="Tooltip" type="Button" parent="CanvasLayer" unique_id=418665554]
+offset_left = -19.0
+offset_top = 10.0
+offset_right = 270.0
+offset_bottom = 52.0
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("11_264po")
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ssvqc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1kice")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5newe")
+text = "Press [esc] to free the cursor"
 
 [node name="PauseButton" type="Button" parent="CanvasLayer" unique_id=1154994013 node_paths=PackedStringArray("pause_menu")]
-offset_left = 877.0
-offset_top = 22.0
-offset_right = 945.0
-offset_bottom = 88.0
-theme_override_fonts/font = ExtResource("8_ir15t")
-text = "Pause"
+offset_left = 916.0
+offset_top = 10.0
+offset_right = 949.0
+offset_bottom = 42.0
+theme_override_fonts/font = ExtResource("11_264po")
+theme_override_styles/normal = SubResource("StyleBoxFlat_264po")
+text = "||"
 script = ExtResource("5_vtaks")
 pause_menu = NodePath("../PausePanel")
 
@@ -223,6 +254,7 @@ stream = ExtResource("17_rysoc")
 volume_db = -7.47
 
 [connection signal="pressed" from="CanvasLayer/TurnButton" to="." method="_on_turn_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Tooltip" to="." method="_on_turn_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseButton" to="CanvasLayer/PauseButton" method="_on_pressed"]
 [connection signal="timeout" from="CanvasLayer/transition/transition_timer" to="." method="_on_transition_timer_timeout"]
 
