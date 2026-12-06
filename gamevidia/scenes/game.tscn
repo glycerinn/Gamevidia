@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://2suhyu7j27ms" path="res://assets/3DModels/3DSetup.tscn" id="2_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://b0gyu46r4vx7j" path="res://scenes/transition.tscn" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://c5m7iv1ys4ko6" path="res://scenes/player.tscn" id="3_iywne"]
+[ext_resource type="PackedScene" uid="uid://smpgxv74616g" path="res://assets/3DModels/BG.tscn" id="3_kvpfn"]
 [ext_resource type="Script" uid="uid://bfe65wnrwrmnq" path="res://scripts/message.gd" id="4_lbhrr"]
 [ext_resource type="Script" uid="uid://0wen3hb3w7di" path="res://scripts/pause_button.gd" id="5_vtaks"]
 [ext_resource type="Texture2D" uid="uid://30qgrkctnfxh" path="res://assets/Sprites/The-International-Morse-Code.png" id="6_u5sy4"]
@@ -45,6 +46,9 @@ environment = SubResource("Environment_xigk5")
 
 [node name="MORSCOD" parent="." unique_id=1089665748 instance=ExtResource("2_lbhrr")]
 
+[node name="Node3D" parent="MORSCOD/Node3D" parent_id_path=PackedInt32Array(1089665748, 278561760) index="2" unique_id=278561760 instance=ExtResource("3_kvpfn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 40.675076, 0, 3.0968828)
+
 [node name="ViewTarget" parent="MORSCOD" index="25" unique_id=87517423]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.7271757, 11.748394, 27.462214)
 
@@ -55,6 +59,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.2
 right_view_target = NodePath("../../MORSCOD/ViewTarget")
 
 [node name="Camera3D" parent="player/Camera_pivot" index="0" unique_id=561934517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.03713035e-07, 0, 2.3726768)
 sensitivity = 0.09999999999999999
 horizontal_limit = 50.0
 

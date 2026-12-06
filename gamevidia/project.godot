@@ -39,6 +39,8 @@ layout/style_list=["res://DialogicStyles/MORSCOD.tres"]
 layout/default_style="res://DialogicStyles/MORSCOD.tres"
 variables={
 "$TIMELINE": {
+"guideClicked": 0,
+"morseClicked": 0,
 "visited": 0
 },
 "@CHARACTER": {},

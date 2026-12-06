@@ -24,6 +24,9 @@ func _process(delta: float) -> void:
 		t = delta * 0.3
 		rotation.x = lerp_angle(rotation.x, 0.20, t)
 	
+func _physics_process(delta: float) -> void:
+	raycast.force_raycast_update()
+	
 func focus_camera(string): 
 	if string == "focus":
 		print("I am focused")
@@ -33,7 +36,6 @@ func focus_camera(string):
 		pass
 
 func _unhandled_input(_event: InputEvent) -> void:
-		
 	#if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and Input.is_action_just_pressed("click_l"):
 		#Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	
@@ -42,6 +44,8 @@ func _unhandled_input(_event: InputEvent) -> void:
 
 # ---------- Camera rotation ----------
 func _input(event: InputEvent):
+	#print(event)
+	#print(Input.mouse_mode)
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_SHIFT:
 			if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
@@ -62,14 +66,15 @@ func _input(event: InputEvent):
 		rotation_degrees.x -= event.screen_relative.y * sensitivity
 		rotation_degrees.x = clampf(rotation_degrees.x, -90, 90)
 		
-		if event is InputEventMouseButton and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-			if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-				raycast.force_raycast_update()
-				if raycast.is_colliding():
-					handle_interaction(raycast.get_collider())
-				else:
-					#try_cursor_interaction(event.position)
-					get_viewport().set_input_as_handled()
+	if event is InputEventMouseButton and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+			raycast.force_raycast_update()
+			if raycast.is_colliding():
+				print("I am interacting")
+				handle_interaction(raycast.get_collider())
+			else:
+				#try_cursor_interaction(event.position)
+				get_viewport().set_input_as_handled()
 			
 func handle_interaction(target):
 	var current = target as Node
@@ -78,6 +83,5 @@ func handle_interaction(target):
 		if current is Interactable:
 			current.interact()
 			return
-
 		current = current.get_parent()
 		

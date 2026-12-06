@@ -3,6 +3,7 @@ extends Node3D
 var morse_input_started := false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	add_to_group("food_manager")
 	pass # Replace with function body.
 
 
@@ -11,7 +12,6 @@ func _process(delta: float) -> void:
 	pass
 
 func start_morse_input() -> void:
-	if Dialogic.current_timeline != null:
-		return
+	#if Dialogic.current_timeline != null:
+		#return
 	morse_input_started = true
-	print("I am being interacted with")
