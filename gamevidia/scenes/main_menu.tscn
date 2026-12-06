@@ -69,6 +69,7 @@ visible = false
 visible = false
 
 [node name="HologramMascot" parent="Map/MORSCOD" index="16" unique_id=1380376453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.0317636)
 visible = false
 
 [node name="MainMenuCam" type="Camera3D" parent="Map/MORSCOD" unique_id=1446005090]

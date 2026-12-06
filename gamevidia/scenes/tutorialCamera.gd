@@ -38,10 +38,10 @@ func focus_camera(string):
 func _unhandled_input(_event: InputEvent) -> void:
 	#if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and Input.is_action_just_pressed("click_l"):
 		#Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-	
-	if Input.is_action_pressed("escape"):
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-
+	#
+	#if Input.is_action_pressed("escape"):
+		#Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	pass
 # ---------- Camera rotation ----------
 func _input(event: InputEvent):
 	#print(event)

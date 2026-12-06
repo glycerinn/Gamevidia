@@ -15,7 +15,9 @@
 [ext_resource type="Script" uid="uid://b2v2krirxt6c6" path="res://scripts/morse_cheat.gd" id="9_45j4i"]
 [ext_resource type="PackedScene" uid="uid://5rrdiddbh06v" path="res://assets/3DModels/Computer_Panel.tscn" id="10_45j4i"]
 [ext_resource type="PackedScene" uid="uid://y42m065ho8ev" path="res://scenes/subviewport_tutorial.tscn" id="11_jntcm"]
+[ext_resource type="AudioStream" uid="uid://c1howrqawhu0a" path="res://assets/Audio/Morse Audio/dot.wav" id="15_odoar"]
 [ext_resource type="Script" uid="uid://bs01ao73aat8w" path="res://scenes/tutorial_manager.gd" id="16_0y32o"]
+[ext_resource type="AudioStream" uid="uid://dt15fqeb03lwh" path="res://assets/Audio/Morse Audio/dash.wav" id="16_eaaao"]
 
 [sub_resource type="Environment" id="Environment_xigk5"]
 background_mode = 1
@@ -119,6 +121,12 @@ script = ExtResource("8_x4te0")
 [node name="MorseMachine" parent="Intro Scene" unique_id=940901626 instance=ExtResource("8_tlc1s")]
 transform = Transform3D(0.044541404, 0, -0.1432343, 0, 0.15, 0, 0.1432343, 0, 0.044541404, 0.89484465, 1.4653785, -1.7985115)
 
+[node name="Dits" type="AudioStreamPlayer3D" parent="Intro Scene" unique_id=1876782573]
+stream = ExtResource("15_odoar")
+
+[node name="Dahs" type="AudioStreamPlayer3D" parent="Intro Scene" unique_id=1096669918]
+stream = ExtResource("16_eaaao")
+
 [node name="CanvasLayer" type="Control" parent="." unique_id=20197135]
 layout_mode = 3
 anchors_preset = 0
@@ -177,7 +185,10 @@ area_size = Vector2(1.3842556, 0.7838774)
 
 [node name="SubViewport" parent="Node3D15" unique_id=99181533 instance=ExtResource("11_jntcm")]
 
-[node name="food_manager" type="Node3D" parent="." unique_id=1561273633]
+[node name="food_manager" type="Node3D" parent="." unique_id=1561273633 node_paths=PackedStringArray("raycast")]
 script = ExtResource("16_0y32o")
+raycast = NodePath("../Intro Scene/Player/RayCast3D")
 
 [connection signal="timeout" from="transition/transition_timer" to="." method="_on_transition_timer_timeout"]
+
+[editable path="Intro Scene/MorseMachine"]
