@@ -50,7 +50,6 @@ func _input(event: InputEvent) -> void:
 		elif event.button_index == MOUSE_BUTTON_RIGHT:
 			left_right("right")
 			
-			
 			pass
 			#add_morse_character("-")
 			#get_viewport().set_input_as_handled()

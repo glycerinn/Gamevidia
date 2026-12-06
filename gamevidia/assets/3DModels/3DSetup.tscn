@@ -110,7 +110,7 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.6
 transform = Transform3D(0.91875976, 0, -0.39481708, 0, 1, 0, 0.39481708, 0, 0.91875976, -2.2424097, 6.11117, -8.085021)
 
 [node name="Node3D6" parent="." unique_id=206722446 instance=ExtResource("7_0w20f")]
-transform = Transform3D(0.9182377, 0, 0.39602974, 0, 1, 0, -0.39602974, 0, 0.9182377, -1.7166605, 6.1221437, 7.633321)
+transform = Transform3D(0.9182377, 0, 0.39602974, 0, 1, 0, -0.39602974, 0, 0.9182377, -1.7166605, 6.122142, 7.633321)
 
 [node name="Node3D7" parent="." unique_id=1304862497 instance=ExtResource("8_oabx7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 12.548608, 1.3716254)
@@ -122,11 +122,10 @@ transform = Transform3D(0.9775617, 0, -0.21064915, 0, 1, 0, 0.21064915, 0, 0.977
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.536499, 13.060022, -12.73308)
 
 [node name="HologramMascot" parent="." unique_id=1380376453 instance=ExtResource("15_1bn5p")]
-transform = Transform3D(1.825, 0, 0, 0, -4.156953e-08, -2.187, 0, 0.951, -9.559681e-08, 7.2668257, 21.405891, 0.5023384)
+transform = Transform3D(1.825, 0, 0, 0, -4.156953e-08, -2.187, 0, 0.951, -9.559681e-08, 7.2668257, 20.230925, 0.5023384)
 
 [node name="Transmission" parent="." unique_id=1846896586 instance=ExtResource("16_emgdc")]
 transform = Transform3D(0.9999932, 0, 0.0037101358, 0, 1, 0, -0.0037101358, 0, 0.9999932, -6.7373695, -1.3408923, 1.6183167)
-visible = false
 
 [node name="Node3D14" parent="." unique_id=1152390020 instance=ExtResource("17_ljmla")]
 transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 3.895832, 15.54266)

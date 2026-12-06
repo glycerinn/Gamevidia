@@ -73,8 +73,15 @@ environment = SubResource("Environment_xigk5")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 40.675076, 0, 3.0968828)
 
 [node name="HologramMascot" parent="MORSCOD" index="16" unique_id=1380376453]
+<<<<<<< HEAD
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6109023)
 visible = false
+=======
+transform = Transform3D(2, 0, 0, 0, -5.1142322e-08, -2.516, 0, 1.17, -1.09977854e-07, 6.156765, 22.707346, 0.56735563)
+
+[node name="Node3D14" parent="MORSCOD" index="18" unique_id=1152390020]
+transform = Transform3D(0.86925644, 0, 0.4943614, 0, 1, 0, -0.4943614, 0, 0.86925644, -8.407587, 0, 18.137314)
+>>>>>>> main
 
 [node name="HologramMascot2" parent="MORSCOD" unique_id=162990348 instance=ExtResource("4_264po")]
 transform = Transform3D(1.825, 0, 0, 0, -4.156953e-08, -2.187, 0, 0.951, -9.559681e-08, 7.2668257, 21.405891, -1.1208558)
